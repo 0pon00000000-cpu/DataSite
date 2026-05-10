@@ -1,0 +1,1673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Does AI really threaten only low-income jobs? — A data investigation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A multi-source visual analysis of AI exposure across 764 U.S. occupations. BLS OEWS May 2024 + AIOE (Felten, Raj & Seamans 2021) + Frey & Osborne 2013 + O*NET 28.x.">
+<meta property="og:title" content="Does AI really threaten only low-income jobs?">
+<meta property="og:description" content="Two independent falsification tests on 154.2M U.S. workers reject the public narrative. Only 4.8% of high-AI-exposure employment sits in the bottom two wage quintiles.">
+<meta property="og:type" content="article">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --aioe-low:      #2166AC;
+    --aioe-low-2:    #4393C3;
+    --aioe-mid-low:  #92C5DE;
+    --aioe-mid-high: #F4A582;
+    --aioe-high-2:   #D6604D;
+    --aioe-high:     #B2182B;
+    --accent:        #FFB000;
+    --ink:           #1A1A1A;
+    --ink-soft:      #2b2b2b;
+    --muted:         #6b6b6b;
+    --muted-soft:    #9a9a9a;
+    --grid:          #E5E5E5;
+    --bg:            #fbfaf6;
+    --bg-card:       #ffffff;
+    --bg-dark:       #131418;
+    --bg-dark-2:     #1c1d22;
+    /* Claude-style warm tints — used as section backdrops to add scroll-rhythm
+       without competing with the AIOE diverging palette. */
+    --bg-peach:      #f6ecdf;
+    --bg-sand:       #f2e7d2;
+    --bg-blush:      #f8e5d2;
+    --bg-sage:       #ebefe6;
+    --bg-stone:      #efece4;
+    --bg-cream-d:    #f5f0e6;
+    --coral:         #cc785c;
+    --coral-soft:    #e6a48a;
+    --serif: 'Fraunces', 'Times New Roman', Georgia, serif;
+    --sans:  'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --mono:  'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--aioe-low); text-decoration: none; border-bottom: 1px solid rgba(33,102,172,.25); }
+  a:hover { border-bottom-color: var(--aioe-low); }
+
+  /* ---------- Layout primitives ---------- */
+  .wrap { max-width: 1180px; margin-inline: auto; padding-inline: 1.5rem; }
+  .narrow { max-width: 760px; margin-inline: auto; padding-inline: 1.5rem; }
+  section { padding: 5.5rem 0; border-top: 1px solid var(--grid); transition: background-color .8s ease; }
+  section:first-of-type { border-top: 0; }
+  /* Soft warm tints — gentle reading rhythm, no hard colour blocks.
+     Black-hat keeps its dark gradient via .blackhat-section (higher specificity). */
+  #question     { background: var(--bg-peach); }
+  #mechanism    { background: var(--bg-blush); }
+  #archetypes   { background: var(--bg-sand); }
+  #drift        { background: var(--bg-sage); }
+  #deliverables { background: var(--bg-peach); }
+
+  /* ---------- Scroll progress ---------- */
+  .progress {
+    position: fixed; top: 0; left: 0; height: 3px;
+    width: 0; background: linear-gradient(90deg, var(--aioe-low), var(--aioe-high));
+    z-index: 100; transition: width 80ms linear;
+  }
+
+  /* ---------- Top nav ---------- */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    background: rgba(251,250,246,.85);
+    border-bottom: 1px solid var(--grid);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: .85rem 1.5rem; max-width: 1180px; margin-inline: auto;
+  }
+  .nav-brand { font-family: var(--serif); font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; color: var(--ink); border: 0; }
+  .nav-brand .dot { color: var(--aioe-high); }
+  .nav-links { display: flex; gap: 1.4rem; font-size: .85rem; color: var(--muted); }
+  .nav-links a { color: var(--muted); border: 0; transition: color .15s; }
+  .nav-links a:hover { color: var(--ink); }
+  @media (max-width: 780px) { .nav-links { display: none; } }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    padding: 6rem 0 5rem;
+    background:
+      radial-gradient(ellipse 80% 60% at 95% -5%, rgba(204,120,92,.20), transparent 55%),
+      radial-gradient(ellipse 60% 50% at 5% 105%, rgba(33,102,172,.12), transparent 55%),
+      linear-gradient(180deg, #fef9ef 0%, var(--bg) 60%);
+    border-top: 0;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute;
+    top: -120px; right: -80px;
+    width: 440px; height: 440px;
+    background: radial-gradient(circle, rgba(204,120,92,.22) 0%, transparent 65%);
+    border-radius: 50%;
+    filter: blur(50px);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero::after {
+    content: ''; position: absolute;
+    bottom: -60px; left: -40px;
+    width: 240px; height: 240px;
+    background: radial-gradient(circle, rgba(178,24,43,.15) 0%, transparent 65%);
+    border-radius: 50%;
+    filter: blur(40px);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero > .wrap { position: relative; z-index: 1; }
+  .eyebrow {
+    font-family: var(--mono); font-size: .78rem; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--aioe-high); margin-bottom: 1.25rem;
+  }
+  .hero h1 {
+    font-family: var(--serif); font-weight: 500; font-style: normal;
+    font-size: clamp(2.4rem, 6.2vw, 4.6rem);
+    line-height: 1.02; letter-spacing: -0.025em;
+    margin: 0 0 1.5rem; color: var(--ink);
+  }
+  .hero h1 em { font-style: italic; color: var(--aioe-high); font-weight: 400; }
+  .hero .lede {
+    max-width: 720px; font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+    color: var(--ink-soft); margin: 0 0 2rem;
+  }
+  .hero .meta {
+    display: flex; flex-wrap: wrap; gap: 1.4rem 2.2rem; font-size: .85rem;
+    color: var(--muted); padding-top: 1.5rem; border-top: 1px solid var(--grid);
+    max-width: 720px;
+  }
+  .hero .meta b { color: var(--ink); font-weight: 600; }
+  .hero .ctas { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1rem; }
+  .btn {
+    display: inline-flex; align-items: center; gap: .5rem;
+    padding: .7rem 1.05rem; border-radius: 999px;
+    font-size: .9rem; font-weight: 500; border: 1px solid var(--ink);
+    background: var(--ink); color: #fff; transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(0,0,0,.15); border-bottom: 1px solid var(--ink); }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  .btn.ghost:hover { background: var(--ink); color: #fff; }
+
+  /* ---------- Headline numbers ---------- */
+  .headline-stats {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+    margin-top: 3.5rem;
+  }
+  .stat {
+    background: var(--bg-card); border: 1px solid var(--grid); border-radius: 10px;
+    padding: 1.5rem 1.4rem; position: relative; overflow: hidden;
+  }
+  .stat::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--coral), var(--accent));
+  }
+  .stat.low::before  { background: var(--aioe-low); }
+  .stat.high::before { background: var(--aioe-high); }
+  .stat .num {
+    font-family: var(--serif); font-weight: 600;
+    font-size: clamp(2rem, 4vw, 3rem); line-height: 1;
+    letter-spacing: -.02em; color: var(--ink);
+  }
+  .stat .num .unit { font-size: .55em; color: var(--muted); margin-left: .15em; font-weight: 400; }
+  .stat .label { margin-top: .55rem; font-size: .85rem; color: var(--muted); }
+  .stat .label b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 760px) { .headline-stats { grid-template-columns: 1fr; } }
+
+  /* ---------- Generic block ---------- */
+  h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+    line-height: 1.1; letter-spacing: -.02em;
+    margin: 0 0 1.2rem; color: var(--ink);
+  }
+  h2 .h2-num {
+    font-family: var(--mono); font-size: .65em; color: var(--aioe-high);
+    margin-right: .8em; vertical-align: .15em; font-weight: 400;
+  }
+  h3 {
+    font-family: var(--sans); font-weight: 600;
+    font-size: 1.05rem; letter-spacing: 0;
+    margin: 0 0 .55rem; color: var(--ink);
+  }
+  p.kicker {
+    font-family: var(--mono); font-size: .78rem; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--muted); margin: 0 0 .9rem;
+  }
+  .lede-section { font-size: 1.1rem; color: var(--ink-soft); }
+
+  /* ---------- Two-narratives block ---------- */
+  .narratives { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 2.5rem; }
+  .narrative {
+    background: var(--bg-card); border: 1px solid var(--grid); border-radius: 10px;
+    padding: 1.5rem; position: relative;
+  }
+  .narrative .tag {
+    font-family: var(--mono); font-size: .72rem; letter-spacing: .1em;
+    text-transform: uppercase; padding: .25rem .55rem; border-radius: 999px;
+    display: inline-block; margin-bottom: .8rem;
+  }
+  .narrative.public .tag    { background: rgba(178,24,43,.10);  color: var(--aioe-high); }
+  .narrative.technical .tag { background: rgba(33,102,172,.12); color: var(--aioe-low); }
+  .narrative h3 { font-size: 1.15rem; }
+  .narrative p { color: var(--ink-soft); margin: 0; }
+  @media (max-width: 760px) { .narratives { grid-template-columns: 1fr; } }
+
+  /* ---------- Data / sources cards ---------- */
+  .sources { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2rem; }
+  .source-card {
+    background: var(--bg-card); border: 1px solid var(--grid); border-radius: 10px;
+    padding: 1.25rem; transition: transform .2s, border-color .2s;
+  }
+  .source-card:hover { transform: translateY(-2px); border-color: var(--aioe-low); }
+  .source-card .name { font-weight: 600; font-size: 1rem; margin-bottom: .25rem; }
+  .source-card .role { font-family: var(--mono); font-size: .72rem; color: var(--aioe-high);
+    text-transform: uppercase; letter-spacing: .08em; margin-bottom: .8rem; }
+  .source-card .desc { font-size: .87rem; color: var(--muted); margin: 0 0 1rem; }
+  .source-card .cov { font-size: .82rem; color: var(--ink-soft); }
+  .source-card .cov b { color: var(--aioe-low); }
+  @media (max-width: 980px) { .sources { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 540px) { .sources { grid-template-columns: 1fr; } }
+
+  /* ---------- Variant boxes ---------- */
+  .variant {
+    background: var(--bg-card); border: 1px solid var(--grid); border-radius: 12px;
+    padding: 1.75rem 1.75rem 0; margin-top: 2rem; overflow: hidden;
+  }
+  .variant-header {
+    display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+  }
+  .variant-badge {
+    background: var(--aioe-high); color: #fff; padding: .35rem .8rem;
+    border-radius: 4px; font-family: var(--mono); font-size: .78rem;
+    letter-spacing: .08em; font-weight: 500;
+  }
+  .variant-verdict {
+    font-family: var(--mono); font-size: .85rem; padding: .35rem .8rem;
+    background: rgba(178,24,43,.08); color: var(--aioe-high); border-radius: 4px;
+    font-weight: 600;
+  }
+  .variant h3 { font-size: 1.3rem; font-weight: 500; font-family: var(--serif); margin: 0; }
+  .variant .figure {
+    margin: 1.5rem -1.75rem 0; background: #fff;
+    border-top: 1px solid var(--grid); padding: 1.5rem;
+  }
+  .variant .figure img { margin-inline: auto; max-height: 540px; width: auto; max-width: 100%; }
+  .figcap {
+    font-size: .85rem; color: var(--muted); margin-top: .8rem; font-style: italic;
+    text-align: center;
+  }
+
+  /* ---------- Interactive Quintile Decomposer ---------- */
+  .decomposer {
+    background: var(--bg-card); border: 1px solid var(--grid); border-radius: 12px;
+    padding: 1.75rem; margin-top: 2rem;
+  }
+  .decomposer h3 { font-family: var(--serif); font-weight: 500; font-size: 1.4rem; margin-bottom: .35rem; }
+  .decomposer .sub { color: var(--muted); font-size: .92rem; margin-bottom: 1.5rem; }
+  .quint-bar {
+    display: flex; height: 80px; border-radius: 6px; overflow: hidden;
+    border: 1px solid var(--grid); margin-bottom: 1rem;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.03);
+  }
+  .quint-seg {
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: filter .15s, transform .15s;
+    position: relative; color: #fff; font-weight: 600; font-size: .95rem;
+    user-select: none;
+  }
+  .quint-seg:hover { filter: brightness(1.08); }
+  .quint-seg.active { box-shadow: inset 0 -4px 0 var(--accent); }
+  .quint-seg .qlabel {
+    font-family: var(--mono); font-size: .72rem; letter-spacing: .06em;
+    text-transform: uppercase; opacity: .85;
+    position: absolute; top: .55rem; left: .65rem;
+  }
+  .quint-axis {
+    display: flex; justify-content: space-between; font-size: .78rem;
+    color: var(--muted); margin-bottom: 1.25rem;
+  }
+  .decomp-readout {
+    background: var(--bg); border: 1px solid var(--grid); border-radius: 8px;
+    padding: 1.1rem 1.25rem; min-height: 110px;
+  }
+  .decomp-readout .quint-name {
+    font-family: var(--mono); font-size: .8rem; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--aioe-high); margin-bottom: .5rem;
+  }
+  .decomp-readout .quint-stat {
+    font-family: var(--serif); font-size: 1.6rem; font-weight: 500;
+    line-height: 1.2; margin-bottom: .35rem;
+  }
+  .decomp-readout .quint-stat b { color: var(--aioe-high); }
+  .decomp-readout .quint-narr { font-size: .92rem; color: var(--ink-soft); margin: 0; }
+  .decomp-hint { font-size: .8rem; color: var(--muted-soft); margin-top: .8rem; font-style: italic; }
+
+  /* ---------- Two-up image grid ---------- */
+  .twoup { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+  .twoup .figure-card {
+    background: var(--bg-card); border: 1px solid var(--grid); border-radius: 10px;
+    padding: 1rem; overflow: hidden;
+  }
+  .twoup .figure-card img { border-radius: 4px; }
+  .twoup .figure-card .figcap { text-align: left; margin-top: .9rem; }
+  @media (max-width: 820px) { .twoup { grid-template-columns: 1fr; } }
+
+  /* ---------- Black hat section ---------- */
+  .blackhat-section {
+    background: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-dark-2) 100%);
+    color: #ececec;
+    border-top: 0;
+  }
+  .blackhat-section h2,
+  .blackhat-section h3 { color: #fff; }
+  .blackhat-section a { color: var(--aioe-mid-high); border-bottom-color: rgba(244,165,130,.4); }
+  .blackhat-section .lede-section { color: #c8c8c8; }
+  .blackhat-section .figcap { color: #999; }
+  .blackhat-section h2 .h2-num { color: var(--aioe-mid-high); }
+  .blackhat-section .kicker { color: #999; }
+
+  .bh-figure {
+    background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08);
+    border-radius: 10px; padding: 1.25rem; margin-top: 1.5rem;
+  }
+  .bh-figure img { border-radius: 4px; max-height: 540px; width: auto; max-width: 100%; margin-inline: auto; }
+
+  .tricks { display: grid; grid-template-columns: repeat(2, 1fr); gap: .85rem; margin-top: 2rem; }
+  .trick {
+    background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08);
+    border-radius: 8px; padding: 1.1rem 1.2rem; cursor: pointer;
+    transition: background .15s, border-color .15s;
+  }
+  .trick:hover { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.18); }
+  .trick .trick-num {
+    font-family: var(--mono); font-size: .72rem; letter-spacing: .1em;
+    color: var(--aioe-mid-high); margin-bottom: .4rem;
+  }
+  .trick .trick-title { font-weight: 600; font-size: 1rem; color: #fff; margin-bottom: .35rem; }
+  .trick .trick-blackhat { font-size: .88rem; color: #c0c0c0; margin: 0 0 .55rem; }
+  .trick .trick-honest {
+    font-size: .85rem; color: var(--aioe-mid-low);
+    border-left: 2px solid var(--aioe-low-2); padding-left: .65rem;
+    max-height: 0; overflow: hidden; opacity: 0;
+    transition: max-height .35s ease, opacity .25s, margin-top .35s;
+    margin-top: 0;
+  }
+  .trick.expanded .trick-honest { max-height: 200px; opacity: 1; margin-top: .55rem; }
+  .trick .toggle-hint {
+    font-family: var(--mono); font-size: .7rem; letter-spacing: .08em;
+    color: var(--muted-soft); margin-top: .55rem;
+  }
+  .trick.expanded .toggle-hint { color: var(--aioe-mid-low); }
+  @media (max-width: 760px) { .tricks { grid-template-columns: 1fr; } }
+
+  /* ---------- Embed iframe ---------- */
+  .embed-card {
+    background: var(--bg-card); border: 1px solid var(--grid); border-radius: 12px;
+    padding: 1rem; margin-top: 2rem; overflow: hidden;
+  }
+  .embed-card iframe {
+    width: 100%; border: 0; border-radius: 6px;
+    background: #fff;
+  }
+  .embed-explorer iframe { height: 760px; }
+  .embed-arch iframe     { height: 620px; }
+
+  /* ---------- Tableau embed ---------- */
+  .wrap-wide {
+    max-width: 1540px; margin-inline: auto; padding-inline: 1.5rem;
+  }
+  .embed-tableau {
+    padding: .5rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .embed-tableau .tableauPlaceholder {
+    margin-inline: auto;
+    min-width: 1500px;
+    max-width: 1500px;
+  }
+  .embed-tableau::-webkit-scrollbar { height: 8px; }
+  .embed-tableau::-webkit-scrollbar-thumb {
+    background: var(--grid); border-radius: 4px;
+  }
+  .scroll-hint {
+    font-family: var(--mono); font-size: .72rem;
+    color: var(--muted-soft); letter-spacing: .08em;
+    text-align: center; margin: .35rem 0 0;
+  }
+  @media (min-width: 1540px) { .scroll-hint { display: none; } }
+  @media (max-width: 540px) {
+    .embed-tableau .tableauPlaceholder { min-width: 0; max-width: 100%; }
+    .scroll-hint { display: none; }
+  }
+
+  /* ---------- Components grid (deliverables) ---------- */
+  .grid-deliv {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; margin-top: 1.5rem;
+  }
+  .deliv {
+    background: var(--bg-card); border: 1px solid var(--grid); border-radius: 8px;
+    padding: 1rem; font-size: .87rem;
+  }
+  .deliv .vname {
+    font-family: var(--mono); font-size: .75rem; color: var(--aioe-high);
+    letter-spacing: .08em; margin-bottom: .35rem;
+  }
+  .deliv .vtitle { font-weight: 600; color: var(--ink); margin-bottom: .25rem; font-size: .92rem; }
+  .deliv .vtool  { color: var(--muted); font-size: .8rem; }
+  @media (max-width: 980px) { .grid-deliv { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 540px) { .grid-deliv { grid-template-columns: 1fr; } }
+
+  /* ---------- Conclusion / final ---------- */
+  .conclusion-box {
+    background:
+      linear-gradient(135deg,
+        rgba(204,120,92,.16) 0%,
+        rgba(255,176,0,.10) 40%,
+        rgba(178,24,43,.10) 100%);
+    border: 1px solid rgba(204,120,92,.22); border-radius: 14px;
+    padding: 2.75rem 2.25rem; margin-top: 2rem;
+    position: relative; overflow: hidden;
+  }
+  .conclusion-box::before {
+    content: ''; position: absolute;
+    top: -90px; right: -70px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(204,120,92,.18) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(40px);
+    pointer-events: none;
+  }
+  .conclusion-box > * { position: relative; z-index: 1; }
+  .conclusion-box h3 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin-bottom: .6rem; }
+  .conclusion-box p { color: var(--ink-soft); }
+  .conclusion-box ul { padding-left: 1.1rem; color: var(--ink-soft); }
+  .conclusion-box li { margin-bottom: .35rem; }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--bg-dark); color: #b8b8b8;
+    padding: 3rem 0 2rem; font-size: .87rem;
+  }
+  footer h4 { color: #fff; font-size: .85rem; text-transform: uppercase;
+    letter-spacing: .1em; margin: 0 0 .8rem; font-weight: 600; }
+  footer a { color: #d8d8d8; border-bottom-color: rgba(216,216,216,.25); }
+  footer a:hover { color: #fff; }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2.5rem; }
+  .footer-grid p { margin-top: 0; }
+  .footer-bottom {
+    margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #2a2b30;
+    color: #777; font-size: .8rem; display: flex; justify-content: space-between;
+    flex-wrap: wrap; gap: .8rem;
+  }
+  @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; } }
+
+  /* ---------- Reveal-on-scroll ---------- */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  /* ---------- Inversion Reveal (scrollytelling) ---------- */
+  .scrolly {
+    position: relative;
+    min-height: 500vh;
+    padding: 0;
+    border-top: 1px solid var(--grid);
+    background-color: var(--bg);
+    transition: background-color 1.2s ease;
+  }
+  /* Scroll-driven mood: each frame washes the section in a different soft tint. */
+  .scrolly[data-step="0"] { background-color: var(--bg); }
+  .scrolly[data-step="1"] { background-color: var(--bg-blush); }
+  .scrolly[data-step="2"] { background-color: var(--bg-cream-d); }
+  .scrolly[data-step="3"] { background-color: #f4dbd3; }
+  .scrolly[data-step="4"] { background-color: var(--bg-peach); }
+  .scrolly-stage {
+    position: sticky; top: 0; height: 100vh;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    padding: 4rem 1.25rem 2rem;
+    overflow: hidden;
+  }
+  .scrolly-frame {
+    width: 100%; max-width: 940px; flex: 1; min-height: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .scrolly-frame svg {
+    width: 100%; height: 100%; max-height: 58vh;
+    overflow: visible;
+  }
+  .scrolly-frame svg circle {
+    transition:
+      cx .9s cubic-bezier(.4,0,.2,1),
+      cy .9s cubic-bezier(.4,0,.2,1),
+      fill .55s ease, opacity .55s ease, r .55s ease;
+  }
+  .scrolly-frame svg #axisGroup,
+  .scrolly-frame svg #bigCallout,
+  .scrolly-frame svg #bigCalloutSub { transition: opacity .55s ease; }
+  .scrolly-frame svg #labelGroup g {
+    transition: opacity .55s ease;
+    pointer-events: none;
+  }
+  .scrolly-narrate {
+    text-align: center; max-width: 760px;
+    padding: 1.25rem 1rem 0; flex-shrink: 0;
+  }
+  .scrolly-step-label {
+    font-family: var(--mono); font-size: .72rem; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--aioe-high); margin-bottom: .55rem;
+  }
+  .scrolly-headline {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(1.45rem, 3vw, 2.25rem); line-height: 1.1;
+    margin: 0 0 .55rem; letter-spacing: -.015em; color: var(--ink);
+    transition: opacity .35s ease, transform .35s ease;
+  }
+  .scrolly-headline.fading { opacity: 0; transform: translateY(8px); }
+  .scrolly-sub {
+    font-size: 1rem; color: var(--ink-soft);
+    margin: 0 auto; max-width: 640px;
+    transition: opacity .35s ease, transform .35s ease;
+  }
+  .scrolly-sub.fading { opacity: 0; transform: translateY(6px); }
+  .scrolly-progress {
+    display: flex; gap: .35rem; justify-content: center;
+    margin-top: 1rem;
+  }
+  .scrolly-progress .dot {
+    width: 28px; height: 4px; border-radius: 2px;
+    background: var(--grid); transition: background .3s;
+  }
+  .scrolly-progress .dot.done,
+  .scrolly-progress .dot.active { background: var(--aioe-high); }
+
+  @media (max-width: 760px) {
+    .scrolly { min-height: 420vh; }
+    .scrolly-stage { padding: 3rem 1rem 1rem; }
+    .scrolly-frame svg { max-height: 50vh; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scrolly { min-height: auto; }
+    .scrolly-stage { position: relative; height: auto; padding: 4rem 1.25rem; }
+    .scrolly-frame svg circle { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">AI<span class="dot">×</span>Wages 2026</a>
+    <div class="nav-links">
+      <a href="#question">Question</a>
+      <a href="#data">Data</a>
+      <a href="#findings">Findings</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#blackhat">Black hat</a>
+      <a href="#explorer">Explorer</a>
+      <a href="#about">About</a>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Data Visualization 2026 · White-hat / Black-hat investigation</div>
+    <h1>Does AI automation really threaten<br><em>only low-income jobs?</em></h1>
+    <p class="lede">
+      A multi-source visual analysis of <b>764 U.S. occupations</b> built on BLS, AIOE,
+      Frey &amp; Osborne and O*NET. Two pre-registered falsification tests on
+      154.2 million workers reject the public narrative — and a single source-swap
+      shows how easily the opposite story can be fabricated.
+    </p>
+
+    <div class="ctas">
+      <a class="btn" href="#findings">Read the findings</a>
+      <a class="btn ghost" href="#explorer">Try the explorer</a>
+      <a class="btn ghost" href="docs/phase3_step3_2_report.md">5-page report</a>
+    </div>
+
+    <div class="meta">
+      <span><b>Authors</b> · Emanuele Aicardi · Giuseppe Catrambone · Ludovica De Biase · Filippo Lombardo</span>
+      <span><b>Stack</b> · Python · Tableau · D3 / vanilla JS</span>
+      <span><b>Sources</b> · BLS OEWS · AIOE · Frey-Osborne · O*NET</span>
+    </div>
+
+    <div class="headline-stats">
+      <div class="stat low">
+        <div class="num">ρ = +<span class="counter" data-target="0.547" data-decimals="3">0.000</span></div>
+        <div class="label">Spearman correlation between <b>AI exposure</b> and <b>median wage</b> across 764 occupations. Positive — the <b>opposite sign</b> of the public narrative.</div>
+      </div>
+      <div class="stat">
+        <div class="num"><span class="counter" data-target="4.8" data-decimals="1">0.0</span><span class="unit">%</span></div>
+        <div class="label">Of 39.2M U.S. workers in <b>high-AI-exposure</b> occupations, only this share sits in the bottom two wage quintiles. The pre-registered reject threshold was 60%.</div>
+      </div>
+      <div class="stat high">
+        <div class="num"><span class="counter" data-target="44.1" data-decimals="1">0.0</span><span class="unit">%</span></div>
+        <div class="label">Share of the high-exposure pool concentrated in the <b>top wage quintile (Q5)</b> alone — more than nine times the Q1+Q2 share.</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== INVERSION REVEAL (scrollytelling) ===================== -->
+<section id="reveal-section" class="scrolly" aria-label="Inversion Reveal — scrollytelling">
+  <div class="scrolly-stage">
+    <div class="scrolly-frame">
+      <svg id="revealSvg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated scatter of U.S. occupations by AI exposure and wage decile">
+        <g id="axisGroup" opacity="0">
+          <line x1="60" y1="420" x2="750" y2="420" stroke="#ccc" stroke-width="1.5"/>
+          <line x1="60" y1="40"  x2="60"  y2="420" stroke="#ccc" stroke-width="1.5"/>
+          <text x="60"  y="442" font-size="11" fill="#888" text-anchor="middle">−2</text>
+          <text x="213" y="442" font-size="11" fill="#888" text-anchor="middle">−1</text>
+          <text x="366" y="442" font-size="11" fill="#888" text-anchor="middle">0</text>
+          <text x="520" y="442" font-size="11" fill="#888" text-anchor="middle">+1</text>
+          <text x="673" y="442" font-size="11" fill="#888" text-anchor="middle">+2</text>
+          <text x="400" y="468" font-size="13" fill="#444" text-anchor="middle" font-weight="500">AI exposure (AIOE z-score) →</text>
+          <text x="50"  y="425" font-size="11" fill="#888" text-anchor="end">D1</text>
+          <text x="50"  y="232" font-size="11" fill="#888" text-anchor="end">D5</text>
+          <text x="50"  y="44"  font-size="11" fill="#888" text-anchor="end">D10</text>
+          <text x="22"  y="232" font-size="13" fill="#444" text-anchor="middle" font-weight="500" transform="rotate(-90 22 232)">Median wage decile →</text>
+          <line x1="366" y1="40" x2="366" y2="420" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="520" y1="40" x2="520" y2="420" stroke="#aaa"    stroke-width="1" stroke-dasharray="2,4"/>
+          <text x="525" y="52" font-size="10" fill="#888">+1σ exposure</text>
+        </g>
+        <g id="dotGroup"></g>
+        <g id="labelGroup"></g>
+        <text id="bigCallout"    x="180" y="362" opacity="0" font-family="Fraunces, serif" font-size="92" font-weight="500" fill="#B2182B" text-anchor="middle">4.8%</text>
+        <text id="bigCalloutSub" x="180" y="392" opacity="0" font-family="Inter, sans-serif" font-size="12" fill="#666"    text-anchor="middle">high-AIOE workers in Q1+Q2</text>
+      </svg>
+    </div>
+    <div class="scrolly-narrate">
+      <div class="scrolly-step-label" id="scrollyStep">Frame 1 of 5 · scroll to advance</div>
+      <h2 class="scrolly-headline" id="scrollyHeadline">39.2 million U.S. workers</h2>
+      <p  class="scrolly-sub"      id="scrollySub">Each dot is one occupation. Watch what happens when we sort them by what they pay and what AI can actually do.</p>
+      <div class="scrolly-progress" id="scrollyProgress" aria-hidden="true">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== QUESTION ===================== -->
+<section id="question">
+  <div class="wrap">
+    <p class="kicker reveal">01 · The research question</p>
+    <h2 class="reveal"><span class="h2-num">§</span>Two narratives that cannot both be true</h2>
+    <p class="lede-section reveal" style="max-width:780px;">
+      Public discussion of generative AI swings between two incompatible stories about <em>who</em> the labour-market shock will hit hardest. The data must adjudicate.
+    </p>
+
+    <div class="narratives reveal">
+      <div class="narrative public">
+        <span class="tag">Public narrative</span>
+        <h3>“AI threatens only low-income jobs.”</h3>
+        <p>Common in mainstream media and political rhetoric. Frames automation as a threat concentrated on cashiers, fast-food workers, and warehouse staff.</p>
+      </div>
+      <div class="narrative technical">
+        <span class="tag">Technical narrative</span>
+        <h3>“LLMs strike well-paid cognitive work.”</h3>
+        <p>Common in technical circles after 2023. Claims modern AI strikes asymmetrically at legal, analytical, programming and writing occupations.</p>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:2.5rem;">
+      <h3 style="font-family:var(--serif); font-weight:500; font-size:1.25rem; margin-bottom:1rem;">Pre-registered decision rules</h3>
+      <p style="color:var(--ink-soft); max-width:780px;">
+        Both variants were chosen <i>before</i> looking at any number, to prevent the conclusion from being shaped by the observation.
+      </p>
+      <ul style="color:var(--ink-soft); max-width:780px; padding-left:1.1rem;">
+        <li><b>Variant A — correlation.</b> Spearman ρ between AIOE and median wage. Reject if ρ ≥ 0 with p &lt; 0.01.</li>
+        <li><b>Variant B — pool decomposition.</b> Among workers with AIOE ≥ +1σ, share in Q1+Q2. Support if ≥ 70%; reject if &lt; 60%.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DATA ===================== -->
+<section id="data">
+  <div class="wrap">
+    <p class="kicker reveal">02 · The data</p>
+    <h2 class="reveal"><span class="h2-num">§</span>Four sources, one master table, 831 occupations</h2>
+    <p class="lede-section reveal" style="max-width:780px;">
+      All four datasets were integrated through the SOC 2010 ↔ 2018 crosswalk and the
+      O*NET 8-digit → 6-digit aggregation, producing a single master file of
+      <b>831 occupations × 49 columns</b>.
+    </p>
+
+    <div class="sources reveal">
+      <div class="source-card">
+        <div class="role">Employment &amp; wages</div>
+        <div class="name">BLS OEWS</div>
+        <p class="desc">May 2024 national release. Median wages and employment counts covering 154.2M U.S. workers.</p>
+        <p class="cov">Coverage · <b>100%</b></p>
+      </div>
+      <div class="source-card">
+        <div class="role">AI exposure</div>
+        <div class="name">AIOE 2021</div>
+        <p class="desc">Felten, Raj &amp; Seamans — modern AI exposure standardised to z-scores, EAI 2019–2021 benchmark.</p>
+        <p class="cov">Coverage · <b>98.7%</b></p>
+      </div>
+      <div class="source-card">
+        <div class="role">Pre-LLM proxy</div>
+        <div class="name">Frey &amp; Osborne</div>
+        <p class="desc">2013 Oxford automation probability. Used as a black-hat counter-example, not the headline metric.</p>
+        <p class="cov">Coverage · <b>90.0%</b></p>
+      </div>
+      <div class="source-card">
+        <div class="role">Skill vectors</div>
+        <div class="name">O*NET 28.x</div>
+        <p class="desc">35 standardised skill scores per occupation (cognitive, manual, social) — 8-digit averaged to 6-digit SOC.</p>
+        <p class="cov">Coverage · <b>96.4%</b></p>
+      </div>
+    </div>
+
+    <p class="figcap reveal" style="margin-top:1.5rem; text-align:left; max-width:780px;">
+      <b>Limitations declared up-front:</b> U.S.-only scope · AIOE is pre-2023 and may
+      undercount frontier-LLM gains · Frey 2013 is now historical · SOC aggregation
+      averages out within-cell variation. Full bias declaration in
+      <a href="docs/phase1_step1_4_limitations.md">phase1_step1_4_limitations.md</a>.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== FINDINGS ===================== -->
+<section id="findings">
+  <div class="wrap">
+    <p class="kicker reveal">03 · Findings</p>
+    <h2 class="reveal"><span class="h2-num">§</span>Both falsification tests reject the same claim</h2>
+    <p class="lede-section reveal" style="max-width:780px;">
+      Variant A measures the relationship globally (rank correlation). Variant B measures it
+      where the public narrative would predict the strongest signal (the high-exposure pool).
+      They reject through independent methods — eliminating the possibility that the result
+      is an artefact of one methodological choice.
+    </p>
+
+    <!-- Variant A -->
+    <div class="variant reveal">
+      <div class="variant-header">
+        <span class="variant-badge">Variant A · Correlation</span>
+        <span class="variant-verdict">REJECTED — ρ = +0.547 · p ≈ 10⁻⁶⁰</span>
+      </div>
+      <h3>The correlation has the <em>opposite sign</em> from the narrative.</h3>
+      <p style="color:var(--ink-soft); max-width:780px;">
+        On 764 occupations with complete data, the Spearman correlation between AIOE
+        exposure and median wage is <b>ρ = +0.547</b>. Strong, monotonic, and of opposite
+        sign to what the public narrative predicts. The five most populous U.S. occupations
+        spread across the entire AIOE axis — there is no low-wage clustering.
+      </p>
+      <div class="figure">
+        <img src="data_out/figs/V5_creative_landscape.png" alt="V5 — Occupation Risk Landscape: scatter of 764 occupations across AIOE × log-wage with diagonal-gradient encoding the joint exposure-wage space">
+        <p class="figcap">V5 · <i>Occupation Risk Landscape</i> — creative scatter, diagonal-gradient background encodes the joint AIOE × wage space. Built in Python (Matplotlib).</p>
+      </div>
+    </div>
+
+    <!-- Variant B -->
+    <div class="variant reveal">
+      <div class="variant-header">
+        <span class="variant-badge">Variant B · Pool decomposition</span>
+        <span class="variant-verdict">REJECTED — Q1+Q2 = 4.8% (threshold: 60%)</span>
+      </div>
+      <h3>4.8% is the number that closes the case.</h3>
+      <p style="color:var(--ink-soft); max-width:780px;">
+        Of 39.2 million U.S. workers in high-exposure occupations (AIOE ≥ +1σ),
+        only <b>4.8%</b> belong to the bottom two wage quintiles. Q5 alone holds <b>44.1%</b>.
+        Exposure rises monotonically with wage decile — the exact inverse of the public framing.
+      </p>
+      <div class="figure">
+        <img src="data_out/figs/V6_whitehat_decile.png" alt="V6 — White-hat bar chart: high-AIOE share by employment-weighted wage decile, rising monotonically from 0% in D2 to 57.9% in D9">
+        <p class="figcap">V6 · <i>White hat by wage decile</i> — share of workers with AIOE ≥ +1σ within each wage decile (~15.4M workers each). The orange line marks the pre-registered 60% reject threshold.</p>
+      </div>
+    </div>
+
+    <!-- Interactive Quintile Decomposer -->
+    <div class="decomposer reveal" id="decomposer">
+      <h3>Interactive · Where do the 39.2M high-exposure workers actually sit?</h3>
+      <p class="sub">Click any quintile to see its share of the high-exposure pool.</p>
+
+      <div class="quint-bar" id="quintBar" role="tablist" aria-label="Wage quintile decomposer">
+        <!-- segments injected by JS -->
+      </div>
+      <div class="quint-axis">
+        <span>← lowest wages</span>
+        <span>highest wages →</span>
+      </div>
+
+      <div class="decomp-readout" id="decompReadout" aria-live="polite">
+        <div class="quint-name" id="qName">Click a segment</div>
+        <div class="quint-stat" id="qStat">—</div>
+        <p class="quint-narr" id="qNarr">Each segment shows the share of all 39.2 million high-AI-exposure U.S. workers that sits in that wage quintile.</p>
+      </div>
+      <p class="decomp-hint">Source: <a href="data_out/eda/insights.json">data_out/eda/insights.json</a> · variant_B_decomposition.share_of_pool_by_quintile</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MECHANISM ===================== -->
+<section id="mechanism">
+  <div class="wrap">
+    <p class="kicker reveal">04 · The mechanism</p>
+    <h2 class="reveal"><span class="h2-num">§</span>Why — language beats wrenches</h2>
+    <p class="lede-section reveal" style="max-width:780px;">
+      The positive AIOE-wage correlation is not a statistical coincidence: it is the direct
+      consequence of <em>what</em> modern AI is actually good at. Cognitive-communicative
+      skills correlate strongly with exposure; physical-mechanical skills correlate negatively.
+    </p>
+
+    <div class="twoup reveal">
+      <div class="figure-card">
+        <img src="data_out/eda/05_skills_vs_aioe.png" alt="Skills correlation: cognitive-communicative skills positive, physical-mechanical skills negative">
+        <p class="figcap"><b>Skill drivers (O*NET).</b> Writing ρ = +0.83, Reading Comprehension +0.83, Speaking +0.77, Active Listening +0.77 dominate exposure. Operation &amp; Control −0.73, Troubleshooting −0.66, Equipment Maintenance −0.66 dominate insulation.</p>
+      </div>
+      <div class="figure-card">
+        <img src="data_out/eda/04_aioe_by_soc_major.png" alt="Sector-level AIOE: Legal, Business & Financial, Computer & Mathematical at the top; Building Grounds Cleaning, Farming, Construction at the bottom">
+        <p class="figcap"><b>Sector ranking.</b> Most exposed: Legal (+1.32), Business &amp; Financial (+1.26), Computer &amp; Mathematical (+1.02). Most shielded: Building Grounds Cleaning (−1.45), Farming &amp; Forestry (−1.34), Construction (−1.14).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TABLEAU DASHBOARD (V1 + V2 + V3 + V9) ===================== -->
+<section id="dashboard">
+  <div class="wrap-wide">
+    <p class="kicker reveal">05 · Tableau dashboard</p>
+    <h2 class="reveal"><span class="h2-num">§</span>V1 · V2 · V3 · V9 — interactive &amp; cross-filtered</h2>
+    <p class="lede-section reveal" style="max-width:820px;">
+      Four Tableau views linked through bidirectional Dashboard Actions: click any sector in the
+      <b>treemap</b> to filter the <b>scatter</b> and the <b>skill heatmap</b>; lasso a
+      wage-AIOE region in the scatter to drive the others. The
+      <b>“View Slope Chart”</b> button opens <b>V9</b> — a sector-level slope view comparing
+      AIOE 2021 to Frey 2013. Hosted on Tableau Public.
+    </p>
+
+    <div class="embed-card embed-tableau reveal">
+      <div class="tableauPlaceholder" id="viz1778346424123" style="position: relative;">
+        <noscript>
+          <a href="https://public.tableau.com/views/LUISS_DataViz_2026_AIJobs/Dashboard1" rel="noopener" target="_blank">
+            <img alt="LUISS DataViz 2026 — AI Jobs dashboard preview" src="https://public.tableau.com/static/images/LU/LUISS_DataViz_2026_AIJobs/Dashboard1/1_rss.png" style="border: none; max-width:100%;" />
+          </a>
+        </noscript>
+        <object class="tableauViz" style="display:none;">
+          <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+          <param name="embed_code_version" value="3" />
+          <param name="site_root" value="" />
+          <param name="name" value="LUISS_DataViz_2026_AIJobs&#47;Dashboard1" />
+          <param name="tabs" value="no" />
+          <param name="toolbar" value="yes" />
+          <param name="static_image" value="https://public.tableau.com/static/images/LU/LUISS_DataViz_2026_AIJobs/Dashboard1/1.png" />
+          <param name="animate_transition" value="yes" />
+          <param name="display_static_image" value="yes" />
+          <param name="display_spinner" value="yes" />
+          <param name="display_overlay" value="yes" />
+          <param name="display_count" value="yes" />
+          <param name="language" value="en-GB" />
+          <param name="filter" value="publish=yes" />
+        </object>
+      </div>
+    </div>
+    <p class="scroll-hint reveal">↔ scroll horizontally to see the full dashboard</p>
+    <p class="figcap reveal" style="text-align:left; max-width:820px; margin-top:1rem;">
+      Open full-screen in a new window ·
+      <a href="https://public.tableau.com/views/LUISS_DataViz_2026_AIJobs/Dashboard1?:language=en-GB&amp;publish=yes&amp;:display_count=n&amp;:origin=viz_share_link" rel="noopener" target="_blank">public.tableau.com — LUISS_DataViz_2026_AIJobs</a>
+      · also packaged for Tableau Desktop in <a href="dashboard.twbx">dashboard.twbx</a>.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== ARCHETYPES (V4 EMBED) ===================== -->
+<section id="archetypes">
+  <div class="wrap">
+    <p class="kicker reveal">06 · Three archetypes</p>
+    <h2 class="reveal"><span class="h2-num">§</span>If you remember three occupations, remember these</h2>
+    <p class="lede-section reveal" style="max-width:780px;">
+      <b>V4 — explanatory view for non-experts.</b> Three archetypes that span the AIOE × wage
+      space. Hover any point to read why it sits where it sits.
+    </p>
+
+    <div class="embed-card embed-arch reveal">
+      <iframe src="data_out/figs/V4_explanatory_archetypes.html" title="V4 — Three occupational archetypes (Plotly)" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== METHODOLOGICAL DRIFT (V8) ===================== -->
+<section id="drift">
+  <div class="wrap">
+    <p class="kicker reveal">07 · White hat #2</p>
+    <h2 class="reveal"><span class="h2-num">§</span>The honest companion to V7</h2>
+    <p class="lede-section reveal" style="max-width:820px;">
+      <b>Same Frey data as V7. Opposite design choices. Same workers, opposite verdict.</b>
+      V8 takes exactly the dataset the black-hat figure manipulates and shows it straight:
+      Spearman ρ between Frey &amp; Osborne 2013 and AIOE 2021 is <b>−0.365</b> on 680
+      common occupations — the two exposure scores literally disagree. Occupations Frey 2013
+      ranked as most automatable (manual, mechanical, routine) are often the <em>least</em>
+      exposed to modern LLMs, and vice versa. This is the analytical finding the black-hat
+      counter-example below depends on.
+    </p>
+
+    <div class="figure-card reveal" style="background: var(--bg-card); border:1px solid var(--grid); border-radius:12px; padding:1.25rem; margin-top:2rem;">
+      <img src="data_out/figs/V8_drift_frey_vs_aioe.png" alt="V8 — Frey 2013 vs AIOE 2021 bubble scatter showing the methodological drift; cognitive jobs missed by Frey, robotics-era jobs over-rated">
+      <p class="figcap" style="text-align:left; margin-top:.9rem;">
+        V8 · <i>Two metrics, two eras</i> — bubble area ∝ employment · colour = median wage tier.
+        <b>Top-right quadrant</b>: jobs Frey 2013 missed (Accountants, Financial Managers,
+        Software Developers — high modern AIOE, low pre-LLM probability).
+        <b>Bottom-left</b>: jobs Frey 2013 over-rated (manual robotics-era predictions
+        modern AI does not affect). ρ = −0.365 · n = 680 · employment-weighted r = −0.388.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BLACK HAT ===================== -->
+<section id="blackhat" class="blackhat-section">
+  <div class="wrap">
+    <p class="kicker reveal">08 · Black hat</p>
+    <h2 class="reveal"><span class="h2-num">§</span>How to fabricate the opposite story</h2>
+    <p class="lede-section reveal" style="max-width:780px;">
+      A single source swap — AIOE replaced with Frey &amp; Osborne 2013 — plus six small
+      editorial choices, and the headline flips. Same dataset, same workflow, different conclusion.
+      ρ(AIOE, Frey) = <b>−0.363</b> on 686 common occupations: the two metrics literally tell
+      opposite stories.
+    </p>
+
+    <div class="bh-figure reveal">
+      <img src="data_out/figs/V7_blackhat_truncated.png" alt="V7 — Black-hat scatter: wages truncated at $40K, alarmist palette, source swapped to Frey 2013">
+      <p class="figcap">V7 · <i>Black hat</i> — wages truncated below $40K, alarmist palette, source swapped to Frey 2013. The seven manipulations are enumerated below.</p>
+    </div>
+
+    <p class="kicker reveal" style="margin-top:3rem;">Click any card to reveal the honest version</p>
+    <div class="tricks reveal" id="tricks">
+      <!-- injected by JS -->
+    </div>
+
+    <p class="figcap reveal" style="margin-top:2rem; text-align:left; max-width:780px;">
+      Full enumeration with payload pairs in
+      <a href="data_out/blackhat/v7_manipulations.json">data_out/blackhat/v7_manipulations.json</a>.
+      The complementary EDA chart
+      <a href="data_out/eda/06_aioe_vs_frey.png">06_aioe_vs_frey.png</a>
+      shows the methodological drift between AIOE and Frey 2013.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== CAREER EXPLORER ===================== -->
+<section id="explorer">
+  <div class="wrap">
+    <p class="kicker reveal">09 · JS component</p>
+    <h2 class="reveal"><span class="h2-num">§</span>Career Risk Explorer · D3 + vanilla JS</h2>
+    <p class="lede-section reveal" style="max-width:780px;">
+      Search any of 764 U.S. occupations and see its AIOE, median wage, employment, and
+      <b>where it sits on its sector's exposure continuum</b>. Embedded live below — also
+      runnable standalone from <code style="font-family:var(--mono); font-size:.85em;">data_out/web/career_explorer.html</code>.
+    </p>
+
+    <div class="embed-card embed-explorer reveal">
+      <iframe src="data_out/web/career_explorer.html" title="Career Risk Explorer — D3 + vanilla JS" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DELIVERABLES ===================== -->
+<section id="deliverables">
+  <div class="wrap">
+    <p class="kicker reveal">10 · Deliverables</p>
+    <h2 class="reveal"><span class="h2-num">§</span>Nine visual components, three ecosystems</h2>
+
+    <div class="grid-deliv reveal">
+      <div class="deliv">
+        <div class="vname">V1</div>
+        <div class="vtitle">AIOE × wage scatter</div>
+        <div class="vtool">Tableau · interactive · linked</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">V2</div>
+        <div class="vtitle">Sector × skill heatmap</div>
+        <div class="vtool">Tableau · interactive · linked</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">V3</div>
+        <div class="vtitle">Sector treemap</div>
+        <div class="vtool">Tableau · interactive · linked</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">V4</div>
+        <div class="vtitle">Explanatory archetypes</div>
+        <div class="vtool">Python · Plotly · interactive</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">V5</div>
+        <div class="vtitle">Risk Landscape (creative)</div>
+        <div class="vtool">Python · Matplotlib · static</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">V6</div>
+        <div class="vtitle">White hat · decile</div>
+        <div class="vtool">Python · Matplotlib · static</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">V7</div>
+        <div class="vtitle">Black hat · 7 manipulations</div>
+        <div class="vtool">Python · Matplotlib · static</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">V8</div>
+        <div class="vtitle">Frey vs AIOE drift</div>
+        <div class="vtool">Python · Matplotlib · static</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">V9</div>
+        <div class="vtitle">Sector slope · AIOE vs Frey</div>
+        <div class="vtool">Tableau · interactive · linked</div>
+      </div>
+      <div class="deliv">
+        <div class="vname">JS</div>
+        <div class="vtitle">Career Risk Explorer</div>
+        <div class="vtool">D3 v7 + vanilla JS · interactive</div>
+      </div>
+    </div>
+
+    <p class="figcap reveal" style="margin-top:2rem; text-align:left; max-width:780px;">
+      The Tableau workbook is packaged at
+      <a href="dashboard.twbx">dashboard.twbx</a> — V1, V2, V3 and V9 plus the linked
+      <i>Overview</i> dashboard with bidirectional cross-filter actions. Static figures
+      (V4–V8) and the Explorer HTML are reproducible end-to-end via
+      <a href="README.md">scripts in <code style="font-family:var(--mono); font-size:.9em;">/scripts</code></a>
+      (~35 seconds, full pipeline).
+    </p>
+  </div>
+</section>
+
+<!-- ===================== CONCLUSION ===================== -->
+<section id="conclusion">
+  <div class="wrap narrow" style="max-width:820px;">
+    <p class="kicker reveal">11 · Conclusion</p>
+    <h2 class="reveal"><span class="h2-num">§</span>What we found, and what we did not</h2>
+
+    <div class="conclusion-box reveal">
+      <h3>The headline</h3>
+      <p>
+        On modern AI exposure data, the public narrative that AI threatens
+        <em>only</em> low-income jobs is rejected through two independent methods.
+        ρ = +0.547 between AIOE and wage; only 4.8% of high-exposure employment
+        sits in Q1+Q2; the top wage quintile alone absorbs 44.1% of the high-exposure pool.
+        The mechanism is direct: modern AI is strong on language and reasoning skills —
+        exactly the skills high-wage cognitive occupations require.
+      </p>
+
+      <h3 style="margin-top:1.75rem;">What this study cannot say</h3>
+      <ul>
+        <li><b>Exposure ≠ displacement.</b> AIOE measures task overlap with current AI capabilities, not actual job loss. High exposure can produce productivity gains, not unemployment.</li>
+        <li><b>U.S.-only scope.</b> The pattern may differ in economies with different occupational structures or labour-market frictions.</li>
+        <li><b>AIOE is pre-2023</b> and may undercount the frontier-LLM gains of the last two years; the qualitative direction of the effect is unlikely to flip but the magnitudes may move.</li>
+        <li><b>Black-hat counter-example.</b> Switching the metric to Frey &amp; Osborne 2013 produces the opposite headline. Methodology choices are everything in this debate.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT / FOOTER ===================== -->
+<footer id="about">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>About this project</h4>
+        <p>
+          Master's project for <b>Data Visualization 2026</b> · LUISS Guido Carli ·
+          Prof. Blerina Sinaimeri, Giacomo de Luca, Giulia Lauretti.
+        </p>
+        <p>
+          Authors · <b>Emanuele Aicardi · Giuseppe Catrambone · Ludovica De Biase · Filippo Lombardo</b>.
+          Stack · Python (pandas, matplotlib, plotly) · Tableau Public · D3 v7 + vanilla JS.
+          Pipeline reproducible end-to-end from raw sources in ~35 seconds.
+        </p>
+      </div>
+      <div>
+        <h4>Repository</h4>
+        <p>
+          <a href="README.md">README.md</a><br>
+          <a href="docs/phase3_step3_2_report.md">5-page report</a><br>
+          <a href="docs/phase2_step2_2_design_decisions.md">Design decisions</a><br>
+          <a href="docs/phase1_step1_4_limitations.md">Limitations &amp; bias</a>
+        </p>
+      </div>
+      <div>
+        <h4>Sources</h4>
+        <p>
+          <a href="https://www.bls.gov/oes/" rel="noopener" target="_blank">BLS OEWS</a><br>
+          <a href="https://onlinelibrary.wiley.com/doi/10.1002/smj.3286" rel="noopener" target="_blank">AIOE — Felten et al. 2021</a><br>
+          <a href="https://www.oxfordmartin.ox.ac.uk/publications/the-future-of-employment" rel="noopener" target="_blank">Frey &amp; Osborne 2013</a><br>
+          <a href="https://www.onetcenter.org/database.html" rel="noopener" target="_blank">O*NET 28.x</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 · Aicardi · Catrambone · De Biase · Lombardo · Data Visualization 2026 project</span>
+      <span>Hosted on GitHub Pages · No tracking · No cookies</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== SCRIPTS ===================== -->
+<script>
+(function () {
+  'use strict';
+
+  /* -------- 1 · Scroll progress bar -------- */
+  var progress = document.getElementById('progress');
+  function updateProgress() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = p + '%';
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  updateProgress();
+
+  /* -------- 2 · Reveal-on-scroll -------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('visible'); });
+  }
+
+  /* -------- 3 · Animated headline counters -------- */
+  var counters = document.querySelectorAll('.counter');
+  function animateCounter(el) {
+    var target   = parseFloat(el.dataset.target);
+    var decimals = parseInt(el.dataset.decimals || '0', 10);
+    var dur      = 1400;
+    var t0       = null;
+    function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+    function step(ts) {
+      if (!t0) t0 = ts;
+      var t = Math.min(1, (ts - t0) / dur);
+      var v = target * easeOutCubic(t);
+      el.textContent = v.toFixed(decimals);
+      if (t < 1) requestAnimationFrame(step);
+      else el.textContent = target.toFixed(decimals);
+    }
+    requestAnimationFrame(step);
+  }
+  if ('IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          animateCounter(e.target);
+          co.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(function (el) { co.observe(el); });
+  } else {
+    counters.forEach(animateCounter);
+  }
+
+  /* -------- 4 · Quintile Pool Decomposer (interactive) --------
+     Data from data_out/eda/insights.json :: variant_B_decomposition.share_of_pool_by_quintile
+  */
+  var quintData = [
+    { id: 'Q1', name: 'Q1 — lowest wages', share: 0.0018, color: '#2166AC',
+      narr: 'The bottom wage quintile holds ~30.8M workers — but only 0.2% of the high-exposure pool. Almost no AI-exposure pressure here.' },
+    { id: 'Q2', name: 'Q2',                share: 0.0466, color: '#92C5DE',
+      narr: 'Q2 contributes 4.7% of the pool. Combined with Q1, the bottom two quintiles total only 4.8% — the headline number that rejects Variant B.' },
+    { id: 'Q3', name: 'Q3 — middle',       share: 0.1824, color: '#F4A582',
+      narr: 'The middle quintile already carries 18.2% of the pool — more than the bottom two combined by a factor of nearly 4×.' },
+    { id: 'Q4', name: 'Q4',                share: 0.3281, color: '#D6604D',
+      narr: 'Q4 holds 32.8% of high-exposure workers — the largest single block after Q5. AI exposure is concentrated in the upper-middle, not the floor.' },
+    { id: 'Q5', name: 'Q5 — highest wages', share: 0.4411, color: '#B2182B',
+      narr: 'Q5 alone absorbs 44.1% of the high-exposure pool — more than nine times the Q1+Q2 share. The exact opposite of the public narrative.' }
+  ];
+
+  var qBar = document.getElementById('quintBar');
+  if (qBar) {
+    quintData.forEach(function (q, i) {
+      var seg = document.createElement('div');
+      seg.className = 'quint-seg';
+      seg.style.flex = q.share;
+      seg.style.background = q.color;
+      seg.dataset.idx = i;
+      seg.setAttribute('role', 'tab');
+      seg.setAttribute('aria-label', q.name + ': ' + (q.share * 100).toFixed(1) + '% of high-exposure pool');
+      seg.innerHTML =
+        '<span class="qlabel">' + q.id + '</span>' +
+        '<span>' + (q.share * 100).toFixed(1) + '%</span>';
+      seg.addEventListener('click', function () { selectQuint(i); });
+      qBar.appendChild(seg);
+    });
+
+    function selectQuint(i) {
+      var q = quintData[i];
+      var segs = qBar.querySelectorAll('.quint-seg');
+      segs.forEach(function (s, j) { s.classList.toggle('active', j === i); });
+      document.getElementById('qName').textContent = q.name;
+      document.getElementById('qStat').innerHTML =
+        '<b>' + (q.share * 100).toFixed(1) + '%</b> of the high-AI-exposure pool · ' +
+        '~' + (q.share * 39.16).toFixed(1) + 'M workers';
+      document.getElementById('qNarr').textContent = q.narr;
+    }
+    selectQuint(4); // start on Q5 to show the punchline
+  }
+
+  /* -------- 5 · Tableau Public embed loader -------- */
+  var tableauDiv = document.getElementById('viz1778346424123');
+  if (tableauDiv) {
+    var vizObj = tableauDiv.getElementsByTagName('object')[0];
+    if (vizObj) {
+      // Use Tableau's native dashboard size (1500x927) on desktop / tablet,
+      // and the mobile layout below 540px. The .embed-tableau wrapper handles
+      // horizontal scroll for viewports between 540px and 1500px.
+      if (window.innerWidth > 540) {
+        vizObj.style.width  = '1500px';
+        vizObj.style.height = '927px';
+      } else {
+        vizObj.style.width  = '100%';
+        vizObj.style.height = '1277px';
+      }
+      var s = document.createElement('script');
+      s.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+      vizObj.parentNode.insertBefore(s, vizObj);
+    }
+  }
+
+  /* -------- 6 · Inversion Reveal scrollytelling -------- */
+  (function initReveal() {
+    var section = document.getElementById('reveal-section');
+    var svg     = document.getElementById('revealSvg');
+    if (!section || !svg) return;
+
+    var SVGNS  = 'http://www.w3.org/2000/svg';
+    var plotL  = 60, plotR = 750, plotT = 40, plotB = 420;
+
+    // Featured cast — real numbers from data_out/eda/insights.json + master CSV.
+    // (lx, ly, side) = explicit label-anchor position in chart-space (frames 2-4).
+    // A connector line is drawn from the dot to the label; this lets us fan
+    // labels out cleanly when multiple characters share a decile.
+    var lowWageCast = [
+      { name: 'Cement Mason',     aioe: -1.78, decile: 4, lx: 250, ly: 268, side: 'right' },
+      { name: 'Landscaper',       aioe: -1.82, decile: 2, lx: 250, ly: 340, side: 'right' },
+      { name: 'Fast-Food Worker', aioe: -1.10, decile: 1, lx: 360, ly: 388, side: 'right' },
+      { name: 'Janitor',          aioe: -1.45, decile: 2, lx: 360, ly: 414, side: 'right' }
+    ];
+    lowWageCast.forEach(function (d) { d.role = 'low'; });
+
+    var highWageCast = [
+      { name: 'HR Manager',         aioe: 1.32, decile: 10, lx: 400, ly: 80,  side: 'left' },
+      { name: 'Software Developer', aioe: 1.24, decile: 10, lx: 400, ly: 120, side: 'left' },
+      { name: 'Financial Manager',  aioe: 1.45, decile: 10, lx: 400, ly: 160, side: 'left' },
+      { name: 'Management Analyst', aioe: 1.43, decile: 9,  lx: 400, ly: 200, side: 'left' },
+      { name: 'Accountant',         aioe: 1.48, decile: 8,  lx: 400, ly: 240, side: 'left' }
+    ];
+    highWageCast.forEach(function (d) { d.role = 'high'; });
+
+    // Generate ~180 background dots from a bivariate-normal distribution
+    // matching the real ρ ≈ +0.547 between AIOE and wage decile.
+    function randn() {
+      var u = 0, v = 0;
+      while (u === 0) u = Math.random();
+      while (v === 0) v = Math.random();
+      return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+    }
+    var rho = 0.55;
+    var bgDots = [];
+    for (var i = 0; i < 180; i++) {
+      var u1 = randn(), u2 = randn();
+      var aioe   = Math.max(-2.4, Math.min(1.9, u1 * 0.95));
+      var wageZ  = rho * u1 + Math.sqrt(1 - rho * rho) * u2;
+      var decile = Math.max(1, Math.min(10, Math.round(5.5 + wageZ * 1.6)));
+      bgDots.push({ aioe: aioe, decile: decile });
+    }
+
+    var allDots = bgDots.concat(lowWageCast).concat(highWageCast);
+
+    function aioeToX(a) {
+      var ax = Math.max(-2.5, Math.min(2, a));
+      return plotL + (ax + 2) / 4 * (plotR - plotL);
+    }
+    function decileToY(d) {
+      return plotT + (10 - d) / 9 * (plotB - plotT);
+    }
+
+    // Stable pseudo-random scatter positions for the unsorted cloud (stages 0/1).
+    allDots.forEach(function (d, idx) {
+      var ang = ((idx * 137.508) % 360) * Math.PI / 180;
+      var r   = 30 + ((idx * 7919) % 170);
+      d.rx = 400 + r * Math.cos(ang) + ((idx * 31) % 27) - 13;
+      d.ry = 240 + r * 0.55 * Math.sin(ang) + ((idx * 17) % 19) - 9;
+      d.rx = Math.max(80, Math.min(720, d.rx));
+      d.ry = Math.max(70, Math.min(410, d.ry));
+      d.cx = aioeToX(d.aioe);
+      d.cy = decileToY(d.decile);
+    });
+
+    // Render dots
+    var dotGroup = document.getElementById('dotGroup');
+    allDots.forEach(function (d) {
+      var c = document.createElementNS(SVGNS, 'circle');
+      c.setAttribute('cx', d.rx);
+      c.setAttribute('cy', d.ry);
+      c.setAttribute('r', d.role ? 6 : 4);
+      c.setAttribute('fill', '#bbb');
+      c.setAttribute('opacity', '0.55');
+      dotGroup.appendChild(c);
+      d.el = c;
+    });
+
+    // Build labels (initially hidden). Each label is a <g> containing
+    // (1) a thin connector line and (2) a 2-line <text>.
+    var labelGroup = document.getElementById('labelGroup');
+    function makeLabel(d, color) {
+      var g = document.createElementNS(SVGNS, 'g');
+      g.dataset.role = d.role;
+      g.style.opacity = '0';
+
+      // Connector line — drawn first so it sits behind the text.
+      var conn = document.createElementNS(SVGNS, 'line');
+      conn.setAttribute('stroke', color);
+      conn.setAttribute('stroke-width', '0.8');
+      conn.setAttribute('opacity', '0');
+      conn.style.transition = 'opacity .4s ease';
+      g.appendChild(conn);
+
+      var t = document.createElementNS(SVGNS, 'text');
+      t.setAttribute('fill', color);
+      t.setAttribute('font-size', '13');
+      t.setAttribute('font-family', 'Inter, sans-serif');
+      t.setAttribute('font-weight', '600');
+
+      var s1 = document.createElementNS(SVGNS, 'tspan');
+      s1.textContent = d.name;
+      t.appendChild(s1);
+
+      var s2 = document.createElementNS(SVGNS, 'tspan');
+      s2.setAttribute('dy', '13');
+      s2.setAttribute('font-size', '11');
+      s2.setAttribute('font-weight', '400');
+      s2.setAttribute('opacity', '0.75');
+      s2.textContent = 'AIOE ' + (d.aioe >= 0 ? '+' : '') + d.aioe.toFixed(2);
+      t.appendChild(s2);
+
+      g.appendChild(t);
+      labelGroup.appendChild(g);
+      d.label     = g;
+      d.text      = t;
+      d.tspan2    = s2;
+      d.connector = conn;
+    }
+    lowWageCast.forEach(function (d) { makeLabel(d, '#2166AC'); });
+    highWageCast.forEach(function (d) { makeLabel(d, '#B2182B'); });
+
+    // Place a label and (optionally) its connector.
+    //   mode 'chart' — label at d.lx/d.ly with connector to (d.cx, d.cy)
+    //   mode 'row'   — label centred above (dotX, dotY), no connector (frame 1)
+    function positionLabel(d, mode, dotX, dotY) {
+      var labelX, labelY, anchor, showConnector = false;
+
+      if (mode === 'chart') {
+        labelX        = d.lx;
+        labelY        = d.ly;
+        anchor        = (d.side === 'left') ? 'end' : 'start';
+        showConnector = true;
+        dotX          = d.cx;
+        dotY          = d.cy;
+      } else {
+        labelX = dotX;
+        labelY = dotY - 22;
+        anchor = 'middle';
+      }
+
+      d.text.setAttribute('x', labelX);
+      d.text.setAttribute('y', labelY);
+      d.text.setAttribute('text-anchor', anchor);
+      d.tspan2.setAttribute('x', labelX);
+
+      if (showConnector) {
+        var labelEdgeX = (anchor === 'end') ? labelX + 4 : labelX - 4;
+        var dotEdgeX   = (anchor === 'end') ? dotX - 9   : dotX + 9;
+        d.connector.setAttribute('x1', labelEdgeX);
+        d.connector.setAttribute('y1', labelY - 5);
+        d.connector.setAttribute('x2', dotEdgeX);
+        d.connector.setAttribute('y2', dotY);
+        d.connector.style.opacity = '0.5';
+      } else {
+        d.connector.style.opacity = '0';
+      }
+    }
+
+    var STEPS = [
+      { title: '39.2 million U.S. workers',
+        sub:   'Each dot is one occupation. Watch what happens when we sort them by what they pay and what AI can actually do.' },
+      { title: 'We were told AI would hit them first',
+        sub:   'Cashiers, cleaners, cement masons, landscapers — the public-narrative casualties of automation.' },
+      { title: 'But here is where they actually live in the labour market',
+        sub:   'Sorted by AI exposure (horizontal) and wage decile (vertical). The diagonal is real: ρ = +0.547 between exposure and wage.' },
+      { title: 'Only 4.8% of high-AI-exposure workers sit in the bottom two quintiles',
+        sub:   'The pre-registered reject threshold was 60%. The observed value is twelve times smaller.' },
+      { title: 'Because modern AI speaks language',
+        sub:   'Accountants, software developers, financial managers, management analysts — these are the workers actually exposed.' }
+    ];
+
+    var axisGroup     = document.getElementById('axisGroup');
+    var bigCallout    = document.getElementById('bigCallout');
+    var bigCalloutSub = document.getElementById('bigCalloutSub');
+    var hl            = document.getElementById('scrollyHeadline');
+    var sb            = document.getElementById('scrollySub');
+    var sl            = document.getElementById('scrollyStep');
+    var progDots      = document.querySelectorAll('#scrollyProgress .dot');
+
+    var currentStep = -1;
+    var textTimer = null;
+
+    function setStep(s) {
+      if (s === currentStep) return;
+      currentStep = s;
+      section.dataset.step = String(s);
+
+      progDots.forEach(function (d, i) {
+        d.classList.toggle('active', i === s);
+        d.classList.toggle('done', i < s);
+      });
+
+      hl.classList.add('fading');
+      sb.classList.add('fading');
+      if (textTimer) clearTimeout(textTimer);
+      textTimer = setTimeout(function () {
+        hl.textContent = STEPS[s].title;
+        sb.textContent = STEPS[s].sub;
+        sl.textContent = 'Frame ' + (s + 1) + ' of 5 · keep scrolling';
+        hl.classList.remove('fading');
+        sb.classList.remove('fading');
+      }, 200);
+
+      applyStage(s);
+    }
+
+    function setLabelOpacity(role, opacity) {
+      Array.prototype.forEach.call(labelGroup.children, function (g) {
+        if (g.dataset.role === role) g.style.opacity = opacity;
+        else                          g.style.opacity = '0';
+      });
+    }
+    function hideAllLabels() {
+      Array.prototype.forEach.call(labelGroup.children, function (g) { g.style.opacity = '0'; });
+    }
+
+    function applyStage(s) {
+      if (s === 0) {
+        allDots.forEach(function (d) {
+          d.el.setAttribute('cx', d.rx);
+          d.el.setAttribute('cy', d.ry);
+          d.el.setAttribute('fill', '#bbb');
+          d.el.setAttribute('opacity', '0.55');
+          d.el.setAttribute('r', d.role ? 5 : 4);
+        });
+        axisGroup.setAttribute('opacity', '0');
+        bigCallout.setAttribute('opacity', '0');
+        bigCalloutSub.setAttribute('opacity', '0');
+        hideAllLabels();
+      }
+      else if (s === 1) {
+        // Random cloud + low-wage cast pulled to a labelled row at the bottom
+        allDots.forEach(function (d) {
+          if (d.role === 'low') {
+            var idx  = lowWageCast.indexOf(d);
+            var lowX = 160 + idx * 160;       // wider spacing prevents label collisions
+            var lowY = 360;                    // single row, label centred above each dot
+            d.el.setAttribute('cx', lowX);
+            d.el.setAttribute('cy', lowY);
+            d.el.setAttribute('fill', '#2166AC');
+            d.el.setAttribute('opacity', '1');
+            d.el.setAttribute('r', 9);
+            positionLabel(d, 'row', lowX, lowY);
+          } else {
+            d.el.setAttribute('cx', d.rx);
+            d.el.setAttribute('cy', d.ry);
+            d.el.setAttribute('fill', '#cfcfcf');
+            d.el.setAttribute('opacity', '0.4');
+            d.el.setAttribute('r', d.role ? 5 : 4);
+          }
+        });
+        axisGroup.setAttribute('opacity', '0');
+        bigCallout.setAttribute('opacity', '0');
+        bigCalloutSub.setAttribute('opacity', '0');
+        setLabelOpacity('low', '1');
+      }
+      else if (s === 2) {
+        // Move every dot to its (AIOE, wage-decile) coordinate; axis appears
+        allDots.forEach(function (d) {
+          d.el.setAttribute('cx', d.cx);
+          d.el.setAttribute('cy', d.cy);
+          d.el.setAttribute('fill', d.role === 'low' ? '#2166AC' : '#bbb');
+          d.el.setAttribute('opacity', d.role === 'low' ? '1' : '0.7');
+          d.el.setAttribute('r', d.role ? 6 : 4);
+        });
+        lowWageCast.forEach(function (d) { positionLabel(d, 'chart'); });
+        axisGroup.setAttribute('opacity', '1');
+        bigCallout.setAttribute('opacity', '0');
+        bigCalloutSub.setAttribute('opacity', '0');
+        setLabelOpacity('low', '1');
+      }
+      else if (s === 3) {
+        // High-AIOE dots glow red, others fade. The 4.8% reveal.
+        allDots.forEach(function (d) {
+          d.el.setAttribute('cx', d.cx);
+          d.el.setAttribute('cy', d.cy);
+          if (d.aioe >= 1.0) {
+            d.el.setAttribute('fill', '#B2182B');
+            d.el.setAttribute('opacity', '0.92');
+            d.el.setAttribute('r', d.role ? 7 : 5);
+          } else {
+            d.el.setAttribute('fill', '#d8d8d8');
+            d.el.setAttribute('opacity', '0.18');
+            d.el.setAttribute('r', d.role ? 4 : 3);
+          }
+        });
+        axisGroup.setAttribute('opacity', '1');
+        bigCallout.setAttribute('opacity', '1');
+        bigCalloutSub.setAttribute('opacity', '1');
+        hideAllLabels();
+      }
+      else if (s === 4) {
+        // High-wage cast in red with labels; rest of high-AIOE cloud subdued
+        allDots.forEach(function (d) {
+          d.el.setAttribute('cx', d.cx);
+          d.el.setAttribute('cy', d.cy);
+          if (d.role === 'high') {
+            d.el.setAttribute('fill', '#B2182B');
+            d.el.setAttribute('opacity', '1');
+            d.el.setAttribute('r', 9);
+          } else if (d.aioe >= 1.0) {
+            d.el.setAttribute('fill', '#D6604D');
+            d.el.setAttribute('opacity', '0.55');
+            d.el.setAttribute('r', d.role ? 5 : 4);
+          } else {
+            d.el.setAttribute('fill', '#dadada');
+            d.el.setAttribute('opacity', '0.18');
+            d.el.setAttribute('r', d.role ? 4 : 3);
+          }
+        });
+        highWageCast.forEach(function (d) { positionLabel(d, 'chart'); });
+        axisGroup.setAttribute('opacity', '1');
+        bigCallout.setAttribute('opacity', '0');
+        bigCalloutSub.setAttribute('opacity', '0');
+        setLabelOpacity('high', '1');
+      }
+    }
+
+    // Map page scroll to current frame
+    function update() {
+      var rect = section.getBoundingClientRect();
+      var scrollable = rect.height - window.innerHeight;
+      if (scrollable <= 0) { setStep(0); return; }
+      var progress = -rect.top / scrollable;
+      progress = Math.max(0, Math.min(0.999, progress));
+      var step = Math.floor(progress * STEPS.length);
+      setStep(step);
+    }
+    var rafQueued = false;
+    function onScroll() {
+      if (rafQueued) return;
+      rafQueued = true;
+      requestAnimationFrame(function () { update(); rafQueued = false; });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+
+    // Honour reduced-motion: jump straight to the final frame
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setStep(4);
+    } else {
+      update();
+    }
+  })();
+
+  /* -------- 7 · Black-hat trick toggle --------
+     Seven manipulations applied to V7 (sourced narratively from
+     data_out/blackhat/v7_manipulations.json + the design-decisions doc).
+  */
+  var tricks = [
+    { num: '01', title: 'Source swap',
+      blackhat: 'AI exposure metric replaced: AIOE 2021 → Frey &amp; Osborne 2013.',
+      honest:   'Honest version uses AIOE, the modern post-deep-learning exposure benchmark. ρ(AIOE, Frey) = −0.363 — they literally disagree.' },
+    { num: '02', title: 'Wage truncation',
+      blackhat: 'Y-axis cropped to wages &lt; $40K. Half the labour market disappears.',
+      honest:   'White-hat charts show the full wage distribution on a log scale, including the high-wage cognitive cluster.' },
+    { num: '03', title: 'Alarmist palette',
+      blackhat: 'Red-saturated colour scale, dark background, “urgent” glow on the dots.',
+      honest:   'White hat uses a balanced diverging palette (blue ↔ red, neutral mid) and neutral background.' },
+    { num: '04', title: 'Editorial title',
+      blackhat: '“Low-wage workers face automation crisis” — a conclusion baked into the chart title.',
+      honest:   'White-hat title states the variable being plotted, not a conclusion.' },
+    { num: '05', title: 'No methodology',
+      blackhat: 'Sample size, source, and date all stripped from the chart caption.',
+      honest:   'White hat reports n = 686 occupations, source, date, and the +1σ threshold inline.' },
+    { num: '06', title: 'Cherry-picked annotations',
+      blackhat: 'Three low-wage low-cognitive occupations highlighted; cognitive high-wage exposure ignored.',
+      honest:   'White hat annotates representative occupations across the full AIOE × wage space (V4 archetypes).' },
+    { num: '07', title: 'Dropped sample size',
+      blackhat: 'No N, no p-value, no confidence — just the shape.',
+      honest:   'White hat reports ρ = +0.547, p ≈ 10⁻⁶⁰, n = 764 directly in the figure.' }
+  ];
+
+  var trickRoot = document.getElementById('tricks');
+  if (trickRoot) {
+    tricks.forEach(function (t) {
+      var el = document.createElement('div');
+      el.className = 'trick';
+      el.innerHTML =
+        '<div class="trick-num">Trick ' + t.num + '</div>' +
+        '<div class="trick-title">' + t.title + '</div>' +
+        '<p class="trick-blackhat">' + t.blackhat + '</p>' +
+        '<p class="trick-honest">→ ' + t.honest + '</p>' +
+        '<div class="toggle-hint" data-show="Reveal honest version" data-hide="Hide">Reveal honest version</div>';
+      el.addEventListener('click', function () {
+        el.classList.toggle('expanded');
+        var hint = el.querySelector('.toggle-hint');
+        hint.textContent = el.classList.contains('expanded') ? hint.dataset.hide : hint.dataset.show;
+      });
+      trickRoot.appendChild(el);
+    });
+  }
+})();
+</script>
+
+</body>
+</html>

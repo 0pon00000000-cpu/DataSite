@@ -1,0 +1,67 @@
+soc_major,soc_major_title,skill_category,mean_z_score,tot_emp
+11,Management,cognitive,0.8086190136093605,10966830.0
+11,Management,manual,-0.3381476677914746,10966830.0
+11,Management,social,1.6451308702006444,10966830.0
+13,Business & Financial,cognitive,0.5243295593739404,10351430.0
+13,Business & Financial,manual,-0.721875690677323,10351430.0
+13,Business & Financial,social,0.6004536808099438,10351430.0
+15,Computer & Mathematical,cognitive,0.9174908597606519,5192870.0
+15,Computer & Mathematical,manual,0.16426277584379245,5192870.0
+15,Computer & Mathematical,social,-0.06755954016311101,5192870.0
+17,Architecture & Engineering,cognitive,1.001030602617058,2567220.0
+17,Architecture & Engineering,manual,0.14682267263298704,2567220.0
+17,Architecture & Engineering,social,0.2709729831202185,2567220.0
+19,"Life, Physical & Social Science",cognitive,0.8658004703928068,1446780.0
+19,"Life, Physical & Social Science",manual,-0.1636561436331423,1446780.0
+19,"Life, Physical & Social Science",social,0.19789077069464167,1446780.0
+21,Community & Social Service,cognitive,0.5244386182283558,2569640.0
+21,Community & Social Service,manual,-0.6249852420998863,2569640.0
+21,Community & Social Service,social,0.9647135256718471,2569640.0
+23,Legal,cognitive,0.47385874243545356,1273410.0
+23,Legal,manual,-0.9338220704953062,1273410.0
+23,Legal,social,0.42878139974044543,1273410.0
+25,Education,cognitive,0.3878415777441085,8947690.0
+25,Education,manual,-0.6244598688555313,8947690.0
+25,Education,social,0.5618348104761849,8947690.0
+27,Arts & Entertainment,cognitive,0.24926790607939178,2098720.0
+27,Arts & Entertainment,manual,-0.5593448677136073,2098720.0
+27,Arts & Entertainment,social,0.4330210098001105,2098720.0
+29,Healthcare Practitioners,cognitive,0.6330942716875058,9592720.0
+29,Healthcare Practitioners,manual,-0.08729416417551712,9592720.0
+29,Healthcare Practitioners,social,0.7540685326744812,9592720.0
+31,Healthcare Support,cognitive,-0.4836830512071285,7448000.0
+31,Healthcare Support,manual,-0.45700428743744964,7448000.0
+31,Healthcare Support,social,0.08519505700376105,7448000.0
+33,Protective Service,cognitive,-0.2548413531219777,3654920.0
+33,Protective Service,manual,-0.1767522644016517,3654920.0
+33,Protective Service,social,0.15628191415631137,3654920.0
+35,Food Preparation & Serving,cognitive,-1.0203324865599999,13613500.0
+35,Food Preparation & Serving,manual,-0.5201965132566989,13613500.0
+35,Food Preparation & Serving,social,-0.25913106756502613,13613500.0
+37,Building Grounds Cleaning,cognitive,-1.1717993003533607,4496160.0
+37,Building Grounds Cleaning,manual,-0.16575314048477446,4496160.0
+37,Building Grounds Cleaning,social,-0.8026489277339116,4496160.0
+39,Personal Care & Service,cognitive,-0.5494128821950176,3159920.0
+39,Personal Care & Service,manual,-0.531300444435822,3159920.0
+39,Personal Care & Service,social,0.019178879875947397,3159920.0
+41,Sales,cognitive,-0.49998599189738957,13351670.0
+41,Sales,manual,-0.7505176019504776,13351670.0
+41,Sales,social,0.3503274629369574,13351670.0
+43,Office & Administrative,cognitive,-0.35772634484314564,18218060.0
+43,Office & Administrative,manual,-0.7955264978714783,18218060.0
+43,Office & Administrative,social,-0.10116474465670851,18218060.0
+45,"Farming, Fishing, Forestry",cognitive,-0.7619229914502118,440980.0
+45,"Farming, Fishing, Forestry",manual,0.5305953974824251,440980.0
+45,"Farming, Fishing, Forestry",social,-0.6110564866136742,440980.0
+47,Construction & Extraction,cognitive,-0.42811054393616077,6361730.0
+47,Construction & Extraction,manual,0.7839680652419919,6361730.0
+47,Construction & Extraction,social,-0.2711555040924592,6361730.0
+49,"Installation, Maintenance & Repair",cognitive,-0.09636830261993747,6045030.0
+49,"Installation, Maintenance & Repair",manual,1.620606752365765,6045030.0
+49,"Installation, Maintenance & Repair",social,-0.24116351081650486,6045030.0
+51,Production,cognitive,-0.5603038361843359,8743430.0
+51,Production,manual,0.49475040070386417,8743430.0
+51,Production,social,-0.607758461507226,8743430.0
+53,Transportation & Material Moving,cognitive,-0.9245503953529195,13645590.0
+53,Transportation & Material Moving,manual,0.16756455209446025,13645590.0
+53,Transportation & Material Moving,social,-0.7771510451950783,13645590.0

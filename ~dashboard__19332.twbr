@@ -1,0 +1,1421 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='v1_v3_occupations' inline='true' name='federated.1ljs1ul1ebhcqt0zo2sf4005087v' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='v1_v3_occupations' name='textscan.1xfrodj07l7uso16afnck1ls4exg'>
+            <connection class='textscan' cleaning='yes' compat='no' csvFile='C:/Users/ludov/OneDrive/Desktop/project-data-visualization/data_out/tableau/v1_v3_occupations.csv' dataRefreshTime='' directory='C:/Users/ludov/OneDrive/Desktop/project-data-visualization/data_out/tableau' filename='C:/Users/ludov/AppData/Local/Temp/TableauTemp/1rs4n440pqxk4k19awlu50oyh4oq/v1_v3_occupations.csv.xlsx' interpretationMode='8' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1xfrodj07l7uso16afnck1ls4exg' name='v1_v3_occupations.csv' table='[C:\Users\ludov\OneDrive\Desktop\project-data-visualization\data_out\tableau\v1_v3_occupations#csv]' type='table'>
+          <columns character-set='UTF-8' gridOrigin='A1:S832:no:A1:S832:0' header='yes' locale='en_US' separator=',' text-qualifier='&quot;'>
+            <column datatype='string' name='occ_code' ordinal='0' />
+            <column datatype='string' name='occ_title' ordinal='1' />
+            <column datatype='integer' name='soc_major' ordinal='2' />
+            <column datatype='string' name='soc_major_title' ordinal='3' />
+            <column datatype='integer' name='tot_emp' ordinal='4' />
+            <column datatype='real' name='median_wage_annual' ordinal='5' />
+            <column datatype='real' name='log_median_wage' ordinal='6' />
+            <column datatype='real' name='aioe_score' ordinal='7' />
+            <column datatype='string' name='aioe_tier' ordinal='8' />
+            <column datatype='integer' name='aioe_high_flag' ordinal='9' />
+            <column datatype='real' name='frey_osborne_prob' ordinal='10' />
+            <column datatype='string' name='wage_q_emp' ordinal='11' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:S832:no:A1:S832:0&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='quote-char'>&quot;\&quot;&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>occ_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[occ_code]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>occ_code</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>occ_title</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[occ_title]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>occ_title</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>soc_major</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[soc_major]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>soc_major</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>soc_major_title</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[soc_major_title]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>soc_major_title</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tot_emp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tot_emp]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>tot_emp</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_wage_annual</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_wage_annual]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>median_wage_annual</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>log_median_wage</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[log_median_wage]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>log_median_wage</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aioe_score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[aioe_score]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>aioe_score</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aioe_tier</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[aioe_tier]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>aioe_tier</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aioe_high_flag</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[aioe_high_flag]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>aioe_high_flag</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>frey_osborne_prob</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[frey_osborne_prob]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>frey_osborne_prob</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>wage_q_emp</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[wage_q_emp]</local-name>
+            <parent-name>[v1_v3_occupations.csv]</parent-name>
+            <remote-alias>wage_q_emp</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='v1_v3_occupations.csv' datatype='table' name='[__tableau_internal_object_id__].[v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06]' role='measure' type='quantitative' />
+      <column datatype='real' default-format='c#,##0&quot; $&quot;;-#,##0&quot; $&quot;' name='[median_wage_annual]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='it_IT' class='hyper' dbname='Data/TableauTemp/#TableauTemp_0di1snl0gzmh3x1g0p91f1k5dqv6.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/01/2026 10:24:50 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>occ_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[occ_code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>occ_code</remote-alias>
+              <ordinal>0</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>831</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>occ_title</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[occ_title]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>occ_title</remote-alias>
+              <ordinal>1</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>831</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>soc_major</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[soc_major]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>soc_major</remote-alias>
+              <ordinal>2</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>soc_major_title</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[soc_major_title]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>soc_major_title</remote-alias>
+              <ordinal>3</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tot_emp</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[tot_emp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tot_emp</remote-alias>
+              <ordinal>4</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>804</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>median_wage_annual</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[median_wage_annual]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>median_wage_annual</remote-alias>
+              <ordinal>5</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>749</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>log_median_wage</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[log_median_wage]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>log_median_wage</remote-alias>
+              <ordinal>6</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>749</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>aioe_score</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[aioe_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>aioe_score</remote-alias>
+              <ordinal>7</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>760</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>aioe_tier</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[aioe_tier]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>aioe_tier</remote-alias>
+              <ordinal>8</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>aioe_high_flag</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[aioe_high_flag]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>aioe_high_flag</remote-alias>
+              <ordinal>9</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>frey_osborne_prob</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[frey_osborne_prob]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>frey_osborne_prob</remote-alias>
+              <ordinal>10</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>190</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>wage_q_emp</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[wage_q_emp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>wage_q_emp</remote-alias>
+              <ordinal>11</ordinal>
+              <family>v1_v3_occupations.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;IT&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='v1_v3_occupations.csv' id='v1_v3_occupations.csv_0A2C01998E944BBB8BC7E80440418A06'>
+            <properties context=''>
+              <relation connection='textscan.1xfrodj07l7uso16afnck1ls4exg' name='v1_v3_occupations.csv' table='[C:\Users\ludov\OneDrive\Desktop\project-data-visualization\data_out\tableau\v1_v3_occupations#csv]' type='table'>
+                <columns character-set='UTF-8' gridOrigin='A1:S832:no:A1:S832:0' header='yes' locale='en_US' separator=',' text-qualifier='&quot;'>
+                  <column datatype='string' name='occ_code' ordinal='0' />
+                  <column datatype='string' name='occ_title' ordinal='1' />
+                  <column datatype='integer' name='soc_major' ordinal='2' />
+                  <column datatype='string' name='soc_major_title' ordinal='3' />
+                  <column datatype='integer' name='tot_emp' ordinal='4' />
+                  <column datatype='real' name='median_wage_annual' ordinal='5' />
+                  <column datatype='real' name='log_median_wage' ordinal='6' />
+                  <column datatype='real' name='aioe_score' ordinal='7' />
+                  <column datatype='string' name='aioe_tier' ordinal='8' />
+                  <column datatype='integer' name='aioe_high_flag' ordinal='9' />
+                  <column datatype='real' name='frey_osborne_prob' ordinal='10' />
+                  <column datatype='string' name='wage_q_emp' ordinal='11' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='v2_heatmap_skill_category' inline='true' name='federated.1ec7elu06ijuz317uz2191w6o9fp' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='v2_heatmap_skill_category' name='textscan.1502qj30nkwa9z196xh4c1p1kcvt'>
+            <connection class='textclean' cleaning='yes' compat='no' csvFile='C:/Users/ludov/OneDrive/Desktop/project-data-visualization/data_out/tableau/v2_heatmap_skill_category.csv' dataRefreshTime='' directory='C:/Users/ludov/OneDrive/Desktop/project-data-visualization/data_out/tableau' filename='C:/Users/ludov/AppData/Local/Temp/TableauTemp/14tj3am167p8pp1e00kvr1ptfuva/v2_heatmap_skill_category.csv.xlsx' interpretationMode='8' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1502qj30nkwa9z196xh4c1p1kcvt' name='v2_heatmap_skill_category.csv' table='[v2_heatmap_skill_category#csv$]' type='table'>
+          <columns character-set='UTF-8' gridOrigin='A1:E67:no:A1:E67:1' header='yes' locale='en_US' separator=',' text-qualifier='&quot;'>
+            <column datatype='integer' name='soc_major' ordinal='0' />
+            <column datatype='string' name='soc_major_title' ordinal='1' />
+            <column datatype='string' name='skill_category' ordinal='2' />
+            <column datatype='real' name='mean_z_score' ordinal='3' />
+            <column datatype='integer' name='tot_emp' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[v2_heatmap_skill_category.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>2</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:E67:no:A1:E67:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>198</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>soc_major</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[soc_major]</local-name>
+            <parent-name>[v2_heatmap_skill_category.csv]</parent-name>
+            <remote-alias>soc_major</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[v2_heatmap_skill_category.csv_AA85C08203D849F3BB79DD196EB8C1BD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>soc_major_title</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[soc_major_title]</local-name>
+            <parent-name>[v2_heatmap_skill_category.csv]</parent-name>
+            <remote-alias>soc_major_title</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LIT_RIT_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[v2_heatmap_skill_category.csv_AA85C08203D849F3BB79DD196EB8C1BD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>skill_category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[skill_category]</local-name>
+            <parent-name>[v2_heatmap_skill_category.csv]</parent-name>
+            <remote-alias>skill_category</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LIT_RIT_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[v2_heatmap_skill_category.csv_AA85C08203D849F3BB79DD196EB8C1BD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mean_z_score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_z_score]</local-name>
+            <parent-name>[v2_heatmap_skill_category.csv]</parent-name>
+            <remote-alias>mean_z_score</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[v2_heatmap_skill_category.csv_AA85C08203D849F3BB79DD196EB8C1BD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tot_emp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tot_emp]</local-name>
+            <parent-name>[v2_heatmap_skill_category.csv]</parent-name>
+            <remote-alias>tot_emp</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[v2_heatmap_skill_category.csv_AA85C08203D849F3BB79DD196EB8C1BD]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='v2_heatmap_skill_category.csv' datatype='table' name='[__tableau_internal_object_id__].[v2_heatmap_skill_category.csv_AA85C08203D849F3BB79DD196EB8C1BD]' role='measure' type='quantitative' />
+      <column datatype='real' default-format='n#,##0.00;-#,##0.00' name='[mean_z_score]' role='measure' type='quantitative' />
+      <column datatype='string' name='[soc_major_title]' role='dimension' type='nominal' />
+      <group caption='Azione (soc_major_title)' hidden='true' name='[Action (soc_major_title)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[soc_major_title]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='it_IT' class='hyper' dbname='Data/TableauTemp/#TableauTemp_0am3h5o020z31x18pqjbh1h9tlcz.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/01/2026 10:34:57 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>soc_major</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[soc_major]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>soc_major</remote-alias>
+              <ordinal>0</ordinal>
+              <family>v2_heatmap_skill_category.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>soc_major_title</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[soc_major_title]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>soc_major_title</remote-alias>
+              <ordinal>1</ordinal>
+              <family>v2_heatmap_skill_category.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LIT_RIT' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>skill_category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[skill_category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>skill_category</remote-alias>
+              <ordinal>2</ordinal>
+              <family>v2_heatmap_skill_category.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LIT_RIT' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>mean_z_score</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[mean_z_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>mean_z_score</remote-alias>
+              <ordinal>3</ordinal>
+              <family>v2_heatmap_skill_category.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tot_emp</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[tot_emp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tot_emp</remote-alias>
+              <ordinal>4</ordinal>
+              <family>v2_heatmap_skill_category.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;IT&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='v2_heatmap_skill_category.csv' id='v2_heatmap_skill_category.csv_AA85C08203D849F3BB79DD196EB8C1BD'>
+            <properties context=''>
+              <relation connection='textscan.1502qj30nkwa9z196xh4c1p1kcvt' name='v2_heatmap_skill_category.csv' table='[v2_heatmap_skill_category#csv$]' type='table'>
+                <columns character-set='UTF-8' gridOrigin='A1:E67:no:A1:E67:1' header='yes' locale='en_US' separator=',' text-qualifier='&quot;'>
+                  <column datatype='integer' name='soc_major' ordinal='0' />
+                  <column datatype='string' name='soc_major_title' ordinal='1' />
+                  <column datatype='string' name='skill_category' ordinal='2' />
+                  <column datatype='real' name='mean_z_score' ordinal='3' />
+                  <column datatype='integer' name='tot_emp' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='v3_sector_ranking' inline='true' name='federated.1pzpua51v45eox1c2tkvm0zgyrzn' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='v3_sector_ranking' name='textscan.1xj7xa91obi6aq16l5exn0mv8xob'>
+            <connection class='textscan' directory='C:/Users/ludov/OneDrive/Desktop/project-data-visualization/data_out/tableau' filename='v3_sector_ranking.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1xj7xa91obi6aq16l5exn0mv8xob' name='v3_sector_ranking.csv' table='[v3_sector_ranking#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='soc_major' ordinal='0' />
+            <column datatype='string' name='soc_major_title' ordinal='1' />
+            <column datatype='real' name='aioe_mean_emp' ordinal='2' />
+            <column datatype='real' name='tot_emp' ordinal='3' />
+            <column datatype='real' name='n_occ' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[v3_sector_ranking.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>soc_major</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[soc_major]</local-name>
+            <parent-name>[v3_sector_ranking.csv]</parent-name>
+            <remote-alias>soc_major</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>soc_major_title</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[soc_major_title]</local-name>
+            <parent-name>[v3_sector_ranking.csv]</parent-name>
+            <remote-alias>soc_major_title</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aioe_mean_emp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[aioe_mean_emp]</local-name>
+            <parent-name>[v3_sector_ranking.csv]</parent-name>
+            <remote-alias>aioe_mean_emp</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tot_emp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[tot_emp]</local-name>
+            <parent-name>[v3_sector_ranking.csv]</parent-name>
+            <remote-alias>tot_emp</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>n_occ</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[n_occ]</local-name>
+            <parent-name>[v3_sector_ranking.csv]</parent-name>
+            <remote-alias>n_occ</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='v3_sector_ranking.csv' datatype='table' name='[__tableau_internal_object_id__].[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]' role='measure' type='quantitative' />
+      <column caption='Aioe Mean Emp' datatype='real' default-format='n#,##0.00;-#,##0.00' name='[aioe_mean_emp]' role='dimension' type='ordinal' />
+      <column caption='N Occ' datatype='real' name='[n_occ]' role='dimension' type='ordinal' />
+      <column caption='Soc Major' datatype='integer' name='[soc_major]' role='measure' type='quantitative' />
+      <column caption='Soc Major Title' datatype='string' name='[soc_major_title]' role='dimension' type='nominal' />
+      <column caption='Tot Emp' datatype='real' name='[tot_emp]' role='dimension' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='it_IT' class='hyper' dbname='Data/TableauTemp/#TableauTemp_061nn721ne0zkz19njwee0q4w27q.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/01/2026 10:55:18 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>soc_major</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[soc_major]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>soc_major</remote-alias>
+              <ordinal>0</ordinal>
+              <family>v3_sector_ranking.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>soc_major_title</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[soc_major_title]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>soc_major_title</remote-alias>
+              <ordinal>1</ordinal>
+              <family>v3_sector_ranking.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>aioe_mean_emp</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[aioe_mean_emp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>aioe_mean_emp</remote-alias>
+              <ordinal>2</ordinal>
+              <family>v3_sector_ranking.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tot_emp</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[tot_emp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tot_emp</remote-alias>
+              <ordinal>3</ordinal>
+              <family>v3_sector_ranking.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>n_occ</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[n_occ]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>n_occ</remote-alias>
+              <ordinal>4</ordinal>
+              <family>v3_sector_ranking.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;IT&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='v3_sector_ranking.csv' id='v3_sector_ranking.csv_53FF6340B8C54DDEA1F9AEB6D8E5C59A'>
+            <properties context=''>
+              <relation connection='textscan.1xj7xa91obi6aq16l5exn0mv8xob' name='v3_sector_ranking.csv' table='[v3_sector_ranking#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='soc_major' ordinal='0' />
+                  <column datatype='string' name='soc_major_title' ordinal='1' />
+                  <column datatype='real' name='aioe_mean_emp' ordinal='2' />
+                  <column datatype='real' name='tot_emp' ordinal='3' />
+                  <column datatype='real' name='n_occ' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='V1 to V2 and V3' name='[Action1_204D1C2CDE9D43C58CAA20802723701A]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='V1 — AIOE x wage scatter' />
+      <command command='tsc:tsl-filter'>
+        <param name='exclude' value='V1 — AIOE x wage scatter' />
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='V3 to V1' name='[Action2_E5E833B9F13B431AB0600E9370004477]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='V3 — Treemap sectors' />
+      <command command='tsc:tsl-filter'>
+        <param name='exclude' value='V2 — Heatmap sector x skill,V3 — Treemap sectors' />
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='V1 — AIOE x wage scatter'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>AI exposure × wage — U.S. occupations, May 2024</run>
+          </formatted-text>
+        </title>
+        <caption>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>ρ = +0.547 (Spearman) on n = 764 occupations · p ≈ 10⁻⁶⁰ · BLS OEWS May 2024 + AIOE Felten-Raj-Seamans 2021</run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v1_v3_occupations' name='federated.1ljs1ul1ebhcqt0zo2sf4005087v' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ljs1ul1ebhcqt0zo2sf4005087v'>
+            <column datatype='real' name='[aioe_score]' role='measure' type='quantitative' />
+            <column datatype='real' default-format='c#,##0&quot; $&quot;;-#,##0&quot; $&quot;' name='[median_wage_annual]' role='measure' type='quantitative' />
+            <column-instance column='[occ_code]' derivation='None' name='[none:occ_code:nk]' pivot='key' type='nominal' />
+            <column-instance column='[occ_title]' derivation='None' name='[none:occ_title:nk]' pivot='key' type='nominal' />
+            <column-instance column='[soc_major_title]' derivation='None' name='[none:soc_major_title:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[occ_code]' role='dimension' type='nominal' />
+            <column datatype='string' name='[occ_title]' role='dimension' type='nominal' />
+            <column datatype='string' name='[soc_major_title]' role='dimension' type='nominal' />
+            <column-instance column='[aioe_score]' derivation='Sum' name='[sum:aioe_score:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[median_wage_annual]' derivation='Sum' name='[sum:median_wage_annual:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[tot_emp]' derivation='Sum' name='[sum:tot_emp:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[tot_emp]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:median_wage_annual:qk]' field-type='quantitative' max='260000.0' min='20000.0' range-type='fixed' scale='log' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:aioe_score:qk]' field-type='quantitative' max='3.0' min='-3.0' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='line-visibility' id='refline0' value='on' />
+            <format attr='line-pattern-only' id='refline0' value='dashed' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[none:soc_major_title:nk]' />
+              <size column='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:tot_emp:qk]' />
+              <lod column='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[none:occ_title:nk]' />
+              <lod column='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[none:occ_code:nk]' />
+            </encodings>
+            <reference-line axis-column='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:aioe_score:qk]' enable-instant-analytics='true' formula='constant' id='refline0' label-type='automatic' scope='per-table' value='0.0' value-column='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:aioe_score:qk]' z-order='1' />
+            <customized-tooltip show-buttons='false'>
+              <formatted-text>
+                <run bold='true'><![CDATA[<[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[none:occ_title:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[SOC<[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[none:occ_code:nk]> — <[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[none:soc_major_title:nk]>]]></run>
+                <run>Æ&#10;&#10;</run>
+                <run bold='true'><![CDATA[AIOE:<[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:aioe_score:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[Median wage: <[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:median_wage_annual:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[Employment: <[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:tot_emp:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+          </pane>
+        </panes>
+        <rows>[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:median_wage_annual:qk]</rows>
+        <cols>[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:aioe_score:qk]</cols>
+      </table>
+      <simple-id uuid='{65D22F01-4614-4FF7-A570-555128425BF1}' />
+    </worksheet>
+    <worksheet name='V2 — Heatmap sector x skill'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>V2 — Skill profile by sector (cognitive · manual · social)</run>
+          </formatted-text>
+        </title>
+        <caption>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Mean of standardised O*NET skill scores per (sector, category) cell · employment-weighted · n = 22 sectors</run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v2_heatmap_skill_category' name='federated.1ec7elu06ijuz317uz2191w6o9fp' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ec7elu06ijuz317uz2191w6o9fp'>
+            <column datatype='real' default-format='n#,##0.00;-#,##0.00' name='[mean_z_score]' role='measure' type='quantitative' />
+            <column-instance column='[skill_category]' derivation='None' name='[none:skill_category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[soc_major_title]' derivation='None' name='[none:soc_major_title:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[skill_category]' role='dimension' type='nominal' />
+            <column datatype='string' name='[soc_major_title]' role='dimension' type='nominal' />
+            <column-instance column='[mean_z_score]' derivation='Sum' name='[sum:mean_z_score:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[tot_emp]' derivation='Sum' name='[sum:tot_emp:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[tot_emp]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1ec7elu06ijuz317uz2191w6o9fp].[Action (soc_major_title)]'>
+            <groupfilter function='level-members' level='[soc_major_title]' user:ui-action-filter='[Action1_204D1C2CDE9D43C58CAA20802723701A]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.1ec7elu06ijuz317uz2191w6o9fp].[none:soc_major_title:nk]' direction='DESC' using='[federated.1ec7elu06ijuz317uz2191w6o9fp].[sum:tot_emp:qk]' />
+          <slices>
+            <column>[federated.1ec7elu06ijuz317uz2191w6o9fp].[Action (soc_major_title)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1ec7elu06ijuz317uz2191w6o9fp].[none:skill_category:nk]' value='86' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-color' data-class='subtotal' scope='rows' value='#000000' />
+            <format attr='border-color' data-class='total' value='#000000' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' center='0.0' field='[federated.1ec7elu06ijuz317uz2191w6o9fp].[sum:mean_z_score:qk]' palette='red_blue_diverging_10_0' reverse='true' type='interpolated' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-color' scope='rows' value='#000000' />
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-color' scope='cols' value='#000000' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.1ec7elu06ijuz317uz2191w6o9fp].[sum:mean_z_score:qk]' value='Skill score (z, employment-weighted)'>
+              <formatted-text>
+                <run fontcolor='#000000' fontname='Benton Sans Book'>Skill score (z, employment-weighted)</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.1ec7elu06ijuz317uz2191w6o9fp].[sum:mean_z_score:qk]' />
+              <text column='[federated.1ec7elu06ijuz317uz2191w6o9fp].[sum:mean_z_score:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ec7elu06ijuz317uz2191w6o9fp].[none:soc_major_title:nk]</rows>
+        <cols>[federated.1ec7elu06ijuz317uz2191w6o9fp].[none:skill_category:nk]</cols>
+      </table>
+      <simple-id uuid='{B2CB11E8-6181-4E3D-9899-64C95776E14C}' />
+    </worksheet>
+    <worksheet name='V3 — Treemap sectors'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>V3 — Employment by sector, colour = AI exposure</run>
+          </formatted-text>
+        </title>
+        <caption>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Tile area = total U.S. employment per SOC major group · colour = employment-weighted mean AIOE · 22 sectors covering 154.2M workers (BLS OEWS May 2024)</run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v3_sector_ranking' name='federated.1pzpua51v45eox1c2tkvm0zgyrzn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pzpua51v45eox1c2tkvm0zgyrzn'>
+            <column caption='Aioe Mean Emp' datatype='real' default-format='n#,##0.00;-#,##0.00' name='[aioe_mean_emp]' role='dimension' type='ordinal' />
+            <column-instance column='[aioe_mean_emp]' derivation='Avg' name='[avg:aioe_mean_emp:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[aioe_mean_emp]' derivation='None' name='[none:aioe_mean_emp:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[soc_major_title]' derivation='None' name='[none:soc_major_title:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tot_emp]' derivation='None' name='[none:tot_emp:qk]' pivot='key' type='quantitative' />
+            <column caption='Soc Major Title' datatype='string' name='[soc_major_title]' role='dimension' type='nominal' />
+            <column caption='Tot Emp' datatype='real' name='[tot_emp]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' center='0.0' field='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' palette='red_blue_diverging_10_0' reverse='true' type='interpolated' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='omit-on-special' field='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' value='false' />
+            <format attr='break-on-special' field='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' value='false' />
+            <format attr='show-null-value-warning' field='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='on' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <size column='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' />
+              <color column='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' />
+              <text column='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[none:aioe_mean_emp:ok]' />
+              <text column='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[none:soc_major_title:nk]' />
+              <text column='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[none:tot_emp:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{AC914F51-26A9-4376-A42B-0C2211885816}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='900' maxwidth='1500' minheight='900' minwidth='1500' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='89272' id='8' param='horz' type-v2='layout-flow' w='98934' x='533' y='9839'>
+            <zone h='89272' id='6' type-v2='layout-basic' w='90201' x='533' y='9839'>
+              <zone h='89272' id='5' name='V1 — AIOE x wage scatter' w='45099' x='533' y='9839'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='45999' id='11' name='V2 — Heatmap sector x skill' w='45102' x='45632' y='9839'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='43273' id='13' name='V3 — Treemap sectors' w='45102' x='45632' y='55838'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='131' h='89272' id='7' is-fixed='true' param='vert' type-v2='layout-flow' w='8733' x='90734' y='9839'>
+              <zone h='15000' id='9' name='V1 — AIOE x wage scatter' pane-specification-id='0' param='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:tot_emp:qk]' type-v2='size' w='8733' x='90734' y='9839'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8111' id='18' name='V3 — Treemap sectors' pane-specification-id='0' param='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' type-v2='color' w='8733' x='90734' y='24839'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8111' id='19' name='V2 — Heatmap sector x skill' pane-specification-id='0' param='[federated.1ec7elu06ijuz317uz2191w6o9fp].[sum:mean_z_score:qk]' type-v2='color' w='8733' x='90734' y='32950'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='8950' id='15' type-v2='text' w='98934' x='533' y='889'>
+            <formatted-text>
+              <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>Does AI automation really threaten only low-income jobs?</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>AI exposure × wage in U.S. occupations · BLS OEWS May 2024 + AIOE (Felten-Raj-Seamans 2021)</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1150' minheight='1150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='25' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98222' id='24' param='vert' type-v2='layout-flow' w='98934' x='533' y='889'>
+                <zone h='8950' id='15' type-v2='text' w='98934' x='533' y='889'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>Does AI automation really threaten only low-income jobs?</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>AI exposure × wage in U.S. occupations · BLS OEWS May 2024 + AIOE (Felten-Raj-Seamans 2021)</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='89272' id='5' is-fixed='true' name='V1 — AIOE x wage scatter' w='45099' x='533' y='9839'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15000' id='9' name='V1 — AIOE x wage scatter' pane-specification-id='0' param='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:tot_emp:qk]' type-v2='size' w='8733' x='90734' y='9839'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45999' id='11' is-fixed='true' name='V2 — Heatmap sector x skill' w='45102' x='45632' y='9839'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8111' id='19' name='V2 — Heatmap sector x skill' pane-specification-id='0' param='[federated.1ec7elu06ijuz317uz2191w6o9fp].[sum:mean_z_score:qk]' type-v2='color' w='8733' x='90734' y='32950'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43273' id='13' is-fixed='true' name='V3 — Treemap sectors' w='45102' x='45632' y='55838'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8111' id='18' name='V3 — Treemap sectors' pane-specification-id='0' param='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' type-v2='color' w='8733' x='90734' y='24839'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{F5831AB7-8369-4D12-BDDA-0655AB593BDC}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='89'>
+    <window class='worksheet' name='V1 — AIOE x wage scatter'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='168'>
+            <card pane-specification-id='0' param='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[sum:tot_emp:qk]' type='size' />
+            <card pane-specification-id='0' param='[federated.1ljs1ul1ebhcqt0zo2sf4005087v].[none:soc_major_title:nk]' type='color' />
+          </strip>
+        </edge>
+        <edge name='bottom'>
+          <strip size='92'>
+            <card type='caption' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{49FE251D-CF7A-4097-963C-CF8DEFEDA2AD}' />
+    </window>
+    <window class='worksheet' name='V2 — Heatmap sector x skill'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='168'>
+            <card pane-specification-id='0' param='[federated.1ec7elu06ijuz317uz2191w6o9fp].[sum:mean_z_score:qk]' type='color' />
+          </strip>
+        </edge>
+        <edge name='bottom'>
+          <strip size='92'>
+            <card type='caption' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{578930A7-5A56-4193-8963-1256241C8C88}' />
+    </window>
+    <window class='worksheet' name='V3 — Treemap sectors'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='168'>
+            <card pane-specification-id='0' param='[federated.1pzpua51v45eox1c2tkvm0zgyrzn].[avg:aioe_mean_emp:qk]' type='color' />
+          </strip>
+        </edge>
+        <edge name='bottom'>
+          <strip size='67'>
+            <card type='caption' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{43B39C57-292B-4C41-8706-7EFB86E031FC}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='V1 — AIOE x wage scatter'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='V2 — Heatmap sector x skill'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='V3 — Treemap sectors'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='5' />
+      <simple-id uuid='{534C7840-5DD1-4F69-B1CF-403711763285}' />
+    </window>
+  </windows>
+</workbook>

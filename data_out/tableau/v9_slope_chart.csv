@@ -1,0 +1,45 @@
+soc_major,soc_major_title,index_name,rank,mean_score,tot_emp,rank_delta
+23,Legal,Frey 2013,13,0.3634,1226030,12
+23,Legal,AIOE 2021,1,1.3221,1226030,12
+13,Business & Financial,Frey 2013,12,0.4673,10351430,10
+13,Business & Financial,AIOE 2021,2,1.2624,10351430,10
+15,Computer & Mathematical,Frey 2013,20,0.1663,4959430,17
+15,Computer & Mathematical,AIOE 2021,3,1.017,4959430,17
+17,Architecture & Engineering,Frey 2013,19,0.1719,2551210,15
+17,Architecture & Engineering,AIOE 2021,4,0.9321,2551210,15
+25,Education,Frey 2013,18,0.1746,8663980,13
+25,Education,AIOE 2021,5,0.9253,8663980,13
+11,Management,Frey 2013,21,0.1469,10940320,15
+11,Management,AIOE 2021,6,0.9191,10940320,15
+43,Office & Administrative,Frey 2013,3,0.7896,17841230,4
+43,Office & Administrative,AIOE 2021,7,0.8486,17841230,4
+21,Community & Social Service,Frey 2013,22,0.0452,2348800,14
+21,Community & Social Service,AIOE 2021,8,0.8219,2348800,14
+19,"Life, Physical & Social Science",Frey 2013,16,0.2159,1439460,7
+19,"Life, Physical & Social Science",AIOE 2021,9,0.8112,1439460,7
+27,Arts & Entertainment,Frey 2013,17,0.1956,2035310,7
+27,Arts & Entertainment,AIOE 2021,10,0.492,2035310,7
+41,Sales,Frey 2013,4,0.7885,13252600,7
+41,Sales,AIOE 2021,11,0.3383,13252600,7
+29,Healthcare Practitioners,Frey 2013,15,0.2803,9567500,3
+29,Healthcare Practitioners,AIOE 2021,12,0.1148,9567500,3
+39,Personal Care & Service,Frey 2013,14,0.3609,3071600,1
+39,Personal Care & Service,AIOE 2021,13,-0.4908,3071600,1
+33,Protective Service,Frey 2013,11,0.4789,3564150,3
+33,Protective Service,AIOE 2021,14,-0.5342,3564150,3
+31,Healthcare Support,Frey 2013,10,0.5214,7448000,5
+31,Healthcare Support,AIOE 2021,15,-0.5699,7448000,5
+35,Food Preparation & Serving,Frey 2013,1,0.8717,13500330,15
+35,Food Preparation & Serving,AIOE 2021,16,-0.7395,13500330,15
+51,Production,Frey 2013,2,0.7986,8644200,15
+51,Production,AIOE 2021,17,-0.7852,8644200,15
+49,"Installation, Maintenance & Repair",Frey 2013,9,0.5798,6035350,9
+49,"Installation, Maintenance & Repair",AIOE 2021,18,-0.8732,6035350,9
+53,Transportation & Material Moving,Frey 2013,6,0.7155,13555470,13
+53,Transportation & Material Moving,AIOE 2021,19,-1.0995,13555470,13
+47,Construction & Extraction,Frey 2013,8,0.6221,6330150,12
+47,Construction & Extraction,AIOE 2021,20,-1.138,6330150,12
+45,"Farming, Fishing, Forestry",Frey 2013,7,0.6606,433840,14
+45,"Farming, Fishing, Forestry",AIOE 2021,21,-1.3416,433840,14
+37,Building Grounds Cleaning,Frey 2013,5,0.7384,4466210,17
+37,Building Grounds Cleaning,AIOE 2021,22,-1.4536,4466210,17

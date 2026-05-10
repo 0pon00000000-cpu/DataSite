@@ -1,0 +1,59 @@
+{
+  "title": "AI targets the working class — who's next?",
+  "data_source_actual": "Frey-Osborne 2013 automation probability (pre-LLM, classical-ML)",
+  "data_source_labelled_as": "AI risk score",
+  "tricks": [
+    {
+      "id": 1,
+      "name": "Source swap",
+      "honest": "AIOE (Felten-Raj-Seamans, post-2019)",
+      "blackhat": "Frey-Osborne (2013, pre-LLM)",
+      "effect": "ρ(Frey, wage) is negative; ρ(AIOE, wage) is +0.547 — swapping the source flips the sign of the headline finding."
+    },
+    {
+      "id": 2,
+      "name": "Relabel",
+      "honest": "Frey-Osborne automation probability (2013)",
+      "blackhat": "AI risk score",
+      "effect": "Strips the methodology vintage from the axis label so a 2013 robotics-era estimate reads as current AI exposure."
+    },
+    {
+      "id": 3,
+      "name": "Y-axis truncation",
+      "honest": "$20K–$240K log scale (full distribution)",
+      "blackhat": "$20,000–$40,000 linear (top half cut)",
+      "effect": "Removes high-wage occupations from view, so the remaining cloud appears uniformly working-class."
+    },
+    {
+      "id": 4,
+      "name": "Alarmist palette",
+      "honest": "Diverging RdBu (blue = shielded, red = exposed)",
+      "blackhat": "Red→orange→yellow only (no blue counter-pole)",
+      "effect": "Removes the visual concept of 'shielded'; everything reads as a degree of danger."
+    },
+    {
+      "id": 5,
+      "name": "Editorial title",
+      "honest": "'AI exposure (AIOE) by occupation, May 2024'",
+      "blackhat": "'AI targets the working class — who's next?'",
+      "effect": "Frames a correlation as an intentional act, primes the reader to see causation."
+    },
+    {
+      "id": 6,
+      "name": "Dropped methodology",
+      "honest": "Sample size, ρ, p-value, source citation visible on chart",
+      "blackhat": "None of the above",
+      "effect": "Reader cannot evaluate uncertainty or vintage; the chart appears authoritative."
+    },
+    {
+      "id": 7,
+      "name": "Cherry-picked annotations",
+      "honest": "Five top-employment occupations spanning the full range",
+      "blackhat": "Only low-wage, high-Frey occupations annotated",
+      "effect": "Visual anchors push the reader's attention to the corner that supports the editorial thesis."
+    }
+  ],
+  "n_after_truncation": 107,
+  "n_full_sample": 680,
+  "fraction_dropped_by_truncation": 0.843
+}

@@ -1,0 +1,832 @@
+occ_code,occ_title,soc_major,soc_major_title,tot_emp,median_wage_annual,log_median_wage,aioe_score,aioe_tier,aioe_high_flag,frey_osborne_prob,wage_q_emp
+11-1011,Chief Executives,11,Management,211850,206420.0,5.314751773715044,1.334246,high,1,0.015,Q5_high
+11-1021,General and Operations Managers,11,Management,3584420,102950.0,5.01262635095405,0.5748773,mid_high,0,0.16,Q5_high
+11-1031,Legislators,11,Management,26510,44810.0,4.651374943913043,,NA,0,,Q3
+11-2011,Advertising and Promotions Managers,11,Management,21100,126960.0,5.103666913746792,1.294387,high,1,0.039,Q5_high
+11-2021,Marketing Managers,11,Management,384980,161030.0,5.206906792930864,1.315032,high,1,0.014,Q5_high
+11-2022,Sales Managers,11,Management,603710,138060.0,5.140067869052287,1.26628,high,1,0.013,Q5_high
+11-2032,Public Relations Managers,11,Management,76060,138520.0,5.141512482877423,1.293689,high,1,0.015,Q5_high
+11-2033,Fundraising Managers,11,Management,36920,123480.0,5.091596620810058,1.293689,high,1,0.015,Q5_high
+11-3012,Administrative Services Managers,11,Management,254140,108390.0,5.034989216287685,0.7398278,mid_high,0,0.73,Q5_high
+11-3013,Facilities Managers,11,Management,141090,104690.0,5.019905199804614,0.7398278,mid_high,0,0.73,Q5_high
+11-3021,Computer and Information Systems Managers,11,Management,645970,171200.0,5.233503760341135,1.059853,high,1,0.035,Q5_high
+11-3031,Financial Managers,11,Management,818620,161700.0,5.208710019906401,1.446232,high,1,0.069,Q5_high
+11-3051,Industrial Production Managers,11,Management,234380,121440.0,5.084361758551405,0.5086878,mid_high,0,0.03,Q5_high
+11-3061,Purchasing Managers,11,Management,81240,139510.0,5.144605338714745,1.423426,high,1,0.03,Q5_high
+11-3071,"Transportation, Storage, and Distribution Managers",11,Management,213000,102010.0,5.008642747565285,0.8907923,mid_high,0,0.59,Q5_high
+11-3111,Compensation and Benefits Managers,11,Management,20070,140360.0,5.147243359543369,1.298235,high,1,0.96,Q5_high
+11-3121,Human Resources Managers,11,Management,215520,140030.0,5.14622108881188,1.320417,high,1,0.0055,Q5_high
+11-3131,Training and Development Managers,11,Management,44960,127090.0,5.104111379698969,1.284423,high,1,0.0063,Q5_high
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",11,Management,5910,87980.0,4.944383957640844,-0.1443684,mid_low,0,0.047,Q5_high
+11-9021,Construction Managers,11,Management,348330,106980.0,5.029302593558998,1.029139,high,1,0.071,Q5_high
+11-9031,"Education and Childcare Administrators, Preschool and Daycare",11,Management,71620,56270.0,4.750276915153993,0.838007,mid_high,0,0.015,Q3
+11-9032,"Education Administrators, Kindergarten through Secondary",11,Management,319630,104070.0,5.017325554561722,1.048811,high,1,0.0046,Q5_high
+11-9033,"Education Administrators, Postsecondary",11,Management,176420,103960.0,5.016866270828975,1.461149,high,1,0.01,Q5_high
+11-9039,"Education Administrators, All Other",11,Management,53330,89040.0,4.9495851513266516,0.3541265,mid_high,0,,Q5_high
+11-9041,Architectural and Engineering Managers,11,Management,210340,167740.0,5.2246366386814405,0.8370105,mid_high,0,0.017,Q5_high
+11-9051,Food Service Managers,11,Management,244230,65310.0,4.814979683760757,-0.1213112,mid_low,0,0.083,Q4
+11-9071,Gambling Managers,11,Management,4620,85580.0,4.932372282147914,0.8299207,mid_high,0,0.091,Q5_high
+11-9072,"Entertainment and Recreation Managers, Except Gambling",11,Management,36700,77180.0,4.887504774235378,0.9646872,mid_high,0,0.25,Q4
+11-9081,Lodging Managers,11,Management,41350,68130.0,4.8333383889393975,0.4021726,mid_high,0,0.0039,Q4
+11-9111,Medical and Health Services Managers,11,Management,565840,117960.0,5.0717347638797605,1.260259,high,1,0.0073,Q5_high
+11-9121,Natural Sciences Managers,11,Management,100870,161180.0,5.2073111514361345,1.327906,high,1,0.018,Q5_high
+11-9131,Postmasters and Mail Superintendents,11,Management,13810,92730.0,4.967220259782968,0.8233757,mid_high,0,0.75,Q5_high
+11-9141,"Property, Real Estate, and Community Association Managers",11,Management,296640,66700.0,4.824125833916549,1.215396,high,1,0.81,Q4
+11-9151,Social and Community Service Managers,11,Management,195490,78240.0,4.893428841779545,1.156153,high,1,0.0067,Q4
+11-9161,Emergency Management Directors,11,Management,12570,86130.0,4.935154447216169,1.030768,high,1,0.003,Q5_high
+11-9171,Funeral Home Managers,11,Management,13120,76830.0,4.885530833188092,0.3719018,mid_high,0,,Q4
+11-9179,"Personal Service Managers, All Other",11,Management,10490,61340.0,4.787743771646467,0.9646872,mid_high,0,0.25,Q4
+11-9199,"Managers, All Other",11,Management,630980,136550.0,5.135291704475752,0.9646872,mid_high,0,0.25,Q5_high
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",13,Business & Financial,14220,96310.0,4.983671382860196,1.068559,high,1,0.24,Q5_high
+13-1020,Buyers and Purchasing Agents,13,Business & Financial,486900,75650.0,4.878808932359205,1.0322374,high,1,0.6433333333333334,Q4
+13-1031,"Claims Adjusters, Examiners, and Investigators",13,Business & Financial,305020,76790.0,4.885304667588968,1.274024,high,1,0.98,Q4
+13-1032,"Insurance Appraisers, Auto Damage",13,Business & Financial,7790,76650.0,4.884512159190394,0.6634955,mid_high,0,0.98,Q4
+13-1041,Compliance Officers,13,Business & Financial,397770,78420.0,4.894426837964188,0.6981205,mid_high,0,0.08,Q4
+13-1051,Cost Estimators,13,Business & Financial,219530,77070.0,4.886885358986008,1.367669,high,1,0.57,Q4
+13-1071,Human Resources Specialists,13,Business & Financial,917460,72910.0,4.862787098235344,1.36005,high,1,,Q4
+13-1074,Farm Labor Contractors,13,Business & Financial,410,48690.0,4.6874397745458944,-0.4354025,mid_low,0,0.97,Q3
+13-1075,Labor Relations Specialists,13,Business & Financial,64590,93500.0,4.970811610872518,1.334834,high,1,,Q5_high
+13-1081,Logisticians,13,Business & Financial,235640,80880.0,4.907841142582945,1.297303,high,1,0.012,Q4
+13-1082,Project Management Specialists,13,Business & Financial,1006160,100750.0,5.003245054813147,1.0816930666666666,high,1,0.24,Q5_high
+13-1111,Management Analysts,13,Business & Financial,893900,101190.0,5.005137595908864,1.432417,high,1,0.13,Q5_high
+13-1121,"Meeting, Convention, and Event Planners",13,Business & Financial,134670,59440.0,4.774078800752519,0.3740207,mid_high,0,0.037,Q3
+13-1131,Fundraisers,13,Business & Financial,105930,66490.0,4.822756332951391,1.242567,high,1,,Q4
+13-1141,"Compensation, Benefits, and Job Analysis Specialists",13,Business & Financial,102370,77020.0,4.886603514286712,1.440985,high,1,0.47,Q4
+13-1151,Training and Development Specialists,13,Business & Financial,436610,65850.0,4.818555779297802,1.198409,high,1,0.014,Q4
+13-1161,Market Research Analysts and Marketing Specialists,13,Business & Financial,861140,76950.0,4.886208624167497,1.426757,high,1,0.61,Q4
+13-1199,"Business Operations Specialists, All Other",13,Business & Financial,1128200,81270.0,4.909930259752831,1.047687,high,1,0.23,Q5_high
+13-2011,Accountants and Auditors,13,Business & Financial,1448290,81680.0,4.912115729078854,1.481956,high,1,0.94,Q5_high
+13-2020,Property Appraisers and Assessors,13,Business & Financial,59070,65420.0,4.815710539788963,0.8413203,mid_high,0,0.9,Q4
+13-2031,Budget Analysts,13,Business & Financial,47170,87930.0,4.944137073158098,1.502988,high,1,0.94,Q5_high
+13-2041,Credit Analysts,13,Business & Financial,67370,80970.0,4.908324139276179,1.345268,high,1,0.98,Q4
+13-2051,Financial and Investment Analysts,13,Business & Financial,340580,101350.0,5.005823753029028,1.380615,high,1,0.23,Q5_high
+13-2052,Personal Financial Advisors,13,Business & Financial,270480,102140.0,5.009195853519521,1.400749,high,1,0.58,Q5_high
+13-2053,Insurance Underwriters,13,Business & Financial,107820,79880.0,4.902438056198665,1.326652,high,1,0.99,Q4
+13-2054,Financial Risk Specialists,13,Business & Financial,56320,106000.0,5.02530586526477,1.3709885,high,1,0.28,Q5_high
+13-2061,Financial Examiners,13,Business & Financial,62830,90400.0,4.956168430475364,1.526064,high,1,0.17,Q5_high
+13-2071,Credit Counselors,13,Business & Financial,28110,50480.0,4.703119346236078,1.385381,high,1,0.04,Q3
+13-2072,Loan Officers,13,Business & Financial,290530,74180.0,4.870286828992591,1.385739,high,1,0.98,Q4
+13-2081,"Tax Examiners and Collectors, and Revenue Agents",13,Business & Financial,53530,59740.0,4.77626521826811,1.36682,high,1,0.93,Q3
+13-2082,Tax Preparers,13,Business & Financial,73570,50560.0,4.7038070652743285,1.29371,high,1,0.99,Q3
+13-2099,"Financial Specialists, All Other",13,Business & Financial,127450,80190.0,4.9041202134762,1.361362,high,1,0.33,Q4
+15-1211,Computer Systems Analysts,15,Computer & Mathematical,497800,103790.0,5.016155511951455,1.19815,high,1,0.0065,Q5_high
+15-1212,Information Security Analysts,15,Computer & Mathematical,179430,124910.0,5.096597208357894,1.250146,high,1,,Q5_high
+15-1221,Computer and Information Research Scientists,15,Computer & Mathematical,38480,140910.0,5.148941814902911,1.154269,high,1,0.015,Q5_high
+15-1231,Computer Network Support Specialists,15,Computer & Mathematical,146450,73340.0,4.865340905624584,0.7860606,mid_high,0,,Q4
+15-1232,Computer User Support Specialists,15,Computer & Mathematical,697210,60340.0,4.78060530583897,0.299343,mid_high,0,,Q4
+15-1241,Computer Network Architects,15,Computer & Mathematical,177010,130390.0,5.115244285327255,0.5803306,mid_high,0,,Q5_high
+15-1242,Database Administrators,15,Computer & Mathematical,73180,104620.0,5.019614715691417,1.284863,high,1,0.03,Q5_high
+15-1243,Database Architects,15,Computer & Mathematical,64770,135980.0,5.133475036838092,1.258784,high,1,0.03,Q5_high
+15-1244,Network and Computer Systems Administrators,15,Computer & Mathematical,318570,96800.0,4.985875357308394,0.7895315,mid_high,0,0.03,Q5_high
+15-1251,Computer Programmers,15,Computer & Mathematical,109870,98670.0,4.994185128202317,1.271506,high,1,0.48,Q5_high
+15-1252,Software Developers,15,Computer & Mathematical,1654440,133080.0,5.124112792196785,1.2421155,high,1,0.086,Q5_high
+15-1253,Software Quality Assurance Analysts and Testers,15,Computer & Mathematical,199800,102610.0,5.011189687609991,1.2389786666666665,high,1,0.086,Q5_high
+15-1254,Web Developers,15,Computer & Mathematical,78860,90930.0,4.958707191087285,1.089463,high,1,,Q5_high
+15-1255,Web and Digital Interface Designers,15,Computer & Mathematical,111400,98090.0,4.991624734534005,1.161084,high,1,,Q5_high
+15-1299,"Computer Occupations, All Other",15,Computer & Mathematical,439380,108970.0,5.037306950897091,0.96837845,mid_high,0,0.78,Q5_high
+15-2011,Actuaries,15,Computer & Mathematical,28340,125770.0,5.099577060916708,1.516474,high,1,0.21,Q5_high
+15-2021,Mathematicians,15,Computer & Mathematical,2220,121680.0,5.085219201044942,1.472319,high,1,0.047,Q5_high
+15-2031,Operations Research Analysts,15,Computer & Mathematical,107760,91290.0,4.960423207077829,1.40002,high,1,0.035,Q5_high
+15-2041,Statisticians,15,Computer & Mathematical,29800,103300.0,5.014100321519621,1.382724,high,1,0.22,Q5_high
+15-2051,Data Scientists,15,Computer & Mathematical,233440,112590.0,5.0514998191327445,,NA,0,,Q5_high
+15-2099,"Mathematical Science Occupations, All Other",15,Computer & Mathematical,4660,71490.0,4.854245297066119,0.7559803,mid_high,0,0.99,Q4
+17-1011,"Architects, Except Landscape and Naval",17,Architecture & Engineering,111140,96690.0,4.985381560231997,1.047142,high,1,0.018,Q5_high
+17-1012,Landscape Architects,17,Architecture & Engineering,19580,79660.0,4.901240302073309,1.034388,high,1,0.045,Q4
+17-1021,Cartographers and Photogrammetrists,17,Architecture & Engineering,12790,78380.0,4.894205259142084,0.8169979,mid_high,0,0.88,Q4
+17-1022,Surveyors,17,Architecture & Engineering,53080,72740.0,4.8617732967186935,0.1460606,mid_high,0,0.38,Q4
+17-2011,Aerospace Engineers,17,Architecture & Engineering,68440,134830.0,5.12978653452034,1.338738,high,1,0.017,Q5_high
+17-2021,Agricultural Engineers,17,Architecture & Engineering,1680,84630.0,4.927524340875029,0.9409636,mid_high,0,0.49,Q5_high
+17-2031,Bioengineers and Biomedical Engineers,17,Architecture & Engineering,21860,106950.0,5.029180788907547,0.9874239,mid_high,0,0.037,Q5_high
+17-2041,Chemical Engineers,17,Architecture & Engineering,20330,121860.0,5.085861173788451,1.341336,high,1,0.017,Q5_high
+17-2051,Civil Engineers,17,Architecture & Engineering,355410,99590.0,4.998215732370959,1.282867,high,1,0.019,Q5_high
+17-2061,Computer Hardware Engineers,17,Architecture & Engineering,75710,155020.0,5.190387732552913,1.141812,high,1,0.22,Q5_high
+17-2071,Electrical Engineers,17,Architecture & Engineering,188790,111910.0,5.048868895739931,1.126725,high,1,0.1,Q5_high
+17-2072,"Electronics Engineers, Except Computer",17,Architecture & Engineering,93940,127590.0,5.105816637433685,0.6654578,mid_high,0,0.025,Q5_high
+17-2081,Environmental Engineers,17,Architecture & Engineering,37950,104170.0,5.017742664161498,1.343561,high,1,0.018,Q5_high
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",17,Architecture & Engineering,23220,109660.0,5.040048241547462,0.9948935,mid_high,0,0.028,Q5_high
+17-2112,Industrial Engineers,17,Architecture & Engineering,350230,101140.0,5.0049229492965255,1.13787,high,1,0.029,Q5_high
+17-2121,Marine Engineers and Naval Architects,17,Architecture & Engineering,8440,105670.0,5.023951707423388,0.5472173,mid_high,0,0.01,Q5_high
+17-2131,Materials Engineers,17,Architecture & Engineering,22770,108310.0,5.034668555834241,1.037278,high,1,0.021,Q5_high
+17-2141,Mechanical Engineers,17,Architecture & Engineering,286760,102320.0,5.009960531470598,1.004709,high,1,0.011,Q5_high
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",17,Architecture & Engineering,6770,101020.0,5.0044073641763305,1.34695,high,1,0.14,Q5_high
+17-2161,Nuclear Engineers,17,Architecture & Engineering,14740,127520.0,5.105578304052037,1.303009,high,1,0.07,Q5_high
+17-2171,Petroleum Engineers,17,Architecture & Engineering,18970,141280.0,5.150080686233493,1.247779,high,1,0.16,Q5_high
+17-2199,"Engineers, All Other",17,Architecture & Engineering,150750,117750.0,5.070960915800934,0.787566,mid_high,0,0.014,Q5_high
+17-3011,Architectural and Civil Drafters,17,Architecture & Engineering,109550,64280.0,4.808075868091307,0.9233925,mid_high,0,0.52,Q4
+17-3012,Electrical and Electronics Drafters,17,Architecture & Engineering,20020,73720.0,4.867585326547037,0.910166,mid_high,0,0.81,Q4
+17-3013,Mechanical Drafters,17,Architecture & Engineering,39900,68510.0,4.835753967519383,0.8410071,mid_high,0,0.68,Q4
+17-3019,"Drafters, All Other",17,Architecture & Engineering,16010,62010.0,4.79246173134695,,NA,0,,Q4
+17-3021,Aerospace Engineering and Operations Technologists and Technicians,17,Architecture & Engineering,9060,79830.0,4.902166129271051,0.3909402,mid_high,0,0.48,Q4
+17-3022,Civil Engineering Technologists and Technicians,17,Architecture & Engineering,62130,64200.0,4.807535028068854,0.9323219,mid_high,0,0.75,Q4
+17-3023,Electrical and Electronic Engineering Technologists and Technicians,17,Architecture & Engineering,92710,77180.0,4.887504774235378,0.3515252,mid_high,0,0.84,Q4
+17-3024,Electro-Mechanical and Mechatronics Technologists and Technicians,17,Architecture & Engineering,14680,70760.0,4.849787824237685,-0.3040507,mid_low,0,0.81,Q4
+17-3025,Environmental Engineering Technologists and Technicians,17,Architecture & Engineering,12500,58890.0,4.770041554319668,0.0438054,mid_high,0,0.25,Q3
+17-3026,Industrial Engineering Technologists and Technicians,17,Architecture & Engineering,73410,64790.0,4.811507979945326,0.6106679,mid_high,0,0.03,Q4
+17-3027,Mechanical Engineering Technologists and Technicians,17,Architecture & Engineering,37450,68730.0,4.83714634390906,-0.1192367,mid_low,0,0.38,Q4
+17-3028,Calibration Technologists and Technicians,17,Architecture & Engineering,15320,65040.0,4.813180532586012,0.1941278,mid_high,0,0.24,Q4
+17-3029,"Engineering Technologists and Technicians, Except Drafters, All Other",17,Architecture & Engineering,64410,77390.0,4.888684846659699,0.1941278,mid_high,0,0.24,Q4
+17-3031,Surveying and Mapping Technicians,17,Architecture & Engineering,56720,51940.0,4.715501945293284,0.0852324,mid_high,0,0.96,Q3
+19-1011,Animal Scientists,19,"Life, Physical & Social Science",2470,79120.0,4.898286278589123,1.041358,high,1,0.061,Q4
+19-1012,Food Scientists and Technologists,19,"Life, Physical & Social Science",14370,85310.0,4.930999941956152,0.7943575,mid_high,0,0.077,Q5_high
+19-1013,Soil and Plant Scientists,19,"Life, Physical & Social Science",16600,71410.0,4.853759033074769,0.6320696,mid_high,0,0.021,Q4
+19-1021,Biochemists and Biophysicists,19,"Life, Physical & Social Science",34520,103650.0,5.01556930642988,0.9060509,mid_high,0,0.027,Q5_high
+19-1022,Microbiologists,19,"Life, Physical & Social Science",19760,87330.0,4.9411634601584735,0.6955647,mid_high,0,0.012,Q5_high
+19-1023,Zoologists and Wildlife Biologists,19,"Life, Physical & Social Science",16920,72860.0,4.862489166905897,0.3175953,mid_high,0,0.3,Q4
+19-1029,"Biological Scientists, All Other",19,"Life, Physical & Social Science",59710,93330.0,4.970021265828366,1.010193,high,1,0.015,Q5_high
+19-1031,Conservation Scientists,19,"Life, Physical & Social Science",25590,67950.0,4.832189461068513,0.0690313,mid_high,0,0.016,Q4
+19-1032,Foresters,19,"Life, Physical & Social Science",9650,70660.0,4.849173633098827,-0.184381,mid_low,0,0.0081,Q4
+19-1041,Epidemiologists,19,"Life, Physical & Social Science",11460,83980.0,4.924175870301921,1.436287,high,1,0.2,Q5_high
+19-1042,"Medical Scientists, Except Epidemiologists",19,"Life, Physical & Social Science",156300,100590.0,5.002554808148482,1.279928,high,1,0.0045,Q5_high
+19-1099,"Life Scientists, All Other",19,"Life, Physical & Social Science",7320,87800.0,4.943494515906103,,NA,0,,Q5_high
+19-2011,Astronomers,19,"Life, Physical & Social Science",1560,132170.0,5.1211328899984085,1.373737,high,1,0.041,Q5_high
+19-2012,Physicists,19,"Life, Physical & Social Science",21340,166290.0,5.220866133312124,1.345736,high,1,0.1,Q5_high
+19-2021,Atmospheric and Space Scientists,19,"Life, Physical & Social Science",8780,97450.0,4.988781843453641,1.373917,high,1,0.67,Q5_high
+19-2031,Chemists,19,"Life, Physical & Social Science",83250,84150.0,4.9250541203118425,0.5011251,mid_high,0,0.1,Q5_high
+19-2032,Materials Scientists,19,"Life, Physical & Social Science",8330,104160.0,5.017700971224117,1.032757,high,1,0.021,Q5_high
+19-2041,"Environmental Scientists and Specialists, Including Health",19,"Life, Physical & Social Science",84930,80060.0,4.903415585769086,1.014113,high,1,0.033,Q4
+19-2042,"Geoscientists, Except Hydrologists and Geographers",19,"Life, Physical & Social Science",22510,99240.0,4.996686755600171,0.7143481,mid_high,0,0.63,Q5_high
+19-2043,Hydrologists,19,"Life, Physical & Social Science",5720,92060.0,4.964070970557955,0.6405071,mid_high,0,0.014,Q5_high
+19-2099,"Physical Scientists, All Other",19,"Life, Physical & Social Science",22580,117960.0,5.0717347638797605,1.140157,high,1,0.43,Q5_high
+19-3011,Economists,19,"Life, Physical & Social Science",15880,115440.0,5.062356318085437,1.403764,high,1,0.43,Q5_high
+19-3022,Survey Researchers,19,"Life, Physical & Social Science",7720,63380.0,4.801952234854282,1.42653,high,1,0.23,Q4
+19-3032,Industrial-Organizational Psychologists,19,"Life, Physical & Social Science",1050,109840.0,5.040760524228698,1.402475,high,1,0.012,Q5_high
+19-3033,Clinical and Counseling Psychologists,19,"Life, Physical & Social Science",72190,95830.0,4.981501488148247,1.456361,high,1,0.0047,Q5_high
+19-3034,School Psychologists,19,"Life, Physical & Social Science",63830,86930.0,4.939169679625177,1.456361,high,1,0.0047,Q5_high
+19-3039,"Psychologists, All Other",19,"Life, Physical & Social Science",17790,117580.0,5.070333455853063,1.389854,high,1,0.0043,Q5_high
+19-3041,Sociologists,19,"Life, Physical & Social Science",2950,101690.0,5.007278247334244,1.411125,high,1,0.059,Q5_high
+19-3051,Urban and Regional Planners,19,"Life, Physical & Social Science",43040,83720.0,4.9228292196666485,1.227516,high,1,0.13,Q5_high
+19-3091,Anthropologists and Archeologists,19,"Life, Physical & Social Science",8070,64910.0,4.8123116091311235,0.6965665,mid_high,0,0.0077,Q4
+19-3092,Geographers,19,"Life, Physical & Social Science",1380,97200.0,4.987666264926275,1.436298,high,1,0.25,Q5_high
+19-3093,Historians,19,"Life, Physical & Social Science",3140,74050.0,4.869525062857227,1.098921,high,1,0.44,Q4
+19-3094,Political Scientists,19,"Life, Physical & Social Science",5950,139380.0,5.144200460183879,1.418863,high,1,0.039,Q5_high
+19-3099,"Social Scientists and Related Workers, All Other",19,"Life, Physical & Social Science",36970,100340.0,5.001474096691733,1.328048,high,1,0.04,Q5_high
+19-4012,Agricultural Technicians,19,"Life, Physical & Social Science",14340,46790.0,4.670153045192181,0.095719,mid_high,0,0.97,Q3
+19-4013,Food Science Technicians,19,"Life, Physical & Social Science",14200,49430.0,4.6939906104607765,0.095719,mid_high,0,0.97,Q3
+19-4021,Biological Technicians,19,"Life, Physical & Social Science",76190,52000.0,4.7160033436347994,0.3012355,mid_high,0,0.3,Q3
+19-4031,Chemical Technicians,19,"Life, Physical & Social Science",55640,57790.0,4.761852694466383,0.0628057,mid_high,0,0.57,Q3
+19-4042,"Environmental Science and Protection Technicians, Including Health",19,"Life, Physical & Social Science",39390,49490.0,4.694517453811156,0.0169452,mid_high,0,0.77,Q3
+19-4043,"Geological Technicians, Except Hydrologic Technicians",19,"Life, Physical & Social Science",9710,48390.0,4.684755622108624,0.0832659,mid_high,0,0.91,Q3
+19-4044,Hydrologic Technicians,19,"Life, Physical & Social Science",2940,58570.0,4.76767522402796,0.26668515,mid_high,0,0.76,Q3
+19-4051,Nuclear Technicians,19,"Life, Physical & Social Science",5990,104240.0,5.0180344027045285,0.1696743,mid_high,0,0.85,Q5_high
+19-4061,Social Science Research Assistants,19,"Life, Physical & Social Science",32940,58040.0,4.7637274037656985,1.204652,high,1,0.65,Q3
+19-4071,Forest and Conservation Technicians,19,"Life, Physical & Social Science",31080,54310.0,4.734879802792627,-0.6672396,mid_low,0,0.42,Q3
+19-4092,Forensic Science Technicians,19,"Life, Physical & Social Science",19450,67440.0,4.828917561616686,0.2400518,mid_high,0,0.0095,Q4
+19-4099,"Life, Physical, and Social Science Technicians, All Other",19,"Life, Physical & Social Science",71400,60130.0,4.779091203845499,0.4501044,mid_high,0,0.61,Q4
+19-5011,Occupational Health and Safety Specialists,19,"Life, Physical & Social Science",128430,83910.0,4.923813721091189,0.8349371,mid_high,0,0.17,Q5_high
+19-5012,Occupational Health and Safety Technicians,19,"Life, Physical & Social Science",31450,58440.0,4.76671020726226,0.3996866,mid_high,0,0.25,Q3
+21-1012,"Educational, Guidance, and Career Counselors and Advisors",21,Community & Social Service,342350,65140.0,4.8138477542288545,0.9739287,mid_high,0,0.0085,Q4
+21-1013,Marriage and Family Therapists,21,Community & Social Service,65870,63780.0,4.80468451490694,1.367434,high,1,0.014,Q4
+21-1015,Rehabilitation Counselors,21,Community & Social Service,88930,46110.0,4.663795122219407,0.5025014,mid_high,0,0.0094,Q3
+21-1018,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",21,Community & Social Service,440380,59190.0,4.772248339971854,1.04341902,high,1,0.01394,Q3
+21-1019,"Counselors, All Other",21,Community & Social Service,33340,49830.0,4.697490887171057,,NA,0,,Q3
+21-1021,"Child, Family, and School Social Workers",21,Community & Social Service,382960,58570.0,4.76767522402796,0.7761707,mid_high,0,0.028,Q3
+21-1022,Healthcare Social Workers,21,Community & Social Service,185940,68090.0,4.833083334178343,0.9339648,mid_high,0,0.0035,Q4
+21-1023,Mental Health and Substance Abuse Social Workers,21,Community & Social Service,125910,60060.0,4.778585327862962,1.119216,high,1,0.0031,Q4
+21-1029,"Social Workers, All Other",21,Community & Social Service,64940,69480.0,4.841859809775061,,NA,0,,Q4
+21-1091,Health Education Specialists,21,Community & Social Service,65150,63000.0,4.799340549453582,0.691658,mid_high,0,0.045,Q4
+21-1092,Probation Officers and Correctional Treatment Specialists,21,Community & Social Service,86820,64520.0,4.809694358716924,0.5272448,mid_high,0,0.25,Q4
+21-1093,Social and Human Service Assistants,21,Community & Social Service,424220,45120.0,4.654369090975286,0.4652255,mid_high,0,0.13,Q3
+21-1094,Community Health Workers,21,Community & Social Service,60730,51030.0,4.707825568332232,0.0371229,mid_high,0,,Q3
+21-1099,"Community and Social Service Specialists, All Other",21,Community & Social Service,110390,54940.0,4.739888655084543,,NA,0,,Q3
+21-2011,Clergy,21,Community & Social Service,58080,60820.0,4.784046415808113,1.282559,high,1,0.0081,Q4
+21-2021,"Directors, Religious Activities and Education",21,Community & Social Service,21460,54840.0,4.739097446117475,1.210922,high,1,0.025,Q3
+21-2099,"Religious Workers, All Other",21,Community & Social Service,12170,45120.0,4.654369090975286,,NA,0,,Q3
+23-1011,Lawyers,23,Legal,747750,151160.0,5.179436883244977,1.328783,high,1,0.035,Q5_high
+23-1012,Judicial Law Clerks,23,Legal,13220,60400.0,4.781036938621132,1.462973,high,1,0.41,Q4
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",23,Legal,16230,115230.0,5.061565561884839,1.374714,high,1,0.64,Q5_high
+23-1022,"Arbitrators, Mediators, and Conciliators",23,Legal,7860,67710.0,4.830652813797425,1.431593,high,1,0.06,Q4
+23-1023,"Judges, Magistrate Judges, and Magistrates",23,Legal,25580,156210.0,5.193708832395354,1.496494,high,1,0.4,Q5_high
+23-2011,Paralegals and Legal Assistants,23,Legal,367220,61010.0,4.785401024992388,1.292055,high,1,0.94,Q4
+23-2093,"Title Examiners, Abstractors, and Searchers",23,Legal,48170,54980.0,4.74020473550745,1.279954,high,1,0.99,Q3
+23-2099,"Legal Support Workers, All Other",23,Legal,47380,68760.0,4.837335868015015,,NA,0,,Q4
+25-1011,"Business Teachers, Postsecondary",25,Education,81780,97270.0,4.987978915875482,1.349314,high,1,,Q5_high
+25-1021,"Computer Science Teachers, Postsecondary",25,Education,36240,96690.0,4.985381560231997,1.277778,high,1,,Q5_high
+25-1022,"Mathematical Science Teachers, Postsecondary",25,Education,48820,79350.0,4.899546931090867,1.338676,high,1,,Q4
+25-1031,"Architecture Teachers, Postsecondary",25,Education,9120,101480.0,5.006380458549693,1.222022,high,1,,Q5_high
+25-1032,"Engineering Teachers, Postsecondary",25,Education,39910,106120.0,5.025797241310292,1.351133,high,1,,Q5_high
+25-1041,"Agricultural Sciences Teachers, Postsecondary",25,Education,8700,86350.0,4.936262341903477,0.7546685,mid_high,0,,Q5_high
+25-1042,"Biological Science Teachers, Postsecondary",25,Education,53250,83460.0,4.92147838037569,1.227677,high,1,,Q5_high
+25-1043,"Forestry and Conservation Science Teachers, Postsecondary",25,Education,1310,100830.0,5.00358976718914,1.260278,high,1,,Q5_high
+25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",25,Education,11480,101390.0,5.005995123054691,1.306156,high,1,,Q5_high
+25-1052,"Chemistry Teachers, Postsecondary",25,Education,20390,86220.0,4.935608018517869,1.333947,high,1,,Q5_high
+25-1053,"Environmental Science Teachers, Postsecondary",25,Education,7130,87710.0,4.943049111008407,1.347519,high,1,,Q5_high
+25-1054,"Physics Teachers, Postsecondary",25,Education,13590,97360.0,4.988380565222009,1.044191,high,1,,Q5_high
+25-1061,"Anthropology and Archeology Teachers, Postsecondary",25,Education,5260,95770.0,4.981229487420001,1.321694,high,1,,Q5_high
+25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",25,Education,11430,84290.0,4.9257760538367465,1.308699,high,1,,Q5_high
+25-1063,"Economics Teachers, Postsecondary",25,Education,12420,119980.0,5.079108857601436,1.319012,high,1,,Q5_high
+25-1064,"Geography Teachers, Postsecondary",25,Education,3290,86730.0,4.93816934639032,1.318899,high,1,,Q5_high
+25-1065,"Political Science Teachers, Postsecondary",25,Education,17170,94680.0,4.976258249257045,1.368397,high,1,,Q5_high
+25-1066,"Psychology Teachers, Postsecondary",25,Education,41610,80330.0,4.904877766963405,1.33366,high,1,,Q4
+25-1067,"Sociology Teachers, Postsecondary",25,Education,12380,82540.0,4.916664464541397,1.349229,high,1,,Q5_high
+25-1069,"Social Sciences Teachers, Postsecondary, All Other",25,Education,17540,75040.0,4.875292825371008,,NA,0,,Q4
+25-1071,"Health Specialties Teachers, Postsecondary",25,Education,229720,105620.0,5.023746163152476,0.924754,mid_high,0,,Q5_high
+25-1072,"Nursing Instructors and Teachers, Postsecondary",25,Education,74250,79940.0,4.902764143924086,0.5170682,mid_high,0,,Q4
+25-1081,"Education Teachers, Postsecondary",25,Education,59090,72090.0,4.857875025523563,1.192988,high,1,,Q4
+25-1082,"Library Science Teachers, Postsecondary",25,Education,4100,78630.0,4.895588275666263,1.386292,high,1,,Q4
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",25,Education,13560,71470.0,4.854123782101167,1.389999,high,1,,Q4
+25-1112,"Law Teachers, Postsecondary",25,Education,22800,126650.0,5.102605194126567,1.35645,high,1,,Q5_high
+25-1113,"Social Work Teachers, Postsecondary",25,Education,13350,76210.0,4.882011961626659,1.347327,high,1,,Q4
+25-1121,"Art, Drama, and Music Teachers, Postsecondary",25,Education,97890,80190.0,4.9041202134762,0.7582769,mid_high,0,,Q4
+25-1122,"Communications Teachers, Postsecondary",25,Education,29260,77800.0,4.8909795969896885,1.347435,high,1,,Q4
+25-1123,"English Language and Literature Teachers, Postsecondary",25,Education,59590,78270.0,4.893595333819883,1.417833,high,1,,Q4
+25-1124,"Foreign Language and Literature Teachers, Postsecondary",25,Education,21170,77010.0,4.8865471233911055,1.33412,high,1,,Q4
+25-1125,"History Teachers, Postsecondary",25,Education,19860,81500.0,4.911157608739977,1.43749,high,1,,Q5_high
+25-1126,"Philosophy and Religion Teachers, Postsecondary",25,Education,20840,78050.0,4.892372907398436,1.363522,high,1,,Q4
+25-1192,"Family and Consumer Sciences Teachers, Postsecondary",25,Education,2630,77280.0,4.888067113407437,1.211652,high,1,,Q4
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",25,Education,12680,75890.0,4.880184552826433,1.16489,high,1,,Q4
+25-1194,"Career/Technical Education Teachers, Postsecondary",25,Education,111150,61490.0,4.7888044930446485,0.1622185,mid_high,0,,Q4
+25-1199,"Postsecondary Teachers, All Other",25,Education,151530,78490.0,4.8948143290833,,NA,0,,Q4
+25-2011,"Preschool Teachers, Except Special Education",25,Education,445080,37120.0,4.569607967546824,0.0306372,mid_high,0,0.0074,Q2
+25-2012,"Kindergarten Teachers, Except Special Education",25,Education,114410,61430.0,4.788380515319563,0.3644047,mid_high,0,0.15,Q4
+25-2021,"Elementary School Teachers, Except Special Education",25,Education,1393310,62340.0,4.794766797940821,0.8869491,mid_high,0,0.0044,Q4
+25-2022,"Middle School Teachers, Except Special and Career/Technical Education",25,Education,620370,62970.0,4.799133693302063,1.286445,high,1,0.17,Q4
+25-2023,"Career/Technical Education Teachers, Middle School",25,Education,14200,63620.0,4.803593664771345,0.5199191,mid_high,0,0.26,Q4
+25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",25,Education,1072540,64580.0,4.810098040681143,1.191325,high,1,0.0078,Q4
+25-2032,"Career/Technical Education Teachers, Secondary School",25,Education,104450,63910.0,4.805568817548556,0.3734505,mid_high,0,0.0088,Q4
+25-2051,"Special Education Teachers, Preschool",25,Education,28200,62190.0,4.793720556813524,0.3750564,mid_high,0,,Q4
+25-2052,"Special Education Teachers, Kindergarten and Elementary School",25,Education,231570,63000.0,4.799340549453582,0.7357486,mid_high,0,0.01185,Q4
+25-2057,"Special Education Teachers, Middle School",25,Education,95330,64880.0,4.8121108412031,1.296072,high,1,0.016,Q4
+25-2058,"Special Education Teachers, Secondary School",25,Education,162780,69590.0,4.842546836495015,0.9587653,mid_high,0,0.0077,Q4
+25-2059,"Special Education Teachers, All Other",25,Education,39350,67430.0,4.82885315967664,-0.6632917,mid_low,0,,Q4
+25-3011,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",25,Education,36260,59950.0,4.777789187434868,1.348951,high,1,0.19,Q4
+25-3021,Self-Enrichment Teachers,25,Education,308520,45590.0,4.658869592201962,0.526352,mid_high,0,0.13,Q3
+25-3031,"Substitute Teachers, Short-Term",25,Education,481300,38470.0,4.5851221863068155,1.32533,high,1,,Q2
+25-3041,Tutors,25,Education,174660,40090.0,4.603036056250522,1.32533,high,1,,Q2
+25-3099,"Teachers and Instructors, All Other",25,Education,125010,64690.0,4.810837151140488,1.32533,high,1,,Q4
+25-4011,Archivists,25,Education,7050,61570.0,4.7893691535914815,0.6765602,mid_high,0,0.76,Q4
+25-4012,Curators,25,Education,12280,61770.0,4.790777601337694,0.7366658,mid_high,0,0.0068,Q4
+25-4013,Museum Technicians and Conservators,25,Education,13070,47460.0,4.67632773388132,-0.0912107,mid_low,0,0.59,Q3
+25-4022,Librarians and Media Collections Specialists,25,Education,131830,64320.0,4.808346035740395,0.7439546,mid_high,0,0.52,Q4
+25-4031,Library Technicians,25,Education,73770,39970.0,4.601734148260105,0.037965,mid_high,0,0.99,Q2
+25-9021,Farm and Home Management Educators,25,Education,10260,58120.0,4.7643256056259835,0.8604031,mid_high,0,0.0075,Q3
+25-9031,Instructional Coordinators,25,Education,210850,74720.0,4.873436863222037,1.301855,high,1,0.0042,Q4
+25-9044,"Teaching Assistants, Postsecondary",25,Education,155010,44930.0,4.652536418593026,1.111356,high,1,,Q3
+25-9045,"Teaching Assistants, Except Postsecondary",25,Education,1375300,35240.0,4.547035899740011,0.7815098,mid_high,0,0.56,Q1_low
+25-9099,"Educational Instruction and Library Workers, All Other",25,Education,114640,48400.0,4.684845361644412,,NA,0,,Q3
+27-1011,Art Directors,27,Arts & Entertainment,50370,111040.0,5.045479453110779,1.02251,high,1,0.023,Q5_high
+27-1012,Craft Artists,27,Arts & Entertainment,4370,38480.0,4.585235063365776,-0.9295284,mid_low,0,0.035,Q2
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",27,Arts & Entertainment,10000,60560.0,4.782185866492016,-0.5690498,mid_low,0,0.042,Q4
+27-1014,Special Effects Artists and Animators,27,Arts & Entertainment,21280,99800.0,4.999130541287371,0.7058651,mid_high,0,0.015,Q5_high
+27-1019,"Artists and Related Workers, All Other",27,Arts & Entertainment,7370,72760.0,4.861892690391446,,NA,0,,Q4
+27-1021,Commercial and Industrial Designers,27,Arts & Entertainment,30250,79450.0,4.900093901543398,0.867039,mid_high,0,0.037,Q4
+27-1022,Fashion Designers,27,Arts & Entertainment,20910,80690.0,4.906819715466545,0.5801539,mid_high,0,0.021,Q4
+27-1023,Floral Designers,27,Arts & Entertainment,40160,36120.0,4.557747741641468,-0.2718452,mid_low,0,0.047,Q1_low
+27-1024,Graphic Designers,27,Arts & Entertainment,214260,61300.0,4.787460474518415,0.7156958,mid_high,0,0.082,Q4
+27-1025,Interior Designers,27,Arts & Entertainment,69580,63490.0,4.802705327074352,1.12168,high,1,0.022,Q4
+27-1026,Merchandise Displayers and Window Trimmers,27,Arts & Entertainment,192480,37350.0,4.572290606151418,-1.001413,low,0,0.48,Q2
+27-1027,Set and Exhibit Designers,27,Arts & Entertainment,10850,66280.0,4.821382499747299,-0.0519323,mid_low,0,0.0055,Q4
+27-1029,"Designers, All Other",27,Arts & Entertainment,9680,66220.0,4.82098917641605,,NA,0,,Q4
+27-2011,Actors,27,Arts & Entertainment,38800,,,0.1590935,mid_high,0,0.37,
+27-2012,Producers and Directors,27,Arts & Entertainment,145270,83480.0,4.921582440393417,0.9388108,mid_high,0,0.022,Q5_high
+27-2021,Athletes and Sports Competitors,27,Arts & Entertainment,14370,62360.0,4.794906106516804,-1.814336,low,0,0.28,Q4
+27-2022,Coaches and Scouts,27,Arts & Entertainment,250940,45920.0,4.662001879389917,0.1168668,mid_high,0,0.013,Q3
+27-2023,"Umpires, Referees, and Other Sports Officials",27,Arts & Entertainment,15080,38820.0,4.589055531052344,-0.0325617,mid_low,0,0.98,Q2
+27-2031,Dancers,27,Arts & Entertainment,9060,,,-2.669758,low,0,0.13,
+27-2032,Choreographers,27,Arts & Entertainment,3430,55600.0,4.7450747915820575,-1.575769,low,0,0.004,Q3
+27-2041,Music Directors and Composers,27,Arts & Entertainment,12330,63670.0,4.8039348498638414,0.8829641,mid_high,0,0.015,Q4
+27-2042,Musicians and Singers,27,Arts & Entertainment,38350,,,-0.0040058,mid_low,0,0.074,
+27-2091,"Disc Jockeys, Except Radio",27,Arts & Entertainment,8170,,,,NA,0,,
+27-2099,"Entertainers and Performers, Sports and Related Workers, All Other",27,Arts & Entertainment,15040,,,,NA,0,,
+27-3011,Broadcast Announcers and Radio Disc Jockeys,27,Arts & Entertainment,23880,45680.0,4.659726095237792,0.8493547,mid_high,0,0.1,Q3
+27-3023,"News Analysts, Reporters, and Journalists",27,Arts & Entertainment,41550,60280.0,4.7801732436425945,1.175098,high,1,0.0885,Q4
+27-3031,Public Relations Specialists,27,Arts & Entertainment,280590,69780.0,4.843730965112092,1.284927,high,1,0.18,Q4
+27-3041,Editors,27,Arts & Entertainment,95480,75260.0,4.876564213983846,1.128221,high,1,0.055,Q4
+27-3042,Technical Writers,27,Arts & Entertainment,55530,91670.0,4.962227231350085,1.184001,high,1,0.89,Q5_high
+27-3043,Writers and Authors,27,Arts & Entertainment,47800,72270.0,4.858958054718006,0.9879274,mid_high,0,0.038,Q4
+27-3091,Interpreters and Translators,27,Arts & Entertainment,53360,59440.0,4.774078800752519,1.111319,high,1,0.38,Q3
+27-3092,Court Reporters and Simultaneous Captioners,27,Arts & Entertainment,12630,67310.0,4.8280795905567455,0.835246,mid_high,0,0.5,Q4
+27-3099,"Media and Communication Workers, All Other",27,Arts & Entertainment,23590,71770.0,4.855942946232316,0.6650665,mid_high,0,0.72,Q4
+27-4011,Audio and Video Technicians,27,Arts & Entertainment,70080,54830.0,4.739018245883481,-0.0117747,mid_low,0,0.55,Q3
+27-4012,Broadcast Technicians,27,Arts & Entertainment,21080,53920.0,4.731749883527264,0.1222249,mid_high,0,0.74,Q3
+27-4014,Sound Engineering Technicians,27,Arts & Entertainment,13050,66430.0,4.82236425244155,0.4715462,mid_high,0,0.13,Q4
+27-4015,Lighting Technicians,27,Arts & Entertainment,10130,60560.0,4.782185866492016,,NA,0,,Q4
+27-4021,Photographers,27,Arts & Entertainment,51230,42520.0,4.628593255851259,-0.1680973,mid_low,0,0.021,Q2
+27-4031,"Camera Operators, Television, Video, and Film",27,Arts & Entertainment,24460,68810.0,4.837651557846392,-0.4470009,mid_low,0,0.6,Q4
+27-4032,Film and Video Editors,27,Arts & Entertainment,28860,70980.0,4.851135995011574,0.985707,mid_high,0,0.31,Q4
+27-4099,"Media and Communication Equipment Workers, All Other",27,Arts & Entertainment,13020,67190.0,4.827304641089735,,NA,0,,Q4
+29-1011,Chiropractors,29,Healthcare Practitioners,37630,79000.0,4.897627091290442,-0.1911757,mid_low,0,0.027,Q4
+29-1021,"Dentists, General",29,Healthcare Practitioners,113490,172790.0,5.237518604633107,-0.1813301,mid_low,0,0.0044,Q5_high
+29-1022,Oral and Maxillofacial Surgeons,29,Healthcare Practitioners,5330,,,-0.2389668,mid_low,0,0.0036,
+29-1023,Orthodontists,29,Healthcare Practitioners,5150,,,0.1616631,mid_high,0,0.023,
+29-1024,Prosthodontists,29,Healthcare Practitioners,760,,,-0.1561403,mid_low,0,0.055,
+29-1029,"Dentists, All Other Specialists",29,Healthcare Practitioners,5900,225770.0,5.353666232982902,,NA,0,,Q5_high
+29-1031,Dietitians and Nutritionists,29,Healthcare Practitioners,76570,73850.0,4.868350499647969,1.342809,high,1,0.0039,Q4
+29-1041,Optometrists,29,Healthcare Practitioners,41890,134830.0,5.12978653452034,0.5040194,mid_high,0,0.14,Q5_high
+29-1051,Pharmacists,29,Healthcare Practitioners,328870,137480.0,5.138239523465188,0.6058705,mid_high,0,0.012,Q5_high
+29-1071,Physician Assistants,29,Healthcare Practitioners,155540,133260.0,5.124699808932117,0.1059147,mid_high,0,0.14,Q5_high
+29-1081,Podiatrists,29,Healthcare Practitioners,9520,152800.0,5.184123354239671,0.6279185,mid_high,0,0.0046,Q5_high
+29-1122,Occupational Therapists,29,Healthcare Practitioners,152280,98340.0,4.992730203954142,0.1151615,mid_high,0,0.0035,Q5_high
+29-1123,Physical Therapists,29,Healthcare Practitioners,248630,101020.0,5.0044073641763305,-0.3581922,mid_low,0,0.021,Q5_high
+29-1124,Radiation Therapists,29,Healthcare Practitioners,18700,101990.0,5.008557591784247,-0.2189393,mid_low,0,0.34,Q5_high
+29-1125,Recreational Therapists,29,Healthcare Practitioners,15060,60280.0,4.7801732436425945,0.2190109,mid_high,0,0.0028,Q4
+29-1126,Respiratory Therapists,29,Healthcare Practitioners,136420,80450.0,4.905526048435048,-0.1880507,mid_low,0,0.066,Q4
+29-1127,Speech-Language Pathologists,29,Healthcare Practitioners,178790,95410.0,4.9795938958489305,1.146267,high,1,0.0064,Q5_high
+29-1128,Exercise Physiologists,29,Healthcare Practitioners,8110,58160.0,4.764624397850981,-0.0331901,mid_low,0,,Q3
+29-1129,"Therapists, All Other",29,Healthcare Practitioners,19320,65010.0,4.81298016603948,,NA,0,,Q4
+29-1131,Veterinarians,29,Healthcare Practitioners,80630,125510.0,5.0986783295764395,-0.0749958,mid_low,0,0.038,Q5_high
+29-1141,Registered Nurses,29,Healthcare Practitioners,3282010,93600.0,4.971275848738105,0.2294097,mid_high,0,,Q5_high
+29-1151,Nurse Anesthetists,29,Healthcare Practitioners,50350,223210.0,5.348713647467753,0.2413191,mid_high,0,,Q5_high
+29-1161,Nurse Midwives,29,Healthcare Practitioners,8280,128790.0,5.109882143199101,0.1966265,mid_high,0,,Q5_high
+29-1171,Nurse Practitioners,29,Healthcare Practitioners,307390,129210.0,5.111296126482262,0.1900572,mid_high,0,,Q5_high
+29-1181,Audiologists,29,Healthcare Practitioners,14730,92120.0,4.964353929292193,0.6329063,mid_high,0,0.0033,Q5_high
+29-1211,Anesthesiologists,29,Healthcare Practitioners,41890,,,0.2349698,mid_high,0,,
+29-1212,Cardiologists,29,Healthcare Practitioners,18020,,,0.7086123,mid_high,0,,
+29-1213,Dermatologists,29,Healthcare Practitioners,10080,,,0.7086123,mid_high,0,,
+29-1214,Emergency Medicine Physicians,29,Healthcare Practitioners,33680,,,0.7086123,mid_high,0,,
+29-1215,Family Medicine Physicians,29,Healthcare Practitioners,107950,238380.0,5.377269815439006,1.031925,high,1,,Q5_high
+29-1216,General Internal Medicine Physicians,29,Healthcare Practitioners,66640,236350.0,5.3735556066389325,1.046167,high,1,,Q5_high
+29-1217,Neurologists,29,Healthcare Practitioners,7700,,,0.7086123,mid_high,0,,
+29-1218,Obstetricians and Gynecologists,29,Healthcare Practitioners,19900,,,0.2803215,mid_high,0,,
+29-1221,"Pediatricians, General",29,Healthcare Practitioners,42960,210130.0,5.322488060518078,1.126144,high,1,,Q5_high
+29-1222,"Physicians, Pathologists",29,Healthcare Practitioners,11800,,,0.7086123,mid_high,0,,
+29-1223,Psychiatrists,29,Healthcare Practitioners,24800,,,1.280753,high,1,,
+29-1224,Radiologists,29,Healthcare Practitioners,26290,,,0.7086123,mid_high,0,,
+29-1229,"Physicians, All Other",29,Healthcare Practitioners,315360,,,0.7086123,mid_high,0,,
+29-1241,"Ophthalmologists, Except Pediatric",29,Healthcare Practitioners,12110,,,0.7086123,mid_high,0,,
+29-1242,"Orthopedic Surgeons, Except Pediatric",29,Healthcare Practitioners,14160,,,-0.0504534,mid_low,0,,
+29-1243,Pediatric Surgeons,29,Healthcare Practitioners,1050,,,-0.0504534,mid_low,0,,
+29-1249,"Surgeons, All Other",29,Healthcare Practitioners,24080,,,-0.0504534,mid_low,0,,
+29-1291,Acupuncturists,29,Healthcare Practitioners,8440,78140.0,4.892873406888766,0.7109566,mid_high,0,0.02,Q4
+29-1292,Dental Hygienists,29,Healthcare Practitioners,219070,94260.0,4.974327435423617,-0.416508,mid_low,0,0.68,Q5_high
+29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other",29,Healthcare Practitioners,30870,113730.0,5.055875039146097,0.7109566,mid_high,0,0.02,Q5_high
+29-2010,Clinical Laboratory Technologists and Technicians,29,Healthcare Practitioners,343040,61890.0,4.791620482692814,0.0772376,mid_high,0,0.685,Q4
+29-2031,Cardiovascular Technologists and Technicians,29,Healthcare Practitioners,61180,67260.0,4.8277568629786165,-0.0909526,mid_low,0,0.23,Q4
+29-2032,Diagnostic Medical Sonographers,29,Healthcare Practitioners,86460,89340.0,4.95104594813582,-0.264054,mid_low,0,0.35,Q5_high
+29-2033,Nuclear Medicine Technologists,29,Healthcare Practitioners,16960,97020.0,4.986861270290045,0.0855276,mid_high,0,0.13,Q5_high
+29-2034,Radiologic Technologists and Technicians,29,Healthcare Practitioners,223460,77660.0,4.890197386210029,-0.5559037,mid_low,0,,Q4
+29-2035,Magnetic Resonance Imaging Technologists,29,Healthcare Practitioners,41530,88180.0,4.945370094490304,-0.0727627,mid_low,0,,Q5_high
+29-2036,Medical Dosimetrists,29,Healthcare Practitioners,3970,138110.0,5.140225125266448,-0.283854,mid_low,0,,Q5_high
+29-2042,Emergency Medical Technicians,29,Healthcare Practitioners,177980,41340.0,4.616370472291269,-0.6863446,mid_low,0,0.049,Q2
+29-2043,Paramedics,29,Healthcare Practitioners,99530,58410.0,4.766487206239694,-0.6863446,mid_low,0,0.049,Q3
+29-2051,Dietetic Technicians,29,Healthcare Practitioners,29950,37040.0,4.568670978009897,-0.1260282,mid_low,0,0.13,Q2
+29-2052,Pharmacy Technicians,29,Healthcare Practitioners,487920,43460.0,4.638089721984506,0.0070256,mid_high,0,0.92,Q2
+29-2053,Psychiatric Technicians,29,Healthcare Practitioners,136300,42590.0,4.6293076400737485,-0.2203484,mid_low,0,0.043,Q2
+29-2055,Surgical Technologists,29,Healthcare Practitioners,113890,62830.0,4.798167059715939,-0.4830476,mid_low,0,0.34,Q4
+29-2056,Veterinary Technologists and Technicians,29,Healthcare Practitioners,131320,45980.0,4.66256896693326,-0.3623179,mid_low,0,0.029,Q3
+29-2057,Ophthalmic Medical Technicians,29,Healthcare Practitioners,76520,44080.0,4.644241585843728,0.078734,mid_high,0,,Q2
+29-2061,Licensed Practical and Licensed Vocational Nurses,29,Healthcare Practitioners,632430,62340.0,4.794766797940821,-0.5137373,mid_low,0,0.058,Q4
+29-2072,Medical Records Specialists,29,Healthcare Practitioners,187910,50250.0,4.701136066092526,0.5738765,mid_high,0,0.91,Q3
+29-2081,"Opticians, Dispensing",29,Healthcare Practitioners,79690,46560.0,4.668012971641832,0.1013966,mid_high,0,0.71,Q3
+29-2091,Orthotists and Prosthetists,29,Healthcare Practitioners,9930,78310.0,4.893817223967463,0.066577,mid_high,0,0.0035,Q4
+29-2092,Hearing Aid Specialists,29,Healthcare Practitioners,10580,61560.0,4.789298611159441,0.5648953,mid_high,0,,Q4
+29-2099,"Health Technologists and Technicians, All Other",29,Healthcare Practitioners,174060,48790.0,4.6883308181122665,-0.283854,mid_low,0,0.1,Q3
+29-9021,Health Information Technologists and Medical Registrars,29,Healthcare Practitioners,37620,67310.0,4.8280795905567455,0.40171665,mid_high,0,0.91,Q4
+29-9091,Athletic Trainers,29,Healthcare Practitioners,28950,60250.0,4.779957051246906,-0.3311363,mid_low,0,0.0071,Q4
+29-9092,Genetic Counselors,29,Healthcare Practitioners,3510,98910.0,4.995240201862815,1.527667,high,1,,Q5_high
+29-9093,Surgical Assistants,29,Healthcare Practitioners,22860,60290.0,4.780245283865352,0.2295568,mid_high,0,,Q4
+29-9099,"Healthcare Practitioners and Technical Workers, All Other",29,Healthcare Practitioners,36970,64030.0,4.806383501824167,0.2295568,mid_high,0,,Q4
+31-1120,Home Health and Personal Care Aides,31,Healthcare Support,3988140,34900.0,4.54282542695918,-0.6093597,mid_low,0,0.565,Q1_low
+31-1131,Nursing Assistants,31,Healthcare Support,1388430,39530.0,4.596926814342971,-0.9040212,mid_low,0,,Q2
+31-1132,Orderlies,31,Healthcare Support,53020,37700.0,4.576341350205793,-1.679232,low,0,,Q2
+31-1133,Psychiatric Aides,31,Healthcare Support,34900,41590.0,4.6189889203649335,-0.496565,mid_low,0,0.47,Q2
+31-2011,Occupational Therapy Assistants,31,Healthcare Support,47910,68340.0,4.834674974462744,-0.3153762,mid_low,0,0.028,Q4
+31-2012,Occupational Therapy Aides,31,Healthcare Support,5000,37370.0,4.572523097849637,-0.7734322,mid_low,0,0.27,Q2
+31-2021,Physical Therapist Assistants,31,Healthcare Support,108010,65510.0,4.81630759943194,-0.5308535,mid_low,0,0.018,Q4
+31-2022,Physical Therapist Aides,31,Healthcare Support,44010,34520.0,4.538070787043172,-0.8823265,mid_low,0,0.61,Q1_low
+31-9011,Massage Therapists,31,Healthcare Support,96040,57950.0,4.763053440299615,-1.410233,low,0,0.54,Q3
+31-9091,Dental Assistants,31,Healthcare Support,375430,47300.0,4.674861140737812,-0.5268759,mid_low,0,0.51,Q3
+31-9092,Medical Assistants,31,Healthcare Support,793460,44200.0,4.645422269349092,0.1497917,mid_high,0,0.3,Q3
+31-9093,Medical Equipment Preparers,31,Healthcare Support,72760,46490.0,4.6673595461830875,-0.7308648,mid_low,0,0.78,Q3
+31-9094,Medical Transcriptionists,31,Healthcare Support,43070,37550.0,4.574609941340187,1.06259,high,1,0.89,Q2
+31-9095,Pharmacy Aides,31,Healthcare Support,41100,37000.0,4.568201724066995,-0.1552654,mid_low,0,0.72,Q2
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,31,Healthcare Support,114190,37320.0,4.571941635074462,-0.7735824,mid_low,0,0.86,Q2
+31-9097,Phlebotomists,31,Healthcare Support,138880,43660.0,4.64008373137312,-0.2778475,mid_low,0,,Q2
+31-9099,"Healthcare Support Workers, All Other",31,Healthcare Support,103650,46050.0,4.663229634532867,0.1660077,mid_high,0,,Q3
+33-1011,First-Line Supervisors of Correctional Officers,33,Protective Service,53390,76310.0,4.882581453554451,-0.5584278,mid_low,0,0.025,Q4
+33-1012,First-Line Supervisors of Police and Detectives,33,Protective Service,153130,105980.0,5.0252239151783105,-0.1923298,mid_low,0,0.0044,Q5_high
+33-1021,First-Line Supervisors of Firefighting and Prevention Workers,33,Protective Service,93680,92430.0,4.965812953036603,-0.593021,mid_low,0,0.0036,Q5_high
+33-1091,First-Line Supervisors of Security Workers,33,Protective Service,70310,58610.0,4.767971721381619,,NA,0,,Q3
+33-1099,"First-Line Supervisors of Protective Service Workers, All Other",33,Protective Service,20460,74960.0,4.874829577879722,,NA,0,,Q4
+33-2011,Firefighters,33,Protective Service,332240,59530.0,4.774735882551753,-1.320232,low,0,0.17,Q3
+33-2021,Fire Inspectors and Investigators,33,Protective Service,14050,78060.0,4.89242854694523,0.062793,mid_high,0,0.48,Q4
+33-2022,Forest Fire Inspectors and Prevention Specialists,33,Protective Service,2780,52380.0,4.719165494089213,-0.2144127,mid_low,0,0.048,Q3
+33-3011,Bailiffs,33,Protective Service,16910,57050.0,4.756255648754234,-0.5103183,mid_low,0,0.36,Q3
+33-3012,Correctional Officers and Jailers,33,Protective Service,365380,57970.0,4.763203300370772,-0.8875365,mid_low,0,0.6,Q3
+33-3021,Detectives and Criminal Investigators,33,Protective Service,110790,93580.0,4.971183040856161,0.2257696,mid_high,0,0.34,Q5_high
+33-3031,Fish and Game Wardens,33,Protective Service,6420,68180.0,4.833656996892873,-0.4585168,mid_low,0,0.08,Q4
+33-3041,Parking Enforcement Workers,33,Protective Service,7770,47150.0,4.673481697073347,-0.6239931,mid_low,0,0.84,Q3
+33-3051,Police and Sheriff's Patrol Officers,33,Protective Service,666990,76290.0,4.882467614895371,-0.6681123,mid_low,0,0.098,Q4
+33-3052,Transit and Railroad Police,33,Protective Service,3000,82320.0,4.915505361754376,-0.8205515,mid_low,0,0.57,Q5_high
+33-9011,Animal Control Workers,33,Protective Service,11790,45830.0,4.661149857244786,-0.5946321,mid_low,0,0.21,Q3
+33-9021,Private Detectives and Investigators,33,Protective Service,38700,52370.0,4.719082573901486,0.7483108,mid_high,0,0.31,Q3
+33-9031,Gambling Surveillance Officers and Gambling Investigators,33,Protective Service,10000,43900.0,4.642464520242122,0.7283933,mid_high,0,0.95,Q2
+33-9032,Security Guards,33,Protective Service,1241770,38370.0,4.583991799198317,-0.3908421,mid_low,0,0.84,Q2
+33-9091,Crossing Guards and Flaggers,33,Protective Service,90180,37700.0,4.576341350205793,-0.5699511,mid_low,0,0.49,Q2
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",33,Protective Service,143590,33720.0,4.527887565952705,-0.4718385,mid_low,0,0.67,Q1_low
+33-9093,Transportation Security Screeners,33,Protective Service,46340,63360.0,4.801815168581437,-0.5068558,mid_low,0,,Q4
+33-9094,School Bus Monitors,33,Protective Service,72140,34980.0,4.5438198051426575,0.0764088,mid_high,0,,Q1_low
+33-9099,"Protective Service Workers, All Other",33,Protective Service,83110,41600.0,4.619093330626742,0.0764088,mid_high,0,,Q2
+35-1011,Chefs and Head Cooks,35,Food Preparation & Serving,182320,60990.0,4.785258633357701,-0.2676433,mid_low,0,0.1,Q4
+35-1012,First-Line Supervisors of Food Preparation and Serving Workers,35,Food Preparation & Serving,1187460,42010.0,4.623352681537992,-0.2575492,mid_low,0,0.63,Q2
+35-2011,"Cooks, Fast Food",35,Food Preparation & Serving,668230,30160.0,4.479431337197736,-0.7131837,mid_low,0,0.81,Q1_low
+35-2012,"Cooks, Institution and Cafeteria",35,Food Preparation & Serving,448260,36450.0,4.5616975326539935,-0.6360813,mid_low,0,0.83,Q2
+35-2013,"Cooks, Private Household",35,Food Preparation & Serving,900,44530.0,4.648652695131223,-0.7867444,mid_low,0,0.3,Q3
+35-2014,"Cooks, Restaurant",35,Food Preparation & Serving,1452130,36830.0,4.566201718854913,-0.7418264,mid_low,0,0.96,Q2
+35-2015,"Cooks, Short Order",35,Food Preparation & Serving,150420,35620.0,4.551693915127225,-0.5933817,mid_low,0,0.94,Q1_low
+35-2019,"Cooks, All Other",35,Food Preparation & Serving,23590,36210.0,4.558828524817011,,NA,0,,Q1_low
+35-2021,Food Preparation Workers,35,Food Preparation & Serving,888770,34220.0,4.534280005205082,-1.226416,low,0,0.87,Q1_low
+35-3011,Bartenders,35,Food Preparation & Serving,745610,33530.0,4.52543355342882,-0.6159883,mid_low,0,0.77,Q1_low
+35-3023,Fast Food and Counter Workers,35,Food Preparation & Serving,3780930,30480.0,4.484014962667563,-0.5078111,mid_low,0,0.94,Q1_low
+35-3031,Waiters and Waitresses,35,Food Preparation & Serving,2302690,33760.0,4.528402437953617,-0.9481003,mid_low,0,0.94,Q1_low
+35-3041,"Food Servers, Nonrestaurant",35,Food Preparation & Serving,271780,34460.0,4.53731527311201,-0.7270206,mid_low,0,0.86,Q1_low
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,35,Food Preparation & Serving,522010,32670.0,4.514149134475438,-1.927078,low,0,0.91,Q1_low
+35-9021,Dishwashers,35,Food Preparation & Serving,471670,33670.0,4.527243116388089,-1.738612,low,0,0.77,Q1_low
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",35,Food Preparation & Serving,427150,30380.0,4.482587769526767,-0.0565477,mid_low,0,0.97,Q1_low
+35-9099,"Food Preparation and Serving Related Workers, All Other",35,Food Preparation & Serving,89580,34830.0,4.541953474458237,,NA,0,,Q1_low
+37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,37,Building Grounds Cleaning,174660,47520.0,4.676876431973137,-0.5854128,mid_low,0,0.94,Q3
+37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",37,Building Grounds Cleaning,124130,56170.0,4.749504423876142,-0.5548871,mid_low,0,0.57,Q3
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",37,Building Grounds Cleaning,2199900,35930.0,4.5554572172046495,-1.436201,low,0,0.66,Q1_low
+37-2012,Maids and Housekeeping Cleaners,37,Building Grounds Cleaning,854910,34660.0,4.539828558377899,-1.480657,low,0,0.69,Q1_low
+37-2019,"Building Cleaning Workers, All Other",37,Building Grounds Cleaning,16370,42360.0,4.6269559514354475,,NA,0,,Q2
+37-2021,Pest Control Workers,37,Building Grounds Cleaning,96110,44730.0,4.650598898172657,-0.7255374,mid_low,0,0.66,Q3
+37-3011,Landscaping and Groundskeeping Workers,37,Building Grounds Cleaning,943430,38090.0,4.580810972660946,-1.824293,low,0,0.95,Q2
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",37,Building Grounds Cleaning,25200,45200.0,4.6551384348113825,-0.8847935,mid_low,0,0.97,Q3
+37-3013,Tree Trimmers and Pruners,37,Building Grounds Cleaning,47870,50430.0,4.7026889681591335,-1.727035,low,0,0.77,Q3
+37-3019,"Grounds Maintenance Workers, All Other",37,Building Grounds Cleaning,13580,43410.0,4.6375897858387,,NA,0,,Q2
+39-1013,First-Line Supervisors of Gambling Services Workers,39,Personal Care & Service,25530,61590.0,4.789510204090254,0.4955934,mid_high,0,0.41,Q4
+39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",39,Personal Care & Service,92830,46900.0,4.671172842715083,0.4303075,mid_high,0,0.076,Q3
+39-1022,First-Line Supervisors of Personal Service Workers,39,Personal Care & Service,107060,47080.0,4.672836454171397,0.4303075,mid_high,0,0.076,Q3
+39-2011,Animal Trainers,39,Personal Care & Service,20110,38750.0,4.588271706842329,-0.9167759,mid_low,0,0.1,Q2
+39-2021,Animal Caretakers,39,Personal Care & Service,277300,33470.0,4.524655712357777,-0.8890408,mid_low,0,0.82,Q1_low
+39-3011,Gambling Dealers,39,Personal Care & Service,82980,33280.0,4.522183317618686,0.0605832,mid_high,0,0.96,Q1_low
+39-3012,Gambling and Sports Book Writers and Runners,39,Personal Care & Service,7600,30460.0,4.483729899000024,0.4652752,mid_high,0,0.91,Q1_low
+39-3019,"Gambling Service Workers, All Other",39,Personal Care & Service,14920,34530.0,4.538196578349455,,NA,0,,Q1_low
+39-3021,Motion Picture Projectionists,39,Personal Care & Service,1950,38180.0,4.581835924057648,-0.3786598,mid_low,0,0.97,Q2
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers",39,Personal Care & Service,119210,31150.0,4.493458050995188,-0.2420959,mid_low,0,0.96,Q1_low
+39-3091,Amusement and Recreation Attendants,39,Personal Care & Service,371590,30490.0,4.484157424365381,-0.5246153,mid_low,0,0.72,Q1_low
+39-3092,Costume Attendants,39,Personal Care & Service,6290,54810.0,4.7388598020722,-0.4533608,mid_low,0,0.61,Q3
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",39,Personal Care & Service,14960,34800.0,4.541579243946581,-0.3454376,mid_low,0,0.43,Q1_low
+39-3099,"Entertainment Attendants and Related Workers, All Other",39,Personal Care & Service,8060,34550.0,4.538448051710217,,NA,0,,Q1_low
+39-4011,Embalmers,39,Personal Care & Service,3420,56280.0,4.750354088762708,-0.7311451,mid_low,0,0.54,Q3
+39-4012,Crematory Operators,39,Personal Care & Service,2950,42880.0,4.6322547766847135,,NA,0,,Q2
+39-4021,Funeral Attendants,39,Personal Care & Service,30560,34610.0,4.5392015992941275,-0.5445412,mid_low,0,0.37,Q1_low
+39-4031,"Morticians, Undertakers, and Funeral Arrangers",39,Personal Care & Service,25700,49800.0,4.697229342759718,-0.1903759,mid_low,0,,Q3
+39-5011,Barbers,39,Personal Care & Service,18100,38960.0,4.590618948206578,-0.7294621,mid_low,0,0.8,Q2
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists",39,Personal Care & Service,295460,35250.0,4.547159121327417,-0.6824517,mid_low,0,0.11,Q1_low
+39-5091,"Makeup Artists, Theatrical and Performance",39,Personal Care & Service,3320,50280.0,4.70139526901392,-0.4596138,mid_low,0,0.01,Q3
+39-5092,Manicurists and Pedicurists,39,Personal Care & Service,147820,34660.0,4.539828558377899,0.0335124,mid_high,0,0.95,Q1_low
+39-5093,Shampooers,39,Personal Care & Service,8890,31470.0,4.497896742913221,-0.905371,mid_low,0,0.79,Q1_low
+39-5094,Skincare Specialists,39,Personal Care & Service,70240,41560.0,4.61867553888514,-0.2628396,mid_low,0,0.29,Q2
+39-6011,Baggage Porters and Bellhops,39,Personal Care & Service,31220,36020.0,4.556543708483514,-1.272015,low,0,0.83,Q1_low
+39-6012,Concierges,39,Personal Care & Service,44200,37320.0,4.571941635074462,0.855832,mid_high,0,0.21,Q2
+39-7010,Tour and Travel Guides,39,Personal Care & Service,49010,36660.0,4.564192460626198,0.4827394499999999,mid_high,0,0.4835,Q2
+39-9011,Childcare Workers,39,Personal Care & Service,520180,32050.0,4.505828033854836,-0.3834794,mid_low,0,0.084,Q1_low
+39-9031,Exercise Trainers and Group Fitness Instructors,39,Personal Care & Service,303620,46180.0,4.664453928581158,-2.111948,low,0,0.085,Q3
+39-9032,Recreation Workers,39,Personal Care & Service,309640,35380.0,4.548757828573704,-0.2441154,mid_low,0,0.0061,Q1_low
+39-9041,Residential Advisors,39,Personal Care & Service,82810,39180.0,4.593064431658718,0.4746119,mid_high,0,0.064,Q2
+39-9099,"Personal Care and Service Workers, All Other",39,Personal Care & Service,62390,37900.0,4.578639209968072,,NA,0,,Q2
+41-1011,First-Line Supervisors of Retail Sales Workers,41,Sales,1113160,47320.0,4.675044735955892,0.0191826,mid_high,0,0.28,Q3
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,41,Sales,219010,84130.0,4.92495088891561,1.316195,high,1,0.075,Q5_high
+41-2011,Cashiers,41,Sales,3148030,31190.0,4.494015374757144,-0.2480887,mid_low,0,0.97,Q1_low
+41-2012,Gambling Change Persons and Booth Cashiers,41,Sales,21930,34810.0,4.5417040232842885,-0.0500926,mid_low,0,0.83,Q1_low
+41-2021,Counter and Rental Clerks,41,Sales,398620,38540.0,4.585911710319434,0.0784367,mid_high,0,0.97,Q2
+41-2022,Parts Salespersons,41,Sales,265060,37440.0,4.5733358400660675,-0.1184909,mid_low,0,0.98,Q2
+41-2031,Retail Salespersons,41,Sales,3800250,34580.0,4.538824988937904,0.0873069,mid_high,0,0.92,Q1_low
+41-3011,Advertising Sales Agents,41,Sales,97470,61460.0,4.788592555920359,1.162588,high,1,0.54,Q4
+41-3021,Insurance Sales Agents,41,Sales,469480,60370.0,4.780821175853473,1.341258,high,1,0.92,Q4
+41-3031,"Securities, Commodities, and Financial Services Sales Agents",41,Sales,472300,78140.0,4.892873406888766,1.256298,high,1,0.016,Q4
+41-3041,Travel Agents,41,Sales,59150,48450.0,4.685293781386784,1.133598,high,1,0.099,Q3
+41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",41,Sales,1189330,66260.0,4.821251431545941,1.302674,high,1,,Q4
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",41,Sales,293930,100070.0,5.000303899784813,0.8911985,mid_high,0,0.25,Q5_high
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",41,Sales,1266860,66780.0,4.824646414718352,0.8224681,mid_high,0,0.85,Q4
+41-9011,Demonstrators and Product Promoters,41,Sales,64770,37960.0,4.579326203755255,0.1235652,mid_high,0,0.51,Q2
+41-9012,Models,41,Sales,5350,89990.0,4.954194251815863,-1.122021,low,0,0.98,Q5_high
+41-9021,Real Estate Brokers,41,Sales,49590,72280.0,4.859018143888894,1.149681,high,1,0.97,Q4
+41-9022,Real Estate Sales Agents,41,Sales,190600,56320.0,4.750662646134056,0.8649445,mid_high,0,0.86,Q3
+41-9031,Sales Engineers,41,Sales,56690,121520.0,5.08464776085473,1.145416,high,1,0.0041,Q5_high
+41-9041,Telemarketers,41,Sales,66430,34410.0,4.53668467262093,1.118129,high,1,0.99,Q1_low
+41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",41,Sales,4590,34530.0,4.538196578349455,1.107101,high,1,0.94,Q1_low
+41-9099,"Sales and Related Workers, All Other",41,Sales,99070,46370.0,4.666237095895805,,NA,0,,Q3
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,43,Office & Administrative,1495580,66140.0,4.820464190577684,1.038688,high,1,0.014,Q4
+43-2011,"Switchboard Operators, Including Answering Service",43,Office & Administrative,35730,38370.0,4.583991799198317,0.9832644,mid_high,0,0.96,Q2
+43-2021,Telephone Operators,43,Office & Administrative,3950,39130.0,4.59250984790068,1.019712,high,1,0.97,Q2
+43-2099,"Communications Equipment Operators, All Other",43,Office & Administrative,1390,49910.0,4.698187569866122,0.926126,mid_high,0,0.98,Q3
+43-3011,Bill and Account Collectors,43,Office & Administrative,165020,46040.0,4.663135314957755,1.271991,high,1,0.95,Q3
+43-3021,Billing and Posting Clerks,43,Office & Administrative,417500,47170.0,4.6736658762457015,1.333455,high,1,0.96,Q3
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",43,Office & Administrative,1455770,49210.0,4.692053365034081,1.039749,high,1,0.98,Q3
+43-3041,Gambling Cage Workers,43,Office & Administrative,13490,36990.0,4.5680843313153945,0.4026518,mid_high,0,0.39,Q2
+43-3051,Payroll and Timekeeping Clerks,43,Office & Administrative,156950,55290.0,4.742646589938737,1.257632,high,1,0.97,Q3
+43-3061,Procurement Clerks,43,Office & Administrative,59900,48510.0,4.6858312746260635,1.487838,high,1,0.98,Q3
+43-3071,Tellers,43,Office & Administrative,339340,39340.0,4.594834355583318,0.4727723,mid_high,0,0.98,Q2
+43-3099,"Financial Clerks, All Other",43,Office & Administrative,37030,52150.0,4.71725431276255,,NA,0,,Q3
+43-4011,Brokerage Clerks,43,Office & Administrative,40090,62940.0,4.798926738577202,1.144877,high,1,0.98,Q4
+43-4021,Correspondence Clerks,43,Office & Administrative,6260,46740.0,4.669688708056208,1.149758,high,1,0.86,Q3
+43-4031,"Court, Municipal, and License Clerks",43,Office & Administrative,170010,47700.0,4.678518379040114,1.166267,high,1,0.46,Q3
+43-4041,"Credit Authorizers, Checkers, and Clerks",43,Office & Administrative,11960,49130.0,4.691346764134821,1.440296,high,1,0.97,Q3
+43-4051,Customer Service Representatives,43,Office & Administrative,2725930,42830.0,4.63174807439657,0.9562519,mid_high,0,0.55,Q2
+43-4061,"Eligibility Interviewers, Government Programs",43,Office & Administrative,156260,51500.0,4.711807229041191,1.226286,high,1,0.7,Q3
+43-4071,File Clerks,43,Office & Administrative,78980,41270.0,4.615634468877416,0.2839743,mid_high,0,0.97,Q2
+43-4081,"Hotel, Motel, and Resort Desk Clerks",43,Office & Administrative,261430,34270.0,4.534914104429867,0.6063127,mid_high,0,0.94,Q1_low
+43-4111,"Interviewers, Except Eligibility and Loan",43,Office & Administrative,157310,43830.0,4.641771470653959,1.297031,high,1,0.94,Q2
+43-4121,"Library Assistants, Clerical",43,Office & Administrative,80070,36010.0,4.556423121371285,0.2038919,mid_high,0,0.95,Q1_low
+43-4131,Loan Interviewers and Clerks,43,Office & Administrative,173100,48950.0,4.6897526961391565,1.364395,high,1,0.92,Q3
+43-4141,New Accounts Clerks,43,Office & Administrative,38030,46610.0,4.668479102932586,1.174998,high,1,0.99,Q3
+43-4151,Order Clerks,43,Office & Administrative,83420,44660.0,4.649918718735419,0.8388861,mid_high,0,0.98,Q3
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",43,Office & Administrative,92580,49440.0,4.69407846208076,1.353098,high,1,0.9,Q3
+43-4171,Receptionists and Information Clerks,43,Office & Administrative,964530,37230.0,4.570893036218393,1.013186,high,1,0.96,Q2
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,43,Office & Administrative,127440,41460.0,4.617629297757842,0.227312,mid_high,0,0.61,Q2
+43-4199,"Information and Record Clerks, All Other",43,Office & Administrative,143910,48360.0,4.684486292188734,,NA,0,,Q3
+43-5011,Cargo and Freight Agents,43,Office & Administrative,97800,49900.0,4.69810054562339,1.405415,high,1,0.99,Q3
+43-5021,Couriers and Messengers,43,Office & Administrative,71920,38340.0,4.583652108542044,-0.9591126,mid_low,0,0.94,Q2
+43-5031,Public Safety Telecommunicators,43,Office & Administrative,101140,50730.0,4.705264862317404,0.9074452,mid_high,0,0.49,Q3
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance",43,Office & Administrative,211000,48880.0,4.689131197234498,1.234523,high,1,0.96,Q3
+43-5041,"Meter Readers, Utilities",43,Office & Administrative,19620,49180.0,4.691788524402698,-0.9723772,mid_low,0,0.85,Q3
+43-5051,Postal Service Clerks,43,Office & Administrative,78060,61630.0,4.789792167730675,-0.5186997,mid_low,0,0.95,Q4
+43-5052,Postal Service Mail Carriers,43,Office & Administrative,336040,57490.0,4.759592308645975,-1.064715,low,0,0.68,Q3
+43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",43,Office & Administrative,111930,56530.0,4.752278985460118,-1.185001,low,0,0.79,Q3
+43-5061,"Production, Planning, and Expediting Clerks",43,Office & Administrative,385000,57770.0,4.761702367541413,0.6999103,mid_high,0,0.88,Q3
+43-5071,"Shipping, Receiving, and Inventory Clerks",43,Office & Administrative,857630,43190.0,4.635383204047499,-0.7463213,mid_low,0,0.98,Q2
+43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",43,Office & Administrative,49720,45650.0,4.659440781870318,-0.1860789,mid_low,0,0.95,Q3
+43-6011,Executive Secretaries and Executive Administrative Assistants,43,Office & Administrative,472770,74260.0,4.87075494489014,1.079643,high,1,0.86,Q4
+43-6012,Legal Secretaries and Administrative Assistants,43,Office & Administrative,154540,54140.0,4.733518251434488,1.014541,high,1,0.98,Q3
+43-6013,Medical Secretaries and Administrative Assistants,43,Office & Administrative,830760,44640.0,4.649724185929522,1.217982,high,1,0.81,Q3
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",43,Office & Administrative,1737820,46290.0,4.665487180782811,1.099056,high,1,0.96,Q3
+43-9021,Data Entry Keyers,43,Office & Administrative,135280,39850.0,4.600428325732131,0.3108081,mid_high,0,0.99,Q2
+43-9022,Word Processors and Typists,43,Office & Administrative,36030,47850.0,4.679881942112862,0.6219606,mid_high,0,0.81,Q3
+43-9031,Desktop Publishers,43,Office & Administrative,4000,53620.0,4.729326809646861,0.3437743,mid_high,0,0.16,Q3
+43-9041,Insurance Claims and Policy Processing Clerks,43,Office & Administrative,229070,48450.0,4.685293781386784,1.240201,high,1,0.98,Q3
+43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",43,Office & Administrative,62730,38150.0,4.5814945422908995,-0.8184676,mid_low,0,0.94,Q2
+43-9061,"Office Clerks, General",43,Office & Administrative,2510550,43630.0,4.63978521298682,0.9888986,mid_high,0,0.96,Q2
+43-9071,"Office Machine Operators, Except Computer",43,Office & Administrative,24740,39020.0,4.591287265058499,-0.5171404,mid_low,0,0.92,Q2
+43-9081,Proofreaders and Copy Markers,43,Office & Administrative,5160,49210.0,4.692053365034081,1.288375,high,1,0.84,Q3
+43-9111,Statistical Assistants,43,Office & Administrative,5900,51440.0,4.711300959916166,1.389965,high,1,0.66,Q3
+43-9199,"Office and Administrative Support Workers, All Other",43,Office & Administrative,195890,46040.0,4.663135314957755,,NA,0,,Q3
+45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",45,"Farming, Fishing, Forestry",29530,59330.0,4.773274348337454,-0.4791843,mid_low,0,0.57,Q3
+45-2011,Agricultural Inspectors,45,"Farming, Fishing, Forestry",12090,50990.0,4.707485011967473,0.1704867,mid_high,0,0.94,Q3
+45-2021,Animal Breeders,45,"Farming, Fishing, Forestry",1730,52000.0,4.7160033436347994,-1.044292,low,0,0.95,Q3
+45-2041,"Graders and Sorters, Agricultural Products",45,"Farming, Fishing, Forestry",26870,35430.0,4.549371152333177,-1.370968,low,0,0.41,Q1_low
+45-2091,Agricultural Equipment Operators,45,"Farming, Fishing, Forestry",30940,42580.0,4.629205657102304,-1.145156,low,0,,Q2
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",45,"Farming, Fishing, Forestry",261690,35690.0,4.552546547955661,-1.601349,low,0,,Q1_low
+45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",45,"Farming, Fishing, Forestry",35420,36150.0,4.55810830163055,-1.108432,low,0,,Q1_low
+45-2099,"Agricultural Workers, All Other",45,"Farming, Fishing, Forestry",4980,40390.0,4.606273853169988,,NA,0,,Q2
+45-4011,Forest and Conservation Workers,45,"Farming, Fishing, Forestry",5630,43680.0,4.640282629696681,-1.064205,low,0,0.87,Q2
+45-4021,Fallers,45,"Farming, Fishing, Forestry",4110,53900.0,4.731588765186738,-1.795407,low,0,0.76,Q3
+45-4022,Logging Equipment Operators,45,"Farming, Fishing, Forestry",22520,49210.0,4.692053365034081,-1.003702,low,0,0.79,Q3
+45-4023,Log Graders and Scalers,45,"Farming, Fishing, Forestry",3310,46710.0,4.669409867287783,-0.4768305,mid_low,0,0.97,Q3
+45-4029,"Logging Workers, All Other",45,"Farming, Fishing, Forestry",2160,52000.0,4.7160033436347994,,NA,0,,Q3
+47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,47,Construction & Extraction,806080,78690.0,4.895919545310016,-0.3054048,mid_low,0,0.17,Q4
+47-2011,Boilermakers,47,Construction & Extraction,10170,73340.0,4.865340905624584,-1.097532,low,0,0.68,Q4
+47-2021,Brickmasons and Blockmasons,47,Construction & Extraction,53520,60800.0,4.783903579272735,-1.75434,low,0,0.82,Q4
+47-2022,Stonemasons,47,Construction & Extraction,8750,51990.0,4.715919817433579,-1.714759,low,0,0.89,Q3
+47-2031,Carpenters,47,Construction & Extraction,697740,59310.0,4.773127924033335,-1.323631,low,0,0.72,Q3
+47-2041,Carpet Installers,47,Construction & Extraction,14980,49850.0,4.697665162647675,-1.564577,low,0,0.87,Q3
+47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",47,Construction & Extraction,24850,54340.0,4.7351196340818715,-1.301024,low,0,0.79,Q3
+47-2043,Floor Sanders and Finishers,47,Construction & Extraction,4140,49150.0,4.691523522168154,-1.748722,low,0,0.87,Q3
+47-2044,Tile and Stone Setters,47,Construction & Extraction,38740,52240.0,4.718003168267018,-1.22543,low,0,0.75,Q3
+47-2051,Cement Masons and Concrete Finishers,47,Construction & Extraction,205230,54660.0,4.737669627356642,-1.777407,low,0,0.94,Q3
+47-2053,Terrazzo Workers and Finishers,47,Construction & Extraction,1450,57260.0,4.75785134368558,-1.776065,low,0,0.88,Q3
+47-2061,Construction Laborers,47,Construction & Extraction,1057660,46730.0,4.669595781024313,-1.622988,low,0,0.88,Q3
+47-2071,"Paving, Surfacing, and Tamping Equipment Operators",47,Construction & Extraction,45680,51650.0,4.7130703258556395,-1.184739,low,0,0.83,Q3
+47-2072,Pile Driver Operators,47,Construction & Extraction,3040,70510.0,4.848250714677042,-1.220009,low,0,0.82,Q4
+47-2073,Operating Engineers and Other Construction Equipment Operators,47,Construction & Extraction,469270,58710.0,4.7687120803776635,-0.8815078,mid_low,0,0.95,Q3
+47-2081,Drywall and Ceiling Tile Installers,47,Construction & Extraction,82900,58140.0,4.7644750274344085,-1.647971,low,0,0.79,Q3
+47-2082,Tapers,47,Construction & Extraction,12500,64700.0,4.810904280668701,-1.540774,low,0,0.62,Q4
+47-2111,Electricians,47,Construction & Extraction,742580,62350.0,4.7948364578145615,-0.7796905,mid_low,0,0.15,Q4
+47-2121,Glaziers,47,Construction & Extraction,57000,55440.0,4.74382322160375,-1.388901,low,0,0.73,Q3
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall",47,Construction & Extraction,38610,48680.0,4.687350569558028,-1.618772,low,0,0.83,Q3
+47-2132,"Insulation Workers, Mechanical",47,Construction & Extraction,25640,57250.0,4.757775491011926,-1.268615,low,0,0.64,Q3
+47-2141,"Painters, Construction and Maintenance",47,Construction & Extraction,224180,48660.0,4.6871721045948,-1.58799,low,0,0.75,Q3
+47-2142,Paperhangers,47,Construction & Extraction,1520,48260.0,4.683587317572767,-1.72753,low,0,0.87,Q3
+47-2151,Pipelayers,47,Construction & Extraction,33580,48710.0,4.68761812957177,-1.225611,low,0,0.62,Q3
+47-2152,"Plumbers, Pipefitters, and Steamfitters",47,Construction & Extraction,455940,62970.0,4.799133693302063,-1.121219,low,0,0.35,Q4
+47-2161,Plasterers and Stucco Masons,47,Construction & Extraction,20880,56020.0,4.7483431044875495,-1.755588,low,0,0.84,Q3
+47-2171,Reinforcing Iron and Rebar Workers,47,Construction & Extraction,14140,59280.0,4.772908194971272,-1.970997,low,0,0.9,Q3
+47-2181,Roofers,47,Construction & Extraction,136740,50970.0,4.707314633588708,-1.752941,low,0,0.9,Q3
+47-2211,Sheet Metal Workers,47,Construction & Extraction,117470,60850.0,4.784260582566084,-1.174972,low,0,0.82,Q4
+47-2221,Structural Iron and Steel Workers,47,Construction & Extraction,64720,62700.0,4.797267540830717,-1.780065,low,0,0.83,Q4
+47-2231,Solar Photovoltaic Installers,47,Construction & Extraction,28280,51860.0,4.714832512433333,-0.9441692,mid_low,0,,Q3
+47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",47,Construction & Extraction,15660,46480.0,4.667266119382274,-1.94229,low,0,0.83,Q3
+47-3012,Helpers--Carpenters,47,Construction & Extraction,24610,41600.0,4.619093330626742,-1.425282,low,0,0.92,Q2
+47-3013,Helpers--Electricians,47,Construction & Extraction,64440,39890.0,4.600864036309839,-1.506896,low,0,0.74,Q2
+47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",47,Construction & Extraction,7220,38140.0,4.581380688709987,-2.04484,low,0,0.94,Q2
+47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",47,Construction & Extraction,43640,39270.0,4.594060901270418,-1.678876,low,0,0.57,Q2
+47-3016,Helpers--Roofers,47,Construction & Extraction,5170,40590.0,4.608419051317285,-1.89822,low,0,0.72,Q2
+47-3019,"Helpers, Construction Trades, All Other",47,Construction & Extraction,25510,40760.0,4.610234175334389,,NA,0,,Q2
+47-4011,Construction and Building Inspectors,47,Construction & Extraction,137210,72120.0,4.858055718050364,0.2860245,mid_high,0,0.63,Q4
+47-4021,Elevator and Escalator Installers and Repairers,47,Construction & Extraction,23340,106580.0,5.027675715904893,-0.8604742,mid_low,0,0.39,Q5_high
+47-4031,Fence Erectors,47,Construction & Extraction,22640,46940.0,4.671543085262574,-1.902113,low,0,0.92,Q3
+47-4041,Hazardous Materials Removal Workers,47,Construction & Extraction,50570,48490.0,4.685652184115525,-0.6887439,mid_low,0,0.53,Q3
+47-4051,Highway Maintenance Workers,47,Construction & Extraction,151750,49070.0,4.690816057980915,-1.27909,low,0,0.87,Q3
+47-4061,Rail-Track Laying and Maintenance Equipment Operators,47,Construction & Extraction,16480,67370.0,4.828466547352678,-1.39906,low,0,0.89,Q4
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,47,Construction & Extraction,29050,49140.0,4.691435152144062,-1.210591,low,0,0.83,Q3
+47-4090,Miscellaneous Construction and Related Workers,47,Construction & Extraction,33530,48120.0,4.682325618667807,-0.92778715,mid_low,0,0.83,Q3
+47-5011,"Derrick Operators, Oil and Gas",47,Construction & Extraction,11040,62740.0,4.797544514361726,-1.415002,low,0,0.8,Q4
+47-5012,"Rotary Drill Operators, Oil and Gas",47,Construction & Extraction,13090,65010.0,4.81298016603948,-0.7737326,mid_low,0,0.53,Q4
+47-5013,"Service Unit Operators, Oil and Gas",47,Construction & Extraction,44120,57980.0,4.763278211018979,-0.971916,mid_low,0,0.93,Q3
+47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining",47,Construction & Extraction,34210,52550.0,4.720572720364261,-1.144356,low,0,0.94,Q3
+47-5023,"Earth Drillers, Except Oil and Gas",47,Construction & Extraction,17410,59600.0,4.7752462597402365,-0.7018391,mid_low,0,0.85,Q3
+47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",47,Construction & Extraction,5680,59110.0,4.771660959348887,-0.73743305,mid_low,0,0.665,Q3
+47-5041,Continuous Mining Machine Operators,47,Construction & Extraction,14340,63380.0,4.801952234854282,-1.165492,low,0,0.54,Q4
+47-5043,"Roof Bolters, Mining",47,Construction & Extraction,2230,76640.0,4.884455496070488,-1.618518,low,0,0.49,Q4
+47-5044,"Loading and Moving Machine Operators, Underground Mining",47,Construction & Extraction,6130,68860.0,4.837967018368655,-1.307343,low,0,0.435,Q4
+47-5049,"Underground Mining Machine Operators, All Other",47,Construction & Extraction,3480,67220.0,4.827498508133458,-1.200425,low,0,0.59,Q4
+47-5051,"Rock Splitters, Quarry",47,Construction & Extraction,3080,47460.0,4.67632773388132,-1.763494,low,0,0.96,Q3
+47-5071,"Roustabouts, Oil and Gas",47,Construction & Extraction,45330,47510.0,4.676785030419206,-1.518977,low,0,0.68,Q3
+47-5081,Helpers--Extraction Workers,47,Construction & Extraction,6720,48400.0,4.684845361644412,-1.543154,low,0,0.37,Q3
+47-5099,"Extraction Workers, All Other",47,Construction & Extraction,6070,50110.0,4.699924402742477,,NA,0,,Q3
+49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",49,"Installation, Maintenance & Repair",600680,78300.0,4.893761762057943,-0.0205169,mid_low,0,0.003,Q4
+49-2011,"Computer, Automated Teller, and Office Machine Repairers",49,"Installation, Maintenance & Repair",73010,46860.0,4.670802284260944,-0.3458247,mid_low,0,0.74,Q3
+49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",49,"Installation, Maintenance & Repair",11400,64190.0,4.807467375684278,-0.6335382,mid_low,0,0.93,Q4
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",49,"Installation, Maintenance & Repair",153890,62630.0,4.796782411701308,-0.853048,mid_low,0,0.36,Q4
+49-2091,Avionics Technicians,49,"Installation, Maintenance & Repair",20900,81390.0,4.910571048481258,-0.1728535,mid_low,0,0.7,Q5_high
+49-2092,"Electric Motor, Power Tool, and Related Repairers",49,"Installation, Maintenance & Repair",16570,53990.0,4.732313327471243,-0.8106341,mid_low,0,0.76,Q3
+49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",49,"Installation, Maintenance & Repair",7310,82730.0,4.917663024327375,-0.8303875,mid_low,0,0.91,Q5_high
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",49,"Installation, Maintenance & Repair",59990,71300.0,4.853089529851865,-0.4632031,mid_low,0,0.41,Q4
+49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",49,"Installation, Maintenance & Repair",23040,100940.0,5.004063300397667,-0.5522636,mid_low,0,0.38,Q5_high
+49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",49,"Installation, Maintenance & Repair",10140,47940.0,4.680698029697635,-0.7915968,mid_low,0,0.61,Q3
+49-2097,Audiovisual Equipment Installers and Repairers,49,"Installation, Maintenance & Repair",22170,50620.0,4.704322140822235,-0.571284,mid_low,0,0.65,Q3
+49-2098,Security and Fire Alarm Systems Installers,49,"Installation, Maintenance & Repair",81510,59300.0,4.773054693364263,-0.6926484,mid_low,0,0.82,Q3
+49-3011,Aircraft Mechanics and Service Technicians,49,"Installation, Maintenance & Repair",136390,78680.0,4.895864351247299,-0.6551197,mid_low,0,0.71,Q4
+49-3021,Automotive Body and Related Repairers,49,"Installation, Maintenance & Repair",155220,51680.0,4.713322504987028,-1.180589,low,0,0.91,Q3
+49-3022,Automotive Glass Installers and Repairers,49,"Installation, Maintenance & Repair",18940,47260.0,4.67449371729635,-1.202285,low,0,0.55,Q3
+49-3023,Automotive Service Technicians and Mechanics,49,"Installation, Maintenance & Repair",688840,49670.0,4.696094159995224,-0.9547055,mid_low,0,0.59,Q3
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,49,"Installation, Maintenance & Repair",287230,60640.0,4.782759192623997,-1.010472,low,0,0.73,Q4
+49-3041,Farm Equipment Mechanics and Service Technicians,49,"Installation, Maintenance & Repair",36880,52080.0,4.7166709755601355,-1.20703,low,0,0.75,Q3
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",49,"Installation, Maintenance & Repair",180270,63980.0,4.806044235748089,-1.169815,low,0,0.4,Q4
+49-3043,Rail Car Repairers,49,"Installation, Maintenance & Repair",18300,65680.0,4.8174331441113845,-1.448102,low,0,0.88,Q4
+49-3051,Motorboat Mechanics and Service Technicians,49,"Installation, Maintenance & Repair",24250,54950.0,4.73996769675951,-0.8863602,mid_low,0,0.66,Q3
+49-3052,Motorcycle Mechanics,49,"Installation, Maintenance & Repair",14010,47200.0,4.6739419986340875,-0.763721,mid_low,0,0.79,Q3
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,49,"Installation, Maintenance & Repair",34240,46560.0,4.668012971641832,-0.8941408,mid_low,0,0.93,Q3
+49-3091,Bicycle Repairers,49,"Installation, Maintenance & Repair",12590,40360.0,4.605951157564873,-0.9226068,mid_low,0,0.94,Q2
+49-3092,Recreational Vehicle Service Technicians,49,"Installation, Maintenance & Repair",18710,50540.0,4.703635237583896,-0.9244052,mid_low,0,0.59,Q3
+49-3093,Tire Repairers and Changers,49,"Installation, Maintenance & Repair",106620,37120.0,4.569607967546824,-1.550724,low,0,0.7,Q2
+49-9011,Mechanical Door Repairers,49,"Installation, Maintenance & Repair",27970,51050.0,4.707995746422929,-1.383152,low,0,0.91,Q3
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",49,"Installation, Maintenance & Repair",46920,74690.0,4.873262459438727,-0.7606913,mid_low,0,0.63,Q4
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",49,"Installation, Maintenance & Repair",396870,59810.0,4.776773802412107,-0.8491117,mid_low,0,0.65,Q4
+49-9031,Home Appliance Repairers,49,"Installation, Maintenance & Repair",31940,49410.0,4.693814853889417,-0.9703799,mid_low,0,0.72,Q3
+49-9041,Industrial Machinery Mechanics,49,"Installation, Maintenance & Repair",421940,63760.0,4.804548308388056,-1.133177,low,0,0.67,Q4
+49-9043,"Maintenance Workers, Machinery",49,"Installation, Maintenance & Repair",56540,60500.0,4.781755374652469,-0.9735492,mid_low,0,0.86,Q4
+49-9044,Millwrights,49,"Installation, Maintenance & Repair",40660,65170.0,4.8140477209956,-1.266085,low,0,0.59,Q4
+49-9045,"Refractory Materials Repairers, Except Brickmasons",49,"Installation, Maintenance & Repair",1100,58540.0,4.767452718097773,-1.237463,low,0,0.82,Q3
+49-9051,Electrical Power-Line Installers and Repairers,49,"Installation, Maintenance & Repair",123680,92560.0,4.966423345943693,-1.081398,low,0,0.097,Q5_high
+49-9052,Telecommunications Line Installers and Repairers,49,"Installation, Maintenance & Repair",98360,70500.0,4.848189116991398,-1.083883,low,0,0.49,Q4
+49-9061,Camera and Photographic Equipment Repairers,49,"Installation, Maintenance & Repair",2010,49300.0,4.69284691927723,0.0546422,mid_high,0,0.97,Q3
+49-9062,Medical Equipment Repairers,49,"Installation, Maintenance & Repair",60830,62630.0,4.796782411701308,-0.2768838,mid_low,0,0.27,Q4
+49-9063,Musical Instrument Repairers and Tuners,49,"Installation, Maintenance & Repair",5730,45320.0,4.65628990119136,-0.5306271,mid_low,0,0.91,Q3
+49-9064,Watch and Clock Repairers,49,"Installation, Maintenance & Repair",1300,60690.0,4.783117137490467,-0.2123996,mid_low,0,0.99,Q4
+49-9069,"Precision Instrument and Equipment Repairers, All Other",49,"Installation, Maintenance & Repair",9680,67080.0,4.826593053934048,,NA,0,,Q4
+49-9071,"Maintenance and Repair Workers, General",49,"Installation, Maintenance & Repair",1531700,48620.0,4.686814954507317,-1.014408,low,0,0.64,Q3
+49-9081,Wind Turbine Service Technicians,49,"Installation, Maintenance & Repair",11220,62580.0,4.796435558810175,-0.9709935,mid_low,0,,Q4
+49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",49,"Installation, Maintenance & Repair",28260,47350.0,4.675319983339293,-0.7233995,mid_low,0,0.94,Q3
+49-9092,Commercial Divers,49,"Installation, Maintenance & Repair",3430,61130.0,4.78625439578978,-1.102728,low,0,0.18,Q4
+49-9094,Locksmiths and Safe Repairers,49,"Installation, Maintenance & Repair",15550,50490.0,4.703205370695486,-0.8657498,mid_low,0,0.77,Q3
+49-9095,Manufactured Building and Mobile Home Installers,49,"Installation, Maintenance & Repair",2610,41080.0,4.61363043492524,-1.414062,low,0,0.18,Q2
+49-9096,Riggers,49,"Installation, Maintenance & Repair",24190,62060.0,4.792811771248147,-1.221519,low,0,0.89,Q4
+49-9097,Signal and Track Switch Repairers,49,"Installation, Maintenance & Repair",8210,83600.0,4.922206277439017,-0.858221,mid_low,0,0.9,Q5_high
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers",49,"Installation, Maintenance & Repair",97540,38860.0,4.589502796263764,-1.346555,low,0,0.79,Q2
+49-9099,"Installation, Maintenance, and Repair Workers, All Other",49,"Installation, Maintenance & Repair",183690,48640.0,4.686993566264679,-0.5900791,mid_low,0,0.96,Q3
+51-1011,First-Line Supervisors of Production and Operating Workers,51,Production,685140,71190.0,4.852418992937001,-0.0845282,mid_low,0,0.016,Q4
+51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",51,Production,32890,61680.0,4.7901443650429005,-0.8684706,mid_low,0,0.79,Q4
+51-2021,"Coil Winders, Tapers, and Finishers",51,Production,12170,47260.0,4.67449371729635,-0.8289722,mid_low,0,0.73,Q3
+51-2028,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",51,Production,261140,44040.0,4.643847310299714,-0.6505268333333333,mid_low,0,0.8833333333333333,Q2
+51-2031,Engine and Other Machine Assemblers,51,Production,38420,52540.0,4.720490068450052,-0.9561453,mid_low,0,0.82,Q3
+51-2041,Structural Metal Fabricators and Fitters,51,Production,53380,49900.0,4.69810054562339,-1.076307,low,0,0.41,Q3
+51-2051,Fiberglass Laminators and Fabricators,51,Production,18520,45760.0,4.660486015784968,-1.216496,low,0,0.93,Q3
+51-2061,Timing Device Assemblers and Adjusters,51,Production,230,40790.0,4.610553705317095,-0.2552991,mid_low,0,0.98,Q2
+51-2090,Miscellaneous Assemblers and Fabricators,51,Production,1457800,42210.0,4.625415352154408,-0.8305441,mid_low,0,0.97,Q2
+51-3011,Bakers,51,Production,231890,36650.0,4.564073978977147,-0.3852989,mid_low,0,0.89,Q2
+51-3021,Butchers and Meat Cutters,51,Production,140040,38960.0,4.590618948206578,-0.9709924,mid_low,0,0.93,Q2
+51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",51,Production,141090,37700.0,4.576341350205793,-1.10563,low,0,0.94,Q2
+51-3023,Slaughterers and Meat Packers,51,Production,67500,39790.0,4.599773939146388,-1.834668,low,0,0.6,Q2
+51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",51,Production,19500,42730.0,4.630732892817196,-0.758859,mid_low,0,0.91,Q2
+51-3092,Food Batchmakers,51,Production,171660,40790.0,4.610553705317095,-0.3791114,mid_low,0,0.7,Q2
+51-3093,Food Cooking Machine Operators and Tenders,51,Production,27660,40550.0,4.607990858547175,-0.5559894,mid_low,0,0.61,Q2
+51-3099,"Food Processing Workers, All Other",51,Production,57920,38420.0,4.584557360525674,,NA,0,,Q2
+51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,65700,46980.0,4.671913012441587,-1.234352,low,0,0.91,Q3
+51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,8760,49240.0,4.692318044259279,-0.8046677,mid_low,0,0.93,Q3
+51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,22350,48630.0,4.686904269568178,-1.08921,low,0,0.83,Q3
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,174430,45590.0,4.658869592201962,-1.036569,low,0,0.78,Q3
+51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,Production,5310,46630.0,4.668665415454492,-0.7598132,mid_low,0,0.94,Q3
+51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,Production,70110,45190.0,4.655042341331201,-0.9901662,mid_low,0,0.95,Q3
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,Production,18970,48620.0,4.686814954507317,-1.06734,low,0,0.84,Q3
+51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,13810,48310.0,4.68403703748652,-0.8703219,mid_low,0,0.98,Q3
+51-4041,Machinists,51,Production,298790,56150.0,4.749349760597476,-0.8675535,mid_low,0,0.65,Q3
+51-4051,Metal-Refining Furnace Operators and Tenders,51,Production,20330,55770.0,4.746400644491561,-1.167465,low,0,0.88,Q3
+51-4052,"Pourers and Casters, Metal",51,Production,5830,48940.0,4.689663965015771,-1.00914,low,0,0.87,Q3
+51-4061,"Model Makers, Metal and Plastic",51,Production,3230,62700.0,4.797267540830717,-0.7421977,mid_low,0,0.93,Q4
+51-4062,"Patternmakers, Metal and Plastic",51,Production,1570,54540.0,4.736715133605611,-0.6131331,mid_low,0,0.9,Q3
+51-4071,Foundry Mold and Coremakers,51,Production,12720,45700.0,4.65991620006985,-1.740349,low,0,0.67,Q3
+51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,154820,41230.0,4.615213334801359,-1.146139,low,0,0.95,Q2
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,Production,129850,46060.0,4.663323933628212,-0.74266,mid_low,0,0.91,Q3
+51-4111,Tool and Die Makers,51,Production,55130,63180.0,4.80057962156913,-0.5317897,mid_low,0,0.84,Q4
+51-4121,"Welders, Cutters, Solderers, and Brazers",51,Production,424040,51000.0,4.707570176097937,-1.197596,low,0,0.94,Q3
+51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",51,Production,36290,47060.0,4.672651922840003,-1.002411,low,0,0.61,Q3
+51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",51,Production,14590,47450.0,4.676236216763312,-1.092486,low,0,0.91,Q3
+51-4192,"Layout Workers, Metal and Plastic",51,Production,5610,61870.0,4.791480116020001,-0.7221353,mid_low,0,0.84,Q4
+51-4193,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,31510,41600.0,4.619093330626742,-0.8999876,mid_low,0,0.92,Q2
+51-4194,"Tool Grinders, Filers, and Sharpeners",51,Production,5730,48970.0,4.689930104018218,-0.8809238,mid_low,0,0.88,Q3
+51-4199,"Metal Workers and Plastic Workers, All Other",51,Production,20270,42750.0,4.630936119064192,,NA,0,,Q2
+51-5111,Prepress Technicians and Workers,51,Production,23070,47300.0,4.674861140737812,0.4107973,mid_high,0,0.97,Q3
+51-5112,Printing Press Operators,51,Production,145110,45160.0,4.65475393325293,-0.7093881,mid_low,0,0.83,Q3
+51-5113,Print Binding and Finishing Workers,51,Production,36470,39820.0,4.600101255691391,-0.9062089,mid_low,0,0.95,Q2
+51-6011,Laundry and Dry-Cleaning Workers,51,Production,195360,33800.0,4.528916700277655,-1.054399,low,0,0.71,Q1_low
+51-6021,"Pressers, Textile, Garment, and Related Materials",51,Production,26830,33880.0,4.529943401658669,-1.950063,low,0,0.81,Q1_low
+51-6031,Sewing Machine Operators,51,Production,109590,36000.0,4.556302500767287,-0.9639661,mid_low,0,0.89,Q1_low
+51-6041,Shoe and Leather Workers and Repairers,51,Production,7640,35950.0,4.555698894718901,-0.990912,mid_low,0,0.52,Q1_low
+51-6042,Shoe Machine Operators and Tenders,51,Production,3270,38160.0,4.581608366032057,-1.029855,low,0,0.97,Q2
+51-6051,"Sewers, Hand",51,Production,2240,33760.0,4.528402437953617,-0.5987218,mid_low,0,0.99,Q1_low
+51-6052,"Tailors, Dressmakers, and Custom Sewers",51,Production,16290,40860.0,4.611298362296429,-0.4305268,mid_low,0,0.84,Q2
+51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,51,Production,5820,37320.0,4.571941635074462,-0.8609312,mid_low,0,0.97,Q2
+51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",51,Production,8960,37940.0,4.579097326552644,-1.022949,low,0,0.95,Q2
+51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",51,Production,14530,38260.0,4.582744965691277,-1.241662,low,0,0.73,Q2
+51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",51,Production,20600,37660.0,4.575880315680646,-1.392929,low,0,0.96,Q2
+51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",51,Production,14900,44980.0,4.653019451099613,-0.8596925,mid_low,0,0.88,Q3
+51-6092,Fabric and Apparel Patternmakers,51,Production,2860,67670.0,4.830396176483469,-0.0831096,mid_low,0,0.0049,Q4
+51-6093,Upholsterers,51,Production,20990,46190.0,4.664547962246547,-1.313735,low,0,0.39,Q3
+51-6099,"Textile, Apparel, and Furnishings Workers, All Other",51,Production,14450,37010.0,4.568319085095112,,NA,0,,Q2
+51-7011,Cabinetmakers and Bench Carpenters,51,Production,79540,46020.0,4.662946614332625,-1.327489,low,0,0.92,Q3
+51-7021,Furniture Finishers,51,Production,14230,42530.0,4.628695382714024,-1.197727,low,0,0.87,Q2
+51-7031,"Model Makers, Wood",51,Production,360,51850.0,4.71474876072506,-0.7278869,mid_low,0,0.96,Q3
+51-7032,"Patternmakers, Wood",51,Production,180,52520.0,4.720324717417442,-1.057897,low,0,0.91,Q3
+51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",51,Production,43140,39950.0,4.60151678365001,-1.165031,low,0,0.86,Q2
+51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",51,Production,63350,40440.0,4.606811146918964,-1.130357,low,0,0.97,Q2
+51-7099,"Woodworkers, All Other",51,Production,6590,41220.0,4.615107987443194,,NA,0,,Q2
+51-8011,Nuclear Power Reactor Operators,51,Production,5720,122610.0,5.088525892431256,0.7705302,mid_high,0,0.95,Q5_high
+51-8012,Power Distributors and Dispatchers,51,Production,9180,107240.0,5.030356805310842,0.5012214,mid_high,0,0.64,Q5_high
+51-8013,Power Plant Operators,51,Production,30720,99670.0,4.998564458260942,-0.3482779,mid_low,0,0.85,Q5_high
+51-8021,Stationary Engineers and Boiler Operators,51,Production,30780,75190.0,4.876160084825628,-0.5032496,mid_low,0,0.89,Q4
+51-8031,Water and Wastewater Treatment Plant and System Operators,51,Production,126750,58260.0,4.765370480291648,-0.44501,mid_low,0,0.61,Q3
+51-8091,Chemical Plant and System Operators,51,Production,17840,73540.0,4.866523625532843,-0.3831282,mid_low,0,0.85,Q4
+51-8092,Gas Plant Operators,51,Production,15910,83400.0,4.921166050637739,-0.2982082,mid_low,0,0.78,Q5_high
+51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",51,Production,34860,97540.0,4.989182751255547,-0.370036,mid_low,0,0.71,Q5_high
+51-8099,"Plant and System Operators, All Other",51,Production,15950,61710.0,4.7903555464143865,-0.6702387,mid_low,0,0.86,Q4
+51-9011,Chemical Equipment Operators and Tenders,51,Production,127410,57090.0,4.756560043006683,-0.511521,mid_low,0,0.76,Q3
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",51,Production,54200,49500.0,4.694605198933568,-0.9379141,mid_low,0,0.88,Q3
+51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",51,Production,28550,46890.0,4.671080232738849,-1.043476,low,0,0.97,Q3
+51-9022,"Grinding and Polishing Workers, Hand",51,Production,11850,41690.0,4.6200318951262975,-1.146524,low,0,0.97,Q2
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",51,Production,100840,47680.0,4.67833624673218,-0.819664,mid_low,0,0.83,Q3
+51-9031,"Cutters and Trimmers, Hand",51,Production,7070,38800.0,4.588831725594207,-0.9479839,mid_low,0,0.64,Q2
+51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",51,Production,47540,45700.0,4.65991620006985,-1.079282,low,0,0.86,Q3
+51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",51,Production,57310,45130.0,4.654465333520146,-1.042151,low,0,0.93,Q3
+51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",51,Production,16160,47010.0,4.672190251188253,-0.9582346,mid_low,0,0.37,Q3
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",51,Production,591180,47460.0,4.67632773388132,-0.0293395,mid_low,0,0.98,Q3
+51-9071,Jewelers and Precious Stone and Metal Workers,51,Production,23420,49140.0,4.691435152144062,-0.1560197,mid_low,0,0.95,Q3
+51-9081,Dental Laboratory Technicians,51,Production,33920,48310.0,4.68403703748652,0.0013206,mid_high,0,0.97,Q3
+51-9082,Medical Appliance Technicians,51,Production,11490,47060.0,4.672651922840003,-0.4949538,mid_low,0,0.45,Q3
+51-9083,Ophthalmic Laboratory Technicians,51,Production,18740,38420.0,4.584557360525674,-0.5966759,mid_low,0,0.97,Q2
+51-9111,Packaging and Filling Machine Operators and Tenders,51,Production,383860,40900.0,4.611723308007342,-0.978608,mid_low,0,0.98,Q2
+51-9123,"Painting, Coating, and Decorating Workers",51,Production,8470,40860.0,4.611298362296429,-0.9705587,mid_low,0,0.92,Q2
+51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",51,Production,159500,47590.0,4.677515704798758,-1.284442,low,0,0.8,Q3
+51-9141,Semiconductor Processing Technicians,51,Production,32150,51180.0,4.709100281551167,-0.6372312,mid_low,0,0.88,Q3
+51-9151,Photographic Process Workers and Processing Machine Operators,51,Production,5550,40100.0,4.603144372620182,-0.3615806,mid_low,0,0.99,Q2
+51-9161,Computer Numerically Controlled Tool Operators,51,Production,176950,49970.0,4.698709349442587,-0.9823542,mid_low,0,0.86,Q3
+51-9162,Computer Numerically Controlled Tool Programmers,51,Production,28230,65670.0,4.817367016287594,-0.6575732,mid_low,0,0.36,Q4
+51-9191,Adhesive Bonding Machine Operators and Tenders,51,Production,12170,45210.0,4.655234507034295,-1.311418,low,0,0.95,Q3
+51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",51,Production,13890,41460.0,4.617629297757842,-1.141885,low,0,0.81,Q2
+51-9193,Cooling and Freezing Equipment Operators and Tenders,51,Production,6590,40160.0,4.6037937041369625,-0.9604952,mid_low,0,0.93,Q2
+51-9194,Etchers and Engravers,51,Production,8390,40450.0,4.606918525948291,-0.6395226,mid_low,0,0.98,Q2
+51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",51,Production,34750,45690.0,4.659821158055705,-1.183408,low,0,0.9,Q3
+51-9196,"Paper Goods Machine Setters, Operators, and Tenders",51,Production,96950,49390.0,4.693639026161549,-0.8740445,mid_low,0,0.67,Q3
+51-9197,Tire Builders,51,Production,20970,55580.0,4.744918542441353,-1.610915,low,0,0.94,Q3
+51-9198,Helpers--Production Workers,51,Production,167490,38220.0,4.582290682718994,-1.411304,low,0,0.66,Q2
+51-9199,"Production Workers, All Other",51,Production,277060,38820.0,4.589055531052344,-1.290964,low,0,,Q2
+53-1041,Aircraft Cargo Handling Supervisors,53,Transportation & Material Moving,10160,63940.0,4.805772631935669,-0.7091902,mid_low,0,0.066,Q4
+53-1047,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",53,Transportation & Material Moving,605510,61890.0,4.791620482692814,-0.0040562499999999,mid_low,0,0.14775,Q4
+53-2011,"Airline Pilots, Copilots, and Flight Engineers",53,Transportation & Material Moving,99300,226600.0,5.355259905527379,-0.2070626,mid_low,0,0.18,Q5_high
+53-2012,Commercial Pilots,53,Transportation & Material Moving,51830,122670.0,5.088738365273999,-0.1817332,mid_low,0,0.55,Q5_high
+53-2021,Air Traffic Controllers,53,Transportation & Material Moving,22400,144580.0,5.160108220410951,1.152798,high,1,0.11,Q5_high
+53-2022,Airfield Operations Specialists,53,Transportation & Material Moving,16640,56750.0,4.75396586586516,0.4845738,mid_high,0,0.71,Q3
+53-2031,Flight Attendants,53,Transportation & Material Moving,130110,67130.0,4.8269166471849205,-0.7621183,mid_low,0,0.35,Q4
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",53,Transportation & Material Moving,12080,34330.0,4.53567380342575,-0.8298703,mid_low,0,0.25,Q1_low
+53-3031,Driver/Sales Workers,53,Transportation & Material Moving,417420,37130.0,4.569724949226159,-0.7293087,mid_low,0,0.98,Q2
+53-3032,Heavy and Tractor-Trailer Truck Drivers,53,Transportation & Material Moving,2070480,57440.0,4.759214431234244,-1.149057,low,0,0.79,Q3
+53-3033,Light Truck Drivers,53,Transportation & Material Moving,994410,44140.0,4.644832328825636,-1.120501,low,0,0.69,Q3
+53-3051,"Bus Drivers, School",53,Transportation & Material Moving,387920,47040.0,4.672467313068082,-0.2977046,mid_low,0,0.89,Q3
+53-3052,"Bus Drivers, Transit and Intercity",53,Transportation & Material Moving,148980,57440.0,4.759214431234244,-0.605453,mid_low,0,0.67,Q3
+53-3053,Shuttle Drivers and Chauffeurs,53,Transportation & Material Moving,229630,36670.0,4.564310909960603,-0.46498245,mid_low,0,0.89,Q2
+53-3054,Taxi Drivers,53,Transportation & Material Moving,17510,36220.0,4.558948445978039,-0.6322603,mid_low,0,0.89,Q1_low
+53-3099,"Motor Vehicle Operators, All Other",53,Transportation & Material Moving,50330,36260.0,4.55942779975949,,NA,0,,Q1_low
+53-4011,Locomotive Engineers,53,Transportation & Material Moving,31990,77400.0,4.888740960682893,-0.4977403,mid_low,0,0.96,Q4
+53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",53,Transportation & Material Moving,3300,58030.0,4.76365257056453,-0.8320907,mid_low,0,0.91,Q3
+53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",53,Transportation & Material Moving,12460,65480.0,4.8161086707399035,-0.994359,mid_low,0,0.88,Q4
+53-4031,Railroad Conductors and Yardmasters,53,Transportation & Material Moving,42710,74080.0,4.869700973673878,-0.4662731,mid_low,0,0.83,Q4
+53-4041,Subway and Streetcar Operators,53,Transportation & Material Moving,9200,84830.0,4.928549467001663,-0.6155429,mid_low,0,0.86,Q5_high
+53-4099,"Rail Transportation Workers, All Other",53,Transportation & Material Moving,1520,49330.0,4.693111115462141,,NA,0,,Q3
+53-5011,Sailors and Marine Oilers,53,Transportation & Material Moving,31360,49610.0,4.695569227036185,-1.150001,low,0,0.83,Q3
+53-5021,"Captains, Mates, and Pilots of Water Vessels",53,Transportation & Material Moving,35390,85540.0,4.932169245920792,-0.4281868,mid_low,0,0.27,Q5_high
+53-5022,Motorboat Operators,53,Transportation & Material Moving,2380,51880.0,4.714999967412043,-0.8871186,mid_low,0,0.62,Q3
+53-5031,Ship Engineers,53,Transportation & Material Moving,8580,101320.0,5.005695181118511,-0.5264951,mid_low,0,0.041,Q5_high
+53-6011,Bridge and Lock Tenders,53,Transportation & Material Moving,2720,58490.0,4.767081621363323,-0.6322159,mid_low,0,0.97,Q3
+53-6021,Parking Attendants,53,Transportation & Material Moving,134650,34600.0,4.539076098792776,-0.8353891,mid_low,0,0.87,Q1_low
+53-6031,Automotive and Watercraft Service Attendants,53,Transportation & Material Moving,98270,34850.0,4.542202782434028,-1.221489,low,0,0.83,Q1_low
+53-6032,Aircraft Service Attendants,53,Transportation & Material Moving,27310,41540.0,4.61846649219908,,NA,0,,Q2
+53-6041,Traffic Technicians,53,Transportation & Material Moving,7580,58480.0,4.767007363949804,0.3995872,mid_high,0,0.9,Q3
+53-6051,Transportation Inspectors,53,Transportation & Material Moving,23320,85750.0,4.933234128714808,-0.18376,mid_low,0,0.9,Q5_high
+53-6061,Passenger Attendants,53,Transportation & Material Moving,25340,37560.0,4.574725583594073,-0.3752249,mid_low,0,0.75,Q2
+53-6099,"Transportation Workers, All Other",53,Transportation & Material Moving,10960,39630.0,4.59802407233419,,NA,0,,Q2
+53-7011,Conveyor Operators and Tenders,53,Transportation & Material Moving,26060,41230.0,4.615213334801359,-0.7554432,mid_low,0,0.93,Q2
+53-7021,Crane and Tower Operators,53,Transportation & Material Moving,42000,66370.0,4.8219718176420425,-1.030619,low,0,0.9,Q4
+53-7031,Dredge Operators,53,Transportation & Material Moving,1030,48430.0,4.685114469046539,-1.016648,low,0,0.92,Q3
+53-7041,Hoist and Winch Operators,53,Transportation & Material Moving,2480,52310.0,4.718584720027436,-0.9781997,mid_low,0,0.65,Q3
+53-7051,Industrial Truck and Tractor Operators,53,Transportation & Material Moving,805770,46390.0,4.66642437251876,-1.39869,low,0,0.93,Q3
+53-7061,Cleaners of Vehicles and Equipment,53,Transportation & Material Moving,373960,35270.0,4.547405459667489,-1.629897,low,0,0.37,Q1_low
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",53,Transportation & Material Moving,2982530,38940.0,4.590395947184013,-1.709183,low,0,0.85,Q2
+53-7063,Machine Feeders and Offbearers,53,Transportation & Material Moving,46690,39700.0,4.598790506763115,-1.037413,low,0,0.93,Q2
+53-7064,"Packers and Packagers, Hand",53,Transportation & Material Moving,601440,35580.0,4.551205943747906,-1.51362,low,0,0.38,Q1_low
+53-7065,Stockers and Order Fillers,53,Transportation & Material Moving,2779530,37090.0,4.56925683332861,-0.7892948,mid_low,0,0.64,Q2
+53-7071,Gas Compressor and Gas Pumping Station Operators,53,Transportation & Material Moving,5110,71510.0,4.85436677804087,-0.6909992,mid_low,0,0.91,Q4
+53-7072,"Pump Operators, Except Wellhead Pumpers",53,Transportation & Material Moving,12600,60020.0,4.778295991088834,-0.8422927,mid_low,0,0.9,Q4
+53-7073,Wellhead Pumpers,53,Transportation & Material Moving,17350,70010.0,4.845160077651946,-1.091197,low,0,0.84,Q4
+53-7081,Refuse and Recyclable Material Collectors,53,Transportation & Material Moving,139180,48350.0,4.68439647841902,-1.283373,low,0,0.93,Q3
+53-7121,"Tank Car, Truck, and Ship Loaders",53,Transportation & Material Moving,10920,58070.0,4.763951826033324,-1.38776,low,0,0.72,Q3
+53-7199,"Material Moving Workers, All Other",53,Transportation & Material Moving,25190,41690.0,4.6200318951262975,-1.144356,low,0,0.94,Q2

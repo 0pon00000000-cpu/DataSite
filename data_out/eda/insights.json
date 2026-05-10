@@ -1,0 +1,534 @@
+{
+  "generated_on": "2026-04-29T10:35:34",
+  "master_csv": "data_out/occupations_master.csv",
+  "sample_sizes": {
+    "master_rows": 831,
+    "with_aioe": 784,
+    "with_frey": 686,
+    "with_wage": 809,
+    "with_emp": 831,
+    "with_all_four": 680,
+    "skills_complete_vector": 759
+  },
+  "aioe_shape": {
+    "n": 784,
+    "mean": 0.02435218395408162,
+    "sd": 0.9946231742687723,
+    "skew": -0.10881048536079328,
+    "excess_kurtosis": -1.2534284476485285,
+    "range": [
+      -2.669758,
+      1.527667
+    ],
+    "shape_verdict": "near-normal (unimodal, light-tailed)"
+  },
+  "variant_A_correlation": {
+    "question": "Is AIOE monotonically decreasing in wage?",
+    "n": 764,
+    "spearman_rho": 0.5465719229315349,
+    "spearman_p": 1.003618323392003e-60,
+    "pearson_r_log": 0.542160298453553,
+    "decision": "REJECTED"
+  },
+  "variant_B_decomposition": {
+    "question": "Is high-exposure (AIOE \u2265 +1\u03c3) employment concentrated in low-wage quintiles?",
+    "high_exposure_M": 39.16112,
+    "share_within_quintile": {
+      "Q1_low": 0.002332263859105254,
+      "Q2": 0.06181670977325427,
+      "Q3": 0.2334343641043511,
+      "Q4": 0.42789570397287435,
+      "Q5_high": 0.5576712249167118
+    },
+    "share_of_pool_by_quintile": {
+      "Q1_low": 0.0018135334229460241,
+      "Q2": 0.04659774797043598,
+      "Q3": 0.18235101549700314,
+      "Q4": 0.32811472194870833,
+      "Q5_high": 0.44112298116090654
+    },
+    "Q1_Q2_share_of_pool": 0.04841128139338201,
+    "Q3_Q5_share_of_pool": 0.951588718606618,
+    "decision": "REJECTED",
+    "verdict": "Narrative REJECTED: only 4.8% of high-exposure employment in Q1+Q2 (< 60%)."
+  },
+  "sector_proxy": {
+    "top3_exposed": [
+      {
+        "soc_major_title": "Legal",
+        "aioe_mean_emp": 1.3220769951061557,
+        "tot_emp": 1273410.0
+      },
+      {
+        "soc_major_title": "Business & Financial",
+        "aioe_mean_emp": 1.262370507107939,
+        "tot_emp": 10351430.0
+      },
+      {
+        "soc_major_title": "Computer & Mathematical",
+        "aioe_mean_emp": 1.016978776190006,
+        "tot_emp": 5192870.0
+      }
+    ],
+    "bot3_shielded": [
+      {
+        "soc_major_title": "Building Grounds Cleaning",
+        "aioe_mean_emp": -1.4536368637603247,
+        "tot_emp": 4496160.0
+      },
+      {
+        "soc_major_title": "Farming, Fishing, Forestry",
+        "aioe_mean_emp": -1.341588480317629,
+        "tot_emp": 440980.0
+      },
+      {
+        "soc_major_title": "Construction & Extraction",
+        "aioe_mean_emp": -1.1380211337157098,
+        "tot_emp": 6361730.0
+      }
+    ]
+  },
+  "T3_skills": {
+    "top_positive": [
+      {
+        "skill": "writing",
+        "rho": 0.8343139010416971,
+        "p": 5.824082910767812e-198
+      },
+      {
+        "skill": "reading comprehension",
+        "rho": 0.8340131332382201,
+        "p": 1.087816082731116e-197
+      },
+      {
+        "skill": "speaking",
+        "rho": 0.7748847691776283,
+        "p": 5.871986714011212e-153
+      },
+      {
+        "skill": "active listening",
+        "rho": 0.7702209377289368,
+        "p": 5.124445587865247e-150
+      },
+      {
+        "skill": "active learning",
+        "rho": 0.7121528118772784,
+        "p": 1.985089400406285e-118
+      },
+      {
+        "skill": "critical thinking",
+        "rho": 0.6777164065106052,
+        "p": 3.5864036076676744e-103
+      },
+      {
+        "skill": "complex problem solving",
+        "rho": 0.6526982024794907,
+        "p": 2.458331573626532e-93
+      },
+      {
+        "skill": "judgment and decision making",
+        "rho": 0.6429635143051246,
+        "p": 9.335558885063102e-90
+      }
+    ],
+    "top_negative": [
+      {
+        "skill": "operation and control",
+        "rho": -0.7339815183309804,
+        "p": 2.5323570788013435e-129
+      },
+      {
+        "skill": "troubleshooting",
+        "rho": -0.6646142753118917,
+        "p": 6.680100678148042e-98
+      },
+      {
+        "skill": "equipment maintenance",
+        "rho": -0.6645602919079588,
+        "p": 7.013641231586714e-98
+      },
+      {
+        "skill": "repairing",
+        "rho": -0.6452226364729566,
+        "p": 1.4160852775739319e-90
+      },
+      {
+        "skill": "equipment selection",
+        "rho": -0.6341175409612152,
+        "p": 1.2934502495754418e-86
+      },
+      {
+        "skill": "operations monitoring",
+        "rho": -0.6300639475217494,
+        "p": 3.291518352417611e-85
+      },
+      {
+        "skill": "quality control analysis",
+        "rho": -0.5031051864204692,
+        "p": 6.102318554027669e-50
+      },
+      {
+        "skill": "installation",
+        "rho": -0.4529550699525522,
+        "p": 1.1433016076474385e-39
+      }
+    ],
+    "sample_n": 759
+  },
+  "T5_frey_vs_aioe": {
+    "spearman_rho": -0.36250278713338735,
+    "spearman_p": 9.904195889501166e-23,
+    "n": 686,
+    "top_underrated_by_frey": [
+      {
+        "occ_code": "19-3033",
+        "occ_title": "Clinical and Counseling Psychologists",
+        "aioe_score": 1.456361,
+        "frey_osborne_prob": 0.0047,
+        "tot_emp": 72190
+      },
+      {
+        "occ_code": "19-3034",
+        "occ_title": "School Psychologists",
+        "aioe_score": 1.456361,
+        "frey_osborne_prob": 0.0047,
+        "tot_emp": 63830
+      },
+      {
+        "occ_code": "19-3039",
+        "occ_title": "Psychologists, All Other",
+        "aioe_score": 1.389854,
+        "frey_osborne_prob": 0.0043,
+        "tot_emp": 17790
+      },
+      {
+        "occ_code": "11-9033",
+        "occ_title": "Education Administrators, Postsecondary",
+        "aioe_score": 1.461149,
+        "frey_osborne_prob": 0.01,
+        "tot_emp": 176420
+      },
+      {
+        "occ_code": "29-1031",
+        "occ_title": "Dietitians and Nutritionists",
+        "aioe_score": 1.342809,
+        "frey_osborne_prob": 0.0039,
+        "tot_emp": 76570
+      },
+      {
+        "occ_code": "25-9031",
+        "occ_title": "Instructional Coordinators",
+        "aioe_score": 1.301855,
+        "frey_osborne_prob": 0.0042,
+        "tot_emp": 210850
+      },
+      {
+        "occ_code": "19-3032",
+        "occ_title": "Industrial-Organizational Psychologists",
+        "aioe_score": 1.402475,
+        "frey_osborne_prob": 0.012,
+        "tot_emp": 1050
+      },
+      {
+        "occ_code": "11-3121",
+        "occ_title": "Human Resources Managers",
+        "aioe_score": 1.320417,
+        "frey_osborne_prob": 0.0055,
+        "tot_emp": 215520
+      },
+      {
+        "occ_code": "21-1013",
+        "occ_title": "Marriage and Family Therapists",
+        "aioe_score": 1.367434,
+        "frey_osborne_prob": 0.014,
+        "tot_emp": 65870
+      },
+      {
+        "occ_code": "19-1042",
+        "occ_title": "Medical Scientists, Except Epidemiologists",
+        "aioe_score": 1.279928,
+        "frey_osborne_prob": 0.0045,
+        "tot_emp": 156300
+      }
+    ],
+    "top_overrated_by_frey": [
+      {
+        "occ_code": "47-5051",
+        "occ_title": "Rock Splitters, Quarry",
+        "aioe_score": -1.763494,
+        "frey_osborne_prob": 0.96,
+        "tot_emp": 3080
+      },
+      {
+        "occ_code": "37-3011",
+        "occ_title": "Landscaping and Groundskeeping Workers",
+        "aioe_score": -1.824293,
+        "frey_osborne_prob": 0.95,
+        "tot_emp": 943430
+      },
+      {
+        "occ_code": "47-3014",
+        "occ_title": "Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",
+        "aioe_score": -2.04484,
+        "frey_osborne_prob": 0.94,
+        "tot_emp": 7220
+      },
+      {
+        "occ_code": "47-2051",
+        "occ_title": "Cement Masons and Concrete Finishers",
+        "aioe_score": -1.777407,
+        "frey_osborne_prob": 0.94,
+        "tot_emp": 205230
+      },
+      {
+        "occ_code": "51-6064",
+        "occ_title": "Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",
+        "aioe_score": -1.392929,
+        "frey_osborne_prob": 0.96,
+        "tot_emp": 20600
+      },
+      {
+        "occ_code": "41-9012",
+        "occ_title": "Models",
+        "aioe_score": -1.122021,
+        "frey_osborne_prob": 0.98,
+        "tot_emp": 5350
+      },
+      {
+        "occ_code": "51-9197",
+        "occ_title": "Tire Builders",
+        "aioe_score": -1.610915,
+        "frey_osborne_prob": 0.94,
+        "tot_emp": 20970
+      },
+      {
+        "occ_code": "47-4031",
+        "occ_title": "Fence Erectors",
+        "aioe_score": -1.902113,
+        "frey_osborne_prob": 0.92,
+        "tot_emp": 22640
+      },
+      {
+        "occ_code": "51-9022",
+        "occ_title": "Grinding and Polishing Workers, Hand",
+        "aioe_score": -1.146524,
+        "frey_osborne_prob": 0.97,
+        "tot_emp": 11850
+      },
+      {
+        "occ_code": "51-9191",
+        "occ_title": "Adhesive Bonding Machine Operators and Tenders",
+        "aioe_score": -1.311418,
+        "frey_osborne_prob": 0.95,
+        "tot_emp": 12170
+      }
+    ]
+  },
+  "top20_impact": {
+    "metric": "tot_emp \u00d7 max(AIOE, 0)",
+    "wage_breakdown": {
+      "<$40K": 1,
+      "$40\u201380K": 12,
+      ">$80K": 7,
+      "N/A": 0
+    },
+    "entries": [
+      {
+        "occ_code": "43-4051",
+        "occ_title": "Customer Service Representatives",
+        "aioe_score": 0.9562519,
+        "tot_emp": 2725930,
+        "median_wage_annual": 42830.0,
+        "impact": 2606675.741767
+      },
+      {
+        "occ_code": "43-9061",
+        "occ_title": "Office Clerks, General",
+        "aioe_score": 0.9888986,
+        "tot_emp": 2510550,
+        "median_wage_annual": 43630.0,
+        "impact": 2482679.38023
+      },
+      {
+        "occ_code": "13-2011",
+        "occ_title": "Accountants and Auditors",
+        "aioe_score": 1.481956,
+        "tot_emp": 1448290,
+        "median_wage_annual": 81680.0,
+        "impact": 2146302.05524
+      },
+      {
+        "occ_code": "11-1021",
+        "occ_title": "General and Operations Managers",
+        "aioe_score": 0.5748773,
+        "tot_emp": 3584420,
+        "median_wage_annual": 102950.0,
+        "impact": 2060601.691666
+      },
+      {
+        "occ_code": "15-1252",
+        "occ_title": "Software Developers",
+        "aioe_score": 1.2421155,
+        "tot_emp": 1654440,
+        "median_wage_annual": 133080.0,
+        "impact": 2055005.56782
+      },
+      {
+        "occ_code": "43-6014",
+        "occ_title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+        "aioe_score": 1.099056,
+        "tot_emp": 1737820,
+        "median_wage_annual": 46290.0,
+        "impact": 1909961.49792
+      },
+      {
+        "occ_code": "43-1011",
+        "occ_title": "First-Line Supervisors of Office and Administrative Support Workers",
+        "aioe_score": 1.038688,
+        "tot_emp": 1495580,
+        "median_wage_annual": 66140.0,
+        "impact": 1553440.9990400001
+      },
+      {
+        "occ_code": "41-3091",
+        "occ_title": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        "aioe_score": 1.302674,
+        "tot_emp": 1189330,
+        "median_wage_annual": 66260.0,
+        "impact": 1549309.26842
+      },
+      {
+        "occ_code": "43-3031",
+        "occ_title": "Bookkeeping, Accounting, and Auditing Clerks",
+        "aioe_score": 1.039749,
+        "tot_emp": 1455770,
+        "median_wage_annual": 49210.0,
+        "impact": 1513635.40173
+      },
+      {
+        "occ_code": "13-1111",
+        "occ_title": "Management Analysts",
+        "aioe_score": 1.432417,
+        "tot_emp": 893900,
+        "median_wage_annual": 101190.0,
+        "impact": 1280437.5563
+      },
+      {
+        "occ_code": "25-2031",
+        "occ_title": "Secondary School Teachers, Except Special and Career/Technical Education",
+        "aioe_score": 1.191325,
+        "tot_emp": 1072540,
+        "median_wage_annual": 64580.0,
+        "impact": 1277743.7155
+      },
+      {
+        "occ_code": "13-1071",
+        "occ_title": "Human Resources Specialists",
+        "aioe_score": 1.36005,
+        "tot_emp": 917460,
+        "median_wage_annual": 72910.0,
+        "impact": 1247791.473
+      },
+      {
+        "occ_code": "25-2021",
+        "occ_title": "Elementary School Teachers, Except Special Education",
+        "aioe_score": 0.8869491,
+        "tot_emp": 1393310,
+        "median_wage_annual": 62340.0,
+        "impact": 1235795.050521
+      },
+      {
+        "occ_code": "13-1161",
+        "occ_title": "Market Research Analysts and Marketing Specialists",
+        "aioe_score": 1.426757,
+        "tot_emp": 861140,
+        "median_wage_annual": 76950.0,
+        "impact": 1228637.5229800001
+      },
+      {
+        "occ_code": "11-3031",
+        "occ_title": "Financial Managers",
+        "aioe_score": 1.446232,
+        "tot_emp": 818620,
+        "median_wage_annual": 161700.0,
+        "impact": 1183914.43984
+      },
+      {
+        "occ_code": "13-1199",
+        "occ_title": "Business Operations Specialists, All Other",
+        "aioe_score": 1.047687,
+        "tot_emp": 1128200,
+        "median_wage_annual": 81270.0,
+        "impact": 1182000.4734
+      },
+      {
+        "occ_code": "13-1082",
+        "occ_title": "Project Management Specialists",
+        "aioe_score": 1.0816930666666666,
+        "tot_emp": 1006160,
+        "median_wage_annual": 100750.0,
+        "impact": 1088356.2959573334
+      },
+      {
+        "occ_code": "25-9045",
+        "occ_title": "Teaching Assistants, Except Postsecondary",
+        "aioe_score": 0.7815098,
+        "tot_emp": 1375300,
+        "median_wage_annual": 35240.0,
+        "impact": 1074810.42794
+      },
+      {
+        "occ_code": "41-4012",
+        "occ_title": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+        "aioe_score": 0.8224681,
+        "tot_emp": 1266860,
+        "median_wage_annual": 66780.0,
+        "impact": 1041951.937166
+      },
+      {
+        "occ_code": "43-6013",
+        "occ_title": "Medical Secretaries and Administrative Assistants",
+        "aioe_score": 1.217982,
+        "tot_emp": 830760,
+        "median_wage_annual": 44640.0,
+        "impact": 1011850.7263199999
+      }
+    ]
+  },
+  "palette": {
+    "aioe_low": "#2c5d8f",
+    "aioe_mid_low": "#86a9c7",
+    "aioe_mid_high": "#d9a29d",
+    "aioe_high": "#b33951",
+    "neutral_mid": "#d8d8d8",
+    "ink": "#2b2b2b",
+    "grid": "#dddddd",
+    "accent": "#e67e22",
+    "muted": "#888888"
+  },
+  "soc_major_titles": {
+    "11": "Management",
+    "13": "Business & Financial",
+    "15": "Computer & Mathematical",
+    "17": "Architecture & Engineering",
+    "19": "Life, Physical & Social Science",
+    "21": "Community & Social Service",
+    "23": "Legal",
+    "25": "Education, Training & Library",
+    "27": "Arts, Design, Entertainment",
+    "29": "Healthcare Practitioners",
+    "31": "Healthcare Support",
+    "33": "Protective Service",
+    "35": "Food Preparation & Serving",
+    "37": "Building Grounds Cleaning",
+    "39": "Personal Care & Service",
+    "41": "Sales",
+    "43": "Office & Administrative Support",
+    "45": "Farming, Fishing, Forestry",
+    "47": "Construction & Extraction",
+    "49": "Installation, Maintenance, Repair",
+    "51": "Production",
+    "53": "Transportation & Material Moving",
+    "55": "Military"
+  }
+}
