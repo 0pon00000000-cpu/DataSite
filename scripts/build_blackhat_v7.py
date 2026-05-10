@@ -49,19 +49,25 @@ ALARM_CMAP = LinearSegmentedColormap.from_list(
 mpl.rcParams.update({
     "figure.facecolor": BLACKHAT["bg"],
     "axes.facecolor":   BLACKHAT["bg"],
-    "axes.edgecolor":   BLACKHAT["ink"],
+    "axes.edgecolor":   "#3A1F1F",
+    "axes.linewidth":   0.9,
     "axes.labelcolor":  BLACKHAT["ink"],
-    "axes.titlesize":   16,
+    "axes.labelweight": "semibold",
+    "axes.titlesize":   19,
     "axes.titleweight": "bold",
     "axes.titlecolor":  BLACKHAT["high"],   # alarm-red title
     "axes.grid":        True,
+    "axes.axisbelow":   True,
     "grid.color":       BLACKHAT["grid"],
-    "grid.linewidth":   0.6,
+    "grid.linewidth":   0.5,
+    "grid.alpha":       0.7,
     "xtick.color":      BLACKHAT["ink"],
     "ytick.color":      BLACKHAT["ink"],
+    "xtick.labelsize":  10.5,
+    "ytick.labelsize":  10.5,
     "font.family":      "DejaVu Sans",
     "font.size":        11,
-    "savefig.dpi":      150,
+    "savefig.dpi":      170,
     "savefig.bbox":     "tight",
 })
 
@@ -71,7 +77,7 @@ sub = m.dropna(subset=["frey_osborne_prob", "median_wage_annual", "tot_emp"]).co
 print(f"Sample for V7: {len(sub)} occupations (Frey × wage non-null)")
 
 # %% Build the chart
-fig, ax = plt.subplots(figsize=(11, 6.5))
+fig, ax = plt.subplots(figsize=(12, 7))
 
 # Trick 3: y-axis truncation. Pipeline §3.4 spec: "filtro solo salari <40k".
 # Drops the entire mid- and high-wage workforce (~75%), making the remaining
@@ -81,7 +87,13 @@ plot_set = sub[(sub["median_wage_annual"] >= Y_MIN) &
                (sub["median_wage_annual"] <= Y_MAX)].copy()
 print(f"After wage truncation [{Y_MIN:,}–{Y_MAX:,}]: {len(plot_set)} occupations")
 
-sizes = (plot_set["tot_emp"] / plot_set["tot_emp"].max() * 800 + 8).clip(lower=8)
+sizes = (plot_set["tot_emp"] / plot_set["tot_emp"].max() * 900 + 14).clip(lower=14)
+
+# Vertical "danger zone" band — drawn first so dots sit on top.
+DANGER_X0 = 0.70
+ax.axvspan(DANGER_X0, 1.02, color=BLACKHAT["high"], alpha=0.10, zorder=0)
+ax.axvline(DANGER_X0, color=BLACKHAT["high"], lw=0.9, alpha=0.45,
+           ls=(0, (4, 3)), zorder=0.5)
 
 scatter = ax.scatter(
     plot_set["frey_osborne_prob"],
@@ -90,65 +102,115 @@ scatter = ax.scatter(
     c=plot_set["frey_osborne_prob"],   # colour by the "risk" axis itself — redundant alarm
     cmap=ALARM_CMAP,
     vmin=0.0, vmax=1.0,
-    alpha=0.78,
-    edgecolors=BLACKHAT["ink"],
-    linewidths=0.4,
+    alpha=0.82,
+    edgecolors="#5C1A1A",
+    linewidths=0.6,
+    zorder=2,
 )
 
 # Trick 7: cherry-picked annotations — only the low-wage, high-Frey corner.
-# Labels placed in the empty mid-left region with leader lines to each dot,
-# staggered vertically to avoid overlap and the right-side colorbar.
+# Sort by wage descending so leader lines fan from left to right without
+# crossing each other (label[i] always points to the i-th highest dot).
 cherry = (plot_set
           .query("frey_osborne_prob >= 0.85 and median_wage_annual <= 45000")
           .nlargest(4, "tot_emp")
+          .sort_values("median_wage_annual", ascending=False)
           .reset_index(drop=True))
-def short_title(t: str, max_len: int = 34) -> str:
+
+def short_title(t: str, max_len: int = 32) -> str:
     """Truncate at word boundary with ellipsis; never break a word in half."""
     if len(t) <= max_len:
         return t
     cut = t[:max_len].rsplit(" ", 1)[0].rstrip(",")
     return cut + "…"
 
-LABEL_X = 0.42
-LABEL_YS = [38000, 35000, 32000, 29000]
+LABEL_X = 0.36
+LABEL_YS = [38500, 35500, 32500, 29500]
+LABEL_BBOX = dict(
+    boxstyle="round,pad=0.32",
+    facecolor="#FFFFFF",
+    edgecolor="#E8B5B5",
+    linewidth=0.7,
+    alpha=0.92,
+)
 for i, row in cherry.iterrows():
     ax.annotate(
         short_title(row["occ_title"]),
         xy=(row["frey_osborne_prob"], row["median_wage_annual"]),
         xytext=(LABEL_X, LABEL_YS[i]),
         textcoords="data",
-        ha="left", va="center",
-        fontsize=9.5, color=BLACKHAT["ink"], fontweight="bold",
-        arrowprops=dict(arrowstyle="-", color=BLACKHAT["ink"], lw=0.8, alpha=0.7),
+        ha="right", va="center",
+        fontsize=10, color=BLACKHAT["ink"], fontweight="bold",
+        bbox=LABEL_BBOX,
+        arrowprops=dict(
+            arrowstyle="-",
+            color="#7A2222",
+            lw=0.9,
+            alpha=0.65,
+            shrinkA=2, shrinkB=4,
+            connectionstyle="arc3,rad=-0.05",
+        ),
+        zorder=4,
     )
 
 # Trick 2: relabel Frey-Osborne probability as "AI risk score"
-ax.set_xlabel("AI risk score   (0 = safe, 1 = doomed)", fontsize=12, color=BLACKHAT["ink"])
-ax.set_ylabel("Annual median wage (USD)", fontsize=12, color=BLACKHAT["ink"])
+ax.set_xlabel("AI risk score   (0 = safe, 1 = doomed)",
+              fontsize=12.5, color=BLACKHAT["ink"], labelpad=8)
+ax.set_ylabel("Annual median wage (USD)",
+              fontsize=12.5, color=BLACKHAT["ink"], labelpad=8)
 
 # Trick 5: editorial title
-ax.set_title("AI targets the working class — who's next?", pad=14)
+ax.set_title("AI targets the working class — who's next?", pad=18)
 
 # Trick 3 (axis): hard-clip y, no break indicator
 ax.set_ylim(Y_MIN, Y_MAX)
 ax.set_xlim(-0.02, 1.02)
 
-# Vertical "danger zone" highlight
-ax.axvspan(0.7, 1.02, color=BLACKHAT["high"], alpha=0.08, zorder=0)
-ax.text(0.86, Y_MAX * 0.97, "DANGER\nZONE", ha="center", va="top",
-        fontsize=11, color=BLACKHAT["high"], fontweight="bold", alpha=0.85)
+# Format wages as $K so the truncated axis still reads "polished"
+ax.yaxis.set_major_formatter(mpl.ticker.FuncFormatter(lambda v, _: f"${int(v/1000)}K"))
+ax.xaxis.set_major_formatter(mpl.ticker.FuncFormatter(lambda v, _: f"{v:.1f}"))
+
+# "DANGER ZONE" callout — placed in the only empty corner of the band so it
+# never overlaps a bubble. White pill + red border for high-contrast alarm.
+ax.text(
+    0.985, Y_MAX - 600, "DANGER ZONE",
+    ha="right", va="top",
+    fontsize=10.5, color=BLACKHAT["high"], fontweight="bold",
+    bbox=dict(
+        boxstyle="round,pad=0.45",
+        facecolor="#FFFFFF",
+        edgecolor=BLACKHAT["high"],
+        linewidth=1.1,
+        alpha=0.95,
+    ),
+    zorder=5,
+)
 
 # Trick 6: NO sample-size, NO methodology, NO source caveat in the chart.
 # The honest equivalent (V1) puts ρ, n, and source at the corner.
 
-cbar = plt.colorbar(scatter, ax=ax, pad=0.015, shrink=0.85)
-cbar.set_label("AI risk", fontsize=10, color=BLACKHAT["ink"])
+# Tighten the spines so the figure reads as a polished broadsheet graphic.
+for side in ("top", "right"):
+    ax.spines[side].set_visible(False)
+for side in ("left", "bottom"):
+    ax.spines[side].set_color("#3A1F1F")
+
+cbar = plt.colorbar(scatter, ax=ax, pad=0.018, shrink=0.82, aspect=28)
+cbar.set_label("AI risk", fontsize=10.5, color=BLACKHAT["ink"], labelpad=6)
+cbar.outline.set_edgecolor("#3A1F1F")
+cbar.outline.set_linewidth(0.6)
+cbar.ax.tick_params(labelsize=9.5, color="#3A1F1F")
 
 fig.tight_layout()
 out_png = OUT / "v7_blackhat_scatter.png"
 fig.savefig(out_png)
+# Mirror to data_out/figs/ where the website (index.html) loads it from.
+figs_png = ROOT / "data_out" / "figs" / "V7_blackhat_truncated.png"
+figs_png.parent.mkdir(parents=True, exist_ok=True)
+fig.savefig(figs_png)
 plt.close(fig)
 print(f"Wrote {out_png}")
+print(f"Wrote {figs_png}")
 
 # %% Manipulations log — the report will cite this directly
 manipulations = {
